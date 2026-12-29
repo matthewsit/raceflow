@@ -4,6 +4,7 @@
   const state = {
     view: "races",
     selectedRaceKey: null,
+    selectedMonth: "upcoming",
     theme: localStorage.getItem("raceflow_theme") || "dark",
     data: window.RACEFLOW_DATA || {
       generated_at: "",
@@ -392,9 +393,31 @@
   function renderTimelineView() {
     const tl = state.data.timeline || [];
     const fixtures = state.data.upcoming_fixtures || [];
+    const todayIso = (state.data.generated_at || "").slice(0, 10) || new Date().toISOString().slice(0, 10);
+
+    const months = Array.from(new Set(fixtures.map((f) => (f.date || "").slice(0, 7)).filter(Boolean)));
+    const nextFx = fixtures.find((f) => f.date > todayIso) || null;
+    const filteredFx =
+      state.selectedMonth === "upcoming"
+        ? fixtures.filter((f) => f.date >= todayIso)
+        : state.selectedMonth === "all"
+          ? fixtures
+          : fixtures.filter((f) => (f.date || "").startsWith(state.selectedMonth));
+
+    const monthPills = [
+      { key: "upcoming", label: "即將賽日" },
+      ...months.map((m) => ({ key: m, label: m })),
+      { key: "all", label: `全部 (${fixtures.length})` },
+    ]
+      .map(
+        (p) =>
+          `<button class="tag ${state.selectedMonth === p.key ? "tag-value" : ""}" data-select-month="${esc(p.key)}" style="cursor:pointer;border:1px solid rgba(148,163,184,.25);padding:4px 10px;">${esc(p.label)}</button>`
+      )
+      .join(" ");
 
     const tlHtml = tl.length
       ? tl
+          .slice(0, 20)
           .map(
             (t) => `
           <div class="feed-item">
@@ -415,41 +438,51 @@
           .join("")
       : `<div class="empty-state">尚無快照紀錄</div>`;
 
-    const fxRows = fixtures
-      .map(
-        (f) => `
+    const fxRows = filteredFx
+      .map((f) => {
+        const isToday = f.date === todayIso;
+        const isNext = nextFx && f.date === nextFx.date;
+        const badges = [];
+        if (isToday) badges.push(`<span class="tag tag-steam">今日</span>`);
+        else if (isNext) badges.push(`<span class="tag tag-value">下一賽日</span>`);
+        if (f.meeting_type === "夜賽") badges.push(`<span class="tag tag-drift">夜賽</span>`);
+        else if (f.meeting_type === "日賽") badges.push(`<span class="tag">日賽</span>`);
+        (f.group_races || []).forEach((g) => badges.push(`<span class="tag tag-steam">${esc(g)}</span>`));
+        return `
         <tr>
-          <td><strong>${esc(f.date)} (${esc(f.weekday)})</strong></td>
+          <td><strong>${esc(f.date)} (${esc(f.weekday)})</strong> ${badges.join(" ")}</td>
           <td>${esc(f.venue_zh)} (${esc(f.venue)})</td>
-          <td>${esc(f.note || "")}</td>
+          <td>${f.surface ? esc(f.surface) : "-"}${f.race_count ? ` · ${f.race_count} 場` : ""}</td>
         </tr>
-      `
-      )
+      `;
+      })
       .join("");
 
     return `
       <div class="section-header">
         <div>
-          <div class="section-title">快照追蹤紀錄與賽期表</div>
-          <div class="section-sub">資料匯出時間：${esc(state.data.generated_at || "-")}（${esc(state.data.timezone || "Asia/Hong_Kong")}）</div>
+          <div class="section-title">官方賽馬日曆表與追蹤紀錄</div>
+          <div class="section-sub">賽曆更新：${esc(state.data.calendar_updated_at || "-")}（HKJC 官方 Fixture.aspx，共 ${fixtures.length} 個賽馬日）</div>
         </div>
       </div>
 
       <div class="panel">
-        <div class="panel-title">已擷取快照紀錄（最新在上）</div>
-        <div class="feed-list">${tlHtml}</div>
-      </div>
-
-      <div class="panel">
-        <div class="panel-title">近期香港賽馬日賽期表</div>
+        <div class="panel-title">HKJC 官方賽馬日曆（2026/27 餘下賽季）</div>
+        ${nextFx ? `<div class="section-sub" style="margin-bottom:10px;">下一賽馬日：<strong>${esc(nextFx.date)} (${esc(nextFx.weekday)}) ${esc(nextFx.venue_zh)} ${esc(nextFx.meeting_type || "")}</strong>${nextFx.race_count ? ` · 暫定 ${nextFx.race_count} 場` : ""}</div>` : ""}
+        <div style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px;">${monthPills}</div>
         <div class="table-wrap">
           <table>
             <thead>
-              <tr><th>日期</th><th>馬場</th><th>備註</th></tr>
+              <tr><th>日期 / 標籤</th><th>馬場</th><th>跑道 / 場數</th></tr>
             </thead>
-            <tbody>${fxRows}</tbody>
+            <tbody>${fxRows || `<tr><td colspan="3" class="empty-state">此篩選條件下無賽馬日</td></tr>`}</tbody>
           </table>
         </div>
+      </div>
+
+      <div class="panel">
+        <div class="panel-title">最近已擷取快照紀錄（顯示最新 20 筆 / 共 ${tl.length} 筆）</div>
+        <div class="feed-list">${tlHtml}</div>
       </div>
     `;
   }
@@ -475,6 +508,13 @@
     root.querySelectorAll("[data-select-race]").forEach((el) => {
       el.addEventListener("click", () => {
         state.selectedRaceKey = el.getAttribute("data-select-race");
+        render();
+      });
+    });
+
+    root.querySelectorAll("[data-select-month]").forEach((el) => {
+      el.addEventListener("click", () => {
+        state.selectedMonth = el.getAttribute("data-select-month");
         render();
       });
     });
