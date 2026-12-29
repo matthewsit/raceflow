@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="RaceFlow" />
+  <meta name="theme-color" content="#059669" />
+  <title>RaceFlow 馬流 — 賽馬量化分析與資金流向</title>
+  <link rel="manifest" href="manifest.json" />
+  <link rel="icon" href="icon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="icon.svg" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="brand">
+        <span class="brand-logo">馬</span>
+        <div>
+          <div class="brand-name">RaceFlow 馬流</div>
+          <div class="brand-tag">量化評分 · 資金流向 · +EV 凱利風控</div>
+        </div>
+      </div>
+
+      <div class="topbar-right">
+        <div class="stat-pill" id="lastUpdatedPill">
+          <span>🕒</span>
+          <span id="lastUpdatedText">載入中...</span>
+        </div>
+        <button class="icon-btn" id="refreshBtn" title="重新讀取最新快照">🔄 更新</button>
+        <button class="icon-btn" id="themeToggleBtn" title="切換深色/淺色主題">🌙</button>
+      </div>
+    </header>
+
+    <div class="main-layout">
+      <aside class="sidebar">
+        <nav class="nav-menu">
+          <button class="nav-item active" data-view="races">
+            <span>🏇</span> 今日賽事總覽
+            <span class="badge" id="raceCountBadge">0</span>
+          </button>
+          <button class="nav-item" data-view="detail">
+            <span>📊</span> 場次量化報告
+          </button>
+          <button class="nav-item" data-view="flow">
+            <span>💸</span> 資金流向動態
+            <span class="badge badge-hot" id="signalCountBadge">0</span>
+          </button>
+          <button class="nav-item" data-view="timeline">
+            <span>⏱️</span> 追蹤紀錄與賽期
+          </button>
+        </nav>
+
+        <div class="sidebar-card">
+          <div class="sidebar-card-title">資料來源狀態</div>
+          <div class="sidebar-card-val">HKJC · Tipsme · DATA4MULA</div>
+          <div class="sidebar-card-sub" id="sidebarStats">尚未載入資料</div>
+        </div>
+
+        <div class="sidebar-card">
+          <div class="sidebar-card-title">自動追蹤節點</div>
+          <div class="sidebar-card-sub">
+            賽日開賽前：<strong>12h / 4h / 1h</strong><br />
+            每場開跑前：<strong>30m / 15m / 5m</strong>
+          </div>
+        </div>
+      </aside>
+
+      <main class="content-area" id="contentArea"></main>
+    </div>
+  </div>
+
+  <nav class="mobile-bottom-nav" aria-label="手機版導覽列">
+    <button class="mobile-nav-item active" data-view="races">
+      <span class="mobile-nav-icon">🏇</span>
+      <span>賽事</span>
+    </button>
+    <button class="mobile-nav-item" data-view="detail">
+      <span class="mobile-nav-icon">📊</span>
+      <span>報告</span>
+    </button>
+    <button class="mobile-nav-item" data-view="flow">
+      <span class="mobile-nav-icon">💸</span>
+      <span>資金流</span>
+    </button>
+    <button class="mobile-nav-item" data-view="timeline">
+      <span class="mobile-nav-icon">⏱️</span>
+      <span>紀錄</span>
+    </button>
+  </nav>
+
+  <script src="data/feed.js"></script>
+  <script src="js/app.js"></script>
+  <script>
+    if ("serviceWorker" in navigator && location.protocol.startsWith("http")) {
+      window.addEventListener("load", () => {
+        navigator.serviceWorker.register("./sw.js").catch(() => {});
+      });
+    }
+  </script>
+</body>
+</html>
