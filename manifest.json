@@ -1,0 +1,18 @@
+{
+  "name": "RaceFlow 馬流 — 賽馬量化分析",
+  "short_name": "RaceFlow",
+  "description": "即時接收量化賽馬分析、賠率走勢、資金流向訊號與 +EV 凱利建議",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#059669",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
