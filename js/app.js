@@ -1,0 +1,515 @@
+(function () {
+  const DISCLAIMER = "⚠️ 賽馬充滿變數，數據與分析僅供專業參考，請務必理性博弈、嚴格控管資金風險。";
+
+  const state = {
+    view: "races",
+    selectedRaceKey: null,
+    theme: localStorage.getItem("raceflow_theme") || "dark",
+    data: window.RACEFLOW_DATA || {
+      generated_at: "",
+      races: [],
+      signals_feed: [],
+      timeline: [],
+      upcoming_fixtures: [],
+    },
+  };
+
+  function esc(str) {
+    return String(str ?? "")
+      .replace(/&/g, "&amp;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;");
+  }
+
+  function fmtPct(v, digits = 1) {
+    if (v === null || v === undefined || Number.isNaN(v)) return "-";
+    return (v * 100).toFixed(digits) + "%";
+  }
+
+  function fmtEv(v) {
+    if (v === null || v === undefined || Number.isNaN(v)) return "-";
+    return (v >= 0 ? "+" : "") + v.toFixed(2);
+  }
+
+  function fmtMoney(v) {
+    if (v === null || v === undefined) return "-";
+    return "$" + Math.round(v).toLocaleString("en-US");
+  }
+
+  function applyTheme(t) {
+    state.theme = t;
+    document.documentElement.setAttribute("data-theme", t);
+    localStorage.setItem("raceflow_theme", t);
+    const btn = document.getElementById("themeToggleBtn");
+    if (btn) btn.textContent = t === "dark" ? "☀️" : "🌙";
+  }
+
+  function updateChrome() {
+    const d = state.data;
+    const races = d.races || [];
+    const sigs = d.signals_feed || [];
+    const analyzedCount = races.filter((r) => r.model).length;
+
+    const updatedEl = document.getElementById("lastUpdatedText");
+    if (updatedEl) {
+      updatedEl.textContent = d.generated_at ? d.generated_at.slice(5, 16) : "無資料";
+    }
+    const rBadge = document.getElementById("raceCountBadge");
+    if (rBadge) rBadge.textContent = String(races.length);
+    const sBadge = document.getElementById("signalCountBadge");
+    if (sBadge) sBadge.textContent = String(sigs.length);
+
+    const sideStats = document.getElementById("sidebarStats");
+    if (sideStats) {
+      sideStats.textContent = `場次 ${races.length} 場 · 已出分析 ${analyzedCount} 場 · 快照 ${(d.timeline || []).length} 張`;
+    }
+
+    document.querySelectorAll(".nav-item, .mobile-nav-item").forEach((el) => {
+      el.classList.toggle("active", el.getAttribute("data-view") === state.view);
+    });
+  }
+
+  function renderSignalTags(signals, isValue, overbet) {
+    const items = [];
+    (signals || []).forEach((s) => {
+      if (s === "STEAM" || s === "LATE_STEAM" || s === "超額落飛" || s === "PLA_DIVERGE") {
+        items.push(`<span class="tag tag-steam">${esc(s)}</span>`);
+      } else if (s === "DRIFT") {
+        items.push(`<span class="tag tag-drift">${esc(s)}</span>`);
+      } else if (s !== "無走勢") {
+        items.push(`<span class="tag">${esc(s)}</span>`);
+      }
+    });
+    if (overbet) items.push(`<span class="tag tag-danger">禁獨膽</span>`);
+    if (isValue) items.push(`<span class="tag tag-value">VALUE</span>`);
+    return items.length ? items.join("") : `<span class="tag">-</span>`;
+  }
+
+  function renderRacesView() {
+    const races = state.data.races || [];
+    const analyzed = races.filter((r) => r.model).length;
+    const withOdds = races.filter((r) => r.odds_snapshot_count > 0).length;
+    const totalSnaps = (state.data.timeline || []).length;
+    const latestDate = races[0] ? races[0].race_date : "";
+    const latestVenue = races[0] ? races[0].venue_zh : "";
+
+    const cards = races
+      .map((r) => {
+        const tp = r.top_pick;
+        const pickHtml = tp
+          ? `<div class="race-pick-box">
+               <div class="race-pick-title">首選重心（${r.has_report ? "已出報告" : "初評"}）</div>
+               <div><strong>${tp.no}號 ${esc(tp.name)}</strong>
+                 ${tp.win_odds ? ` · 賠率 ${tp.win_odds.toFixed(1)}` : ""}
+                 ${tp.ev !== null && tp.ev !== undefined ? ` · <span class="${tp.ev > 0 ? "ev-pos" : "ev-neg"}">EV ${fmtEv(tp.ev)}</span>` : ""}
+               </div>
+             </div>`
+          : `<div class="race-pick-box"><div class="race-pick-title">狀態</div><div>待快照與量化評分（${r.runners.length} 匹馬）</div></div>`;
+
+        return `
+          <div class="race-card ${r.model ? "analyzed" : ""}" data-race-key="${esc(r.race_key)}">
+            <div class="race-card-top">
+              <span class="race-no-pill">第 ${r.race_no} 場</span>
+              <span class="race-time">開跑 ${esc(r.post_time || "-")}</span>
+            </div>
+            <div class="race-name">${esc(r.name || "未命名賽事")}</div>
+            <div class="race-meta">${esc(r.venue_zh)} · ${esc(r.surface || "")} ${r.course ? `"${esc(r.course)}"` : ""} · ${r.distance_m || "-"}米 · ${esc(r.going || "")} · ${esc(r.class || "")}</div>
+            ${pickHtml}
+            <div class="race-card-foot">
+              <span>快照：${r.snapshot_count} 張（賠率 ${r.odds_snapshot_count}）</span>
+              <span>${r.latest_pool_win ? `獨贏池 ${fmtMoney(r.latest_pool_win)}` : "查看詳情 →"}</span>
+            </div>
+          </div>
+        `;
+      })
+      .join("");
+
+    return `
+      <div class="section-header">
+        <div>
+          <div class="section-title">${esc(latestDate)} ${esc(latestVenue)} 賽事總覽</div>
+          <div class="section-sub">點擊任一場次即可檢視五維評分、賠率走勢與凱利注碼建議</div>
+        </div>
+      </div>
+
+      <div class="kpi-grid">
+        <div class="kpi-card">
+          <div class="kpi-label">今日場次</div>
+          <div class="kpi-value">${races.length} 場</div>
+          <div class="kpi-sub">${esc(latestVenue)} ${esc(latestDate)}</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label">已完成量化分析</div>
+          <div class="kpi-value">${analyzed} / ${races.length}</div>
+          <div class="kpi-sub">含賠率快照 ${withOdds} 場</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label">累積快照數</div>
+          <div class="kpi-value">${totalSnaps}</div>
+          <div class="kpi-sub">Tipsme + DATA4MULA</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label">資金異動訊號</div>
+          <div class="kpi-value">${(state.data.signals_feed || []).length}</div>
+          <div class="kpi-sub">STEAM / DRIFT / 超額落飛</div>
+        </div>
+      </div>
+
+      ${races.length ? `<div class="race-grid">${cards}</div>` : `<div class="panel empty-state">目前尚無賽事資料，請先執行 <code>python -m hra racecard</code> 與 <code>python -m hra export-app</code>。</div>`}
+      <div class="disclaimer">${DISCLAIMER}</div>
+    `;
+  }
+
+  function renderDetailView() {
+    const races = state.data.races || [];
+    if (!races.length) {
+      return `<div class="panel empty-state">尚無場次資料</div>`;
+    }
+    const current =
+      races.find((r) => r.race_key === state.selectedRaceKey) ||
+      races.find((r) => r.model) ||
+      races[0];
+    state.selectedRaceKey = current.race_key;
+
+    const chips = races
+      .map(
+        (r) =>
+          `<button class="chip ${r.race_key === current.race_key ? "active" : ""}" data-select-race="${esc(r.race_key)}">R${r.race_no} ${esc(r.post_time || "")}</button>`
+      )
+      .join("");
+
+    const m = current.model;
+    const poolLine =
+      current.latest_pool_win || current.latest_pool_pla
+        ? `獨贏彩池：<strong>${fmtMoney(current.latest_pool_win)}</strong>　｜　位置彩池：<strong>${fmtMoney(current.latest_pool_pla)}</strong>`
+        : "尚未取得彩池總額";
+
+    let bodyHtml = "";
+    if (m && m.rows) {
+      const sorted = [...m.rows].sort((a, b) => (b.ev ?? -999) - (a.ev ?? -999));
+      const rowsHtml = sorted
+        .map((r) => {
+          const jk = r.jockey_allowance ? `${r.jockey}(${r.jockey_allowance})` : r.jockey || "-";
+          const trend =
+            r.first_win && r.win_odds && r.odds_chg_vs_first !== null
+              ? `${r.first_win.toFixed(1)}→${r.win_odds.toFixed(1)} (${(r.odds_chg_vs_first * 100 >= 0 ? "+" : "") + (r.odds_chg_vs_first * 100).toFixed(0)}%)`
+              : r.win_odds
+              ? `${r.win_odds.toFixed(1)} (無走勢)`
+              : "-";
+          return `
+            <tr>
+              <td><strong>${r.no} ${esc(r.name)}</strong></td>
+              <td class="num">${r.draw || "-"}/${r.weight_lb || "-"}</td>
+              <td>${esc(jk)} / ${esc(r.trainer || "-")}</td>
+              <td class="num">${r.strength_score.toFixed(1)}</td>
+              <td class="num">${fmtPct(r.prob)}</td>
+              <td class="num">${fmtPct(r.implied_prob)}</td>
+              <td class="num"><strong>${r.win_odds ? r.win_odds.toFixed(1) : "-"}</strong></td>
+              <td>${esc(trend)}</td>
+              <td>${renderSignalTags(r.flow_signals, r.is_value, r.overbet)}</td>
+              <td class="num ${r.ev > 0 ? "ev-pos" : "ev-neg"}">${fmtEv(r.ev)}</td>
+              <td class="num">${fmtPct(r.kelly_5pct, 2)} / ${fmtPct(r.kelly_3pct, 2)}</td>
+            </tr>
+          `;
+        })
+        .join("");
+
+      const overbets = m.rows.filter((r) => r.overbet);
+      const overbetHtml = overbets.length
+        ? overbets
+            .map(
+              (r) =>
+                `<div class="alert-box alert-danger"><strong>熱門溢價懲罰（禁獨膽）：</strong>${r.no}號 ${esc(r.name)}（賠率 ${r.win_odds.toFixed(1)}，${esc(r.overbet_reasons.join("、"))}）→ 預估勝率已下修 20% 並重分配。</div>`
+            )
+            .join("")
+        : "";
+
+      const mfNotes = [];
+      m.rows.forEach((r) => {
+        (r.moneyflow_notes || []).forEach((n) => {
+          mfNotes.push(`<div><strong>${r.no}號 ${esc(r.name)}</strong> <span class="tag">${esc(n.source)}</span> ${esc(n.text || "")}</div>`);
+        });
+      });
+
+      const tp = current.top_pick;
+      bodyHtml = `
+        <div class="panel">
+          <div class="panel-title">1. 賽事劇本與步速預判</div>
+          <div class="alert-box note-pre">${esc(m.race_note || "暫無額外步速備註。")}</div>
+          ${overbetHtml ? `<div style="margin-top:10px;display:flex;flex-direction:column;gap:8px;">${overbetHtml}</div>` : ""}
+        </div>
+
+        ${
+          tp
+            ? `<div class="panel">
+                <div class="panel-title">核心結論速覽</div>
+                <div class="kpi-grid">
+                  <div class="kpi-card">
+                    <div class="kpi-label">首選重心馬</div>
+                    <div class="kpi-value" style="font-size:18px;">${tp.no}號 ${esc(tp.name)}</div>
+                    <div class="kpi-sub">實力分 ${tp.strength_score.toFixed(1)} · 勝率 ${fmtPct(tp.prob)}</div>
+                  </div>
+                  <div class="kpi-card">
+                    <div class="kpi-label">參考賠率 / EV</div>
+                    <div class="kpi-value ${tp.ev > 0 ? "ev-pos" : ""}">${tp.win_odds ? tp.win_odds.toFixed(1) : "-"} / ${fmtEv(tp.ev)}</div>
+                    <div class="kpi-sub">1/4 凱利建議 ${fmtPct(tp.kelly_5pct, 2)}</div>
+                  </div>
+                  <div class="kpi-card">
+                    <div class="kpi-label">單場總注碼（5% / 3%）</div>
+                    <div class="kpi-value" style="font-size:18px;">${fmtPct(m.kelly_5pct_sum, 2)} / ${fmtPct(m.kelly_3pct_sum, 2)}</div>
+                    <div class="kpi-sub">嚴守 3%–5% 上限</div>
+                  </div>
+                </div>
+              </div>`
+            : ""
+        }
+
+        <div class="panel">
+          <div class="panel-title">2. 全場量化評分與價值對比表</div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>馬號馬名</th>
+                  <th class="num">檔/磅</th>
+                  <th>騎練</th>
+                  <th class="num">實力分</th>
+                  <th class="num">修正勝率</th>
+                  <th class="num">隱含勝率</th>
+                  <th class="num">賠率</th>
+                  <th>賠率走勢</th>
+                  <th>資金訊號</th>
+                  <th class="num">EV</th>
+                  <th class="num">1/4凱利(5%/3%)</th>
+                </tr>
+              </thead>
+              <tbody>${rowsHtml}</tbody>
+            </table>
+          </div>
+        </div>
+
+        ${
+          mfNotes.length
+            ? `<div class="panel">
+                <div class="panel-title">3. 外部資金流向紀錄（DATA4MULA）</div>
+                <div style="font-size:13px;display:flex;flex-direction:column;gap:6px;">${mfNotes.join("")}</div>
+              </div>`
+            : ""
+        }
+      `;
+    } else {
+      const rRows = (current.runners || [])
+        .map((r) => {
+          const jk = r.jockey_allowance ? `${r.jockey}(${r.jockey_allowance})` : r.jockey || "-";
+          return `
+            <tr>
+              <td><strong>${r.no} ${esc(r.name)}</strong></td>
+              <td class="num">${r.draw || "-"}</td>
+              <td class="num">${r.weight_lb || "-"}</td>
+              <td>${esc(jk)} / ${esc(r.trainer || "-")}</td>
+              <td class="num">${r.rating ?? "-"}</td>
+              <td class="num">${r.declared_wt ?? "-"}${r.declared_wt_delta !== null && r.declared_wt_delta !== undefined ? ` (${r.declared_wt_delta >= 0 ? "+" : ""}${r.declared_wt_delta})` : ""}</td>
+              <td>${esc(r.last6 || "-")}</td>
+              <td>${esc(r.gear || "-")}</td>
+            </tr>
+          `;
+        })
+        .join("");
+      bodyHtml = `
+        <div class="panel">
+          <div class="panel-title">排位表（尚未執行量化評分）</div>
+          <div class="section-sub" style="margin-bottom:10px;">
+            預計快照節點：${(current.checkpoints || []).map((c) => `${c.label} (${c.time})`).join(" · ")}
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>馬號馬名</th>
+                  <th class="num">檔位</th>
+                  <th class="num">負磅</th>
+                  <th>騎練</th>
+                  <th class="num">評分</th>
+                  <th class="num">排位體重</th>
+                  <th>6次近績</th>
+                  <th>配備</th>
+                </tr>
+              </thead>
+              <tbody>${rRows}</tbody>
+            </table>
+          </div>
+        </div>
+      `;
+    }
+
+    return `
+      <div class="section-header">
+        <div>
+          <div class="section-title">第 ${current.race_no} 場 — ${esc(current.name)}</div>
+          <div class="section-sub">${esc(current.race_date)} · ${esc(current.venue_zh)} · 開跑 ${esc(current.post_time || "-")} · ${current.distance_m || "-"}米 ${esc(current.surface || "")} ${esc(current.going || "")} · ${poolLine}</div>
+        </div>
+      </div>
+      <div class="chip-row">${chips}</div>
+      ${bodyHtml}
+      <div class="disclaimer">${DISCLAIMER}</div>
+    `;
+  }
+
+  function renderFlowView() {
+    const sigs = state.data.signals_feed || [];
+    const items = sigs.length
+      ? sigs
+          .map(
+            (s) => `
+          <div class="feed-item" data-race-key="${esc(s.race_key)}" style="cursor:pointer;">
+            <div>
+              <div><strong>R${s.race_no} ${esc(s.race_name)} · ${s.no}號 ${esc(s.name)}</strong></div>
+              <div class="section-sub">
+                賠率 ${s.first_win ? s.first_win.toFixed(1) : "-"} → ${s.latest_win ? s.latest_win.toFixed(1) : "-"}
+                ${s.odds_chg_vs_first !== null && s.odds_chg_vs_first !== undefined ? ` (${(s.odds_chg_vs_first * 100 >= 0 ? "+" : "") + (s.odds_chg_vs_first * 100).toFixed(1)}%)` : ""}
+                ${s.flow_score !== null && s.flow_score !== undefined ? ` · 資金評分 ${s.flow_score.toFixed(1)}` : ""}
+              </div>
+            </div>
+            <div>${renderSignalTags(s.signals, false, false)}</div>
+          </div>
+        `
+          )
+          .join("")
+      : `<div class="panel empty-state">目前各場次尚未累積 ≥ 2 張賠率快照，因此暫無 <code>STEAM</code>／<code>LATE_STEAM</code>／<code>DRIFT</code>／<code>超額落飛</code> 異動訊號。等今晚 T-4h（14:40）與後續快照進來後會自動出現！</div>`;
+
+    return `
+      <div class="section-header">
+        <div>
+          <div class="section-title">跨場資金流向動態</div>
+          <div class="section-sub">自動彙整所有場次的 STEAM、LATE_STEAM、DRIFT、PLA_DIVERGE 與超額落飛訊號</div>
+        </div>
+      </div>
+      <div class="feed-list">${items}</div>
+    `;
+  }
+
+  function renderTimelineView() {
+    const tl = state.data.timeline || [];
+    const fixtures = state.data.upcoming_fixtures || [];
+
+    const tlHtml = tl.length
+      ? tl
+          .map(
+            (t) => `
+          <div class="feed-item">
+            <div>
+              <strong>R${t.race_no} ${esc(t.race_name)}</strong>
+              <span class="tag">${esc(t.source)}</span>
+              <div class="section-sub">
+                ${esc(t.captured_at)} ${t.minutes_to_post !== null && t.minutes_to_post !== undefined ? `· 距開跑 ${t.minutes_to_post} 分鐘` : ""}
+              </div>
+            </div>
+            <div class="section-sub" style="text-align:right;">
+              賠率 ${t.odds_count} 匹 · 資金註記 ${t.moneyflow_count} 筆
+              ${t.pool_win ? `<br/>獨贏池 ${fmtMoney(t.pool_win)}` : ""}
+            </div>
+          </div>
+        `
+          )
+          .join("")
+      : `<div class="empty-state">尚無快照紀錄</div>`;
+
+    const fxRows = fixtures
+      .map(
+        (f) => `
+        <tr>
+          <td><strong>${esc(f.date)} (${esc(f.weekday)})</strong></td>
+          <td>${esc(f.venue_zh)} (${esc(f.venue)})</td>
+          <td>${esc(f.note || "")}</td>
+        </tr>
+      `
+      )
+      .join("");
+
+    return `
+      <div class="section-header">
+        <div>
+          <div class="section-title">快照追蹤紀錄與賽期表</div>
+          <div class="section-sub">資料匯出時間：${esc(state.data.generated_at || "-")}（${esc(state.data.timezone || "Asia/Hong_Kong")}）</div>
+        </div>
+      </div>
+
+      <div class="panel">
+        <div class="panel-title">已擷取快照紀錄（最新在上）</div>
+        <div class="feed-list">${tlHtml}</div>
+      </div>
+
+      <div class="panel">
+        <div class="panel-title">近期香港賽馬日賽期表</div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>日期</th><th>馬場</th><th>備註</th></tr>
+            </thead>
+            <tbody>${fxRows}</tbody>
+          </table>
+        </div>
+      </div>
+    `;
+  }
+
+  function render() {
+    updateChrome();
+    const root = document.getElementById("contentArea");
+    if (!root) return;
+    if (state.view === "races") root.innerHTML = renderRacesView();
+    else if (state.view === "detail") root.innerHTML = renderDetailView();
+    else if (state.view === "flow") root.innerHTML = renderFlowView();
+    else root.innerHTML = renderTimelineView();
+
+    root.querySelectorAll("[data-race-key]").forEach((el) => {
+      el.addEventListener("click", () => {
+        state.selectedRaceKey = el.getAttribute("data-race-key");
+        state.view = "detail";
+        render();
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      });
+    });
+
+    root.querySelectorAll("[data-select-race]").forEach((el) => {
+      el.addEventListener("click", () => {
+        state.selectedRaceKey = el.getAttribute("data-select-race");
+        render();
+      });
+    });
+  }
+
+  function reloadData() {
+    const old = document.getElementById("raceflowFeedScript");
+    if (old) old.remove();
+    const s = document.createElement("script");
+    s.id = "raceflowFeedScript";
+    s.src = "data/feed.js?t=" + Date.now();
+    s.onload = () => {
+      if (window.RACEFLOW_DATA) {
+        state.data = window.RACEFLOW_DATA;
+      }
+      render();
+    };
+    s.onerror = () => render();
+    document.body.appendChild(s);
+  }
+
+  document.querySelectorAll(".nav-item, .mobile-nav-item").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      state.view = btn.getAttribute("data-view");
+      render();
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+  });
+
+  document.getElementById("themeToggleBtn")?.addEventListener("click", () => {
+    applyTheme(state.theme === "dark" ? "light" : "dark");
+  });
+
+  document.getElementById("refreshBtn")?.addEventListener("click", reloadData);
+
+  applyTheme(state.theme);
+  render();
+})();
