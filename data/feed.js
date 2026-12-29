@@ -1,5 +1,5 @@
 window.RACEFLOW_DATA = {
-  "generated_at": "2026-12-29 23:30:43",
+  "generated_at": "2026-12-29 23:35:25",
   "timezone": "Asia/Hong_Kong",
   "races": [
     {
@@ -20247,76 +20247,797 @@ window.RACEFLOW_DATA = {
       "moneyflow_count": 0
     }
   ],
+  "calendar_updated_at": "2026-12-29 23:35:03",
   "upcoming_fixtures": [
+    {
+      "date": "2026-12-02",
+      "weekday": "三",
+      "venue": "HV",
+      "venue_zh": "跑馬地",
+      "time_of_day": "N",
+      "meeting_type": "夜賽",
+      "surface": "草地",
+      "race_count": 9,
+      "group_races": [],
+      "note": "夜賽 · 草地 · 9 場"
+    },
+    {
+      "date": "2026-12-06",
+      "weekday": "日",
+      "venue": "ST",
+      "venue_zh": "沙田",
+      "time_of_day": "D",
+      "meeting_type": "日賽",
+      "surface": "草泥混合",
+      "race_count": 11,
+      "group_races": [],
+      "note": "日賽 · 草泥混合 · 11 場"
+    },
+    {
+      "date": "2026-12-09",
+      "weekday": "三",
+      "venue": "HV",
+      "venue_zh": "跑馬地",
+      "time_of_day": "N",
+      "meeting_type": "夜賽",
+      "surface": "草地",
+      "race_count": 9,
+      "group_races": [],
+      "note": "夜賽 · 草地 · 9 場"
+    },
+    {
+      "date": "2026-12-13",
+      "weekday": "日",
+      "venue": "ST",
+      "venue_zh": "沙田",
+      "time_of_day": "D",
+      "meeting_type": "日賽",
+      "surface": "草地",
+      "race_count": 10,
+      "group_races": [
+        "G1"
+      ],
+      "note": "日賽 · 草地 · 10 場 · G1"
+    },
+    {
+      "date": "2026-12-16",
+      "weekday": "三",
+      "venue": "HV",
+      "venue_zh": "跑馬地",
+      "time_of_day": "N",
+      "meeting_type": "夜賽",
+      "surface": "草地",
+      "race_count": 9,
+      "group_races": [],
+      "note": "夜賽 · 草地 · 9 場"
+    },
+    {
+      "date": "2026-12-20",
+      "weekday": "日",
+      "venue": "ST",
+      "venue_zh": "沙田",
+      "time_of_day": "D",
+      "meeting_type": "日賽",
+      "surface": "草泥混合",
+      "race_count": 11,
+      "group_races": [],
+      "note": "日賽 · 草泥混合 · 11 場"
+    },
+    {
+      "date": "2026-12-23",
+      "weekday": "三",
+      "venue": "HV",
+      "venue_zh": "跑馬地",
+      "time_of_day": "N",
+      "meeting_type": "夜賽",
+      "surface": "草地",
+      "race_count": 9,
+      "group_races": [],
+      "note": "夜賽 · 草地 · 9 場"
+    },
+    {
+      "date": "2026-12-26",
+      "weekday": "六",
+      "venue": "ST",
+      "venue_zh": "沙田",
+      "time_of_day": "D",
+      "meeting_type": "日賽",
+      "surface": "草泥混合",
+      "race_count": 11,
+      "group_races": [],
+      "note": "日賽 · 草泥混合 · 11 場"
+    },
     {
       "date": "2026-12-29",
       "weekday": "二",
       "venue": "HV",
       "venue_zh": "跑馬地",
-      "note": "夜賽（今日，9 場）"
+      "time_of_day": "N",
+      "meeting_type": "夜賽",
+      "surface": "草地",
+      "race_count": 9,
+      "group_races": [],
+      "note": "夜賽 · 草地 · 9 場"
     },
     {
       "date": "2027-01-01",
       "weekday": "五",
       "venue": "ST",
       "venue_zh": "沙田",
-      "note": "新年賽馬日"
+      "time_of_day": "D",
+      "meeting_type": "日賽",
+      "surface": "草地",
+      "race_count": 11,
+      "group_races": [
+        "G3"
+      ],
+      "note": "日賽 · 草地 · 11 場 · G3"
     },
     {
       "date": "2027-01-06",
       "weekday": "三",
       "venue": "HV",
       "venue_zh": "跑馬地",
-      "note": "夜賽"
+      "time_of_day": "N",
+      "meeting_type": "夜賽",
+      "surface": "草地",
+      "race_count": 9,
+      "group_races": [],
+      "note": "夜賽 · 草地 · 9 場"
     },
     {
       "date": "2027-01-10",
       "weekday": "日",
       "venue": "ST",
       "venue_zh": "沙田",
-      "note": "日賽"
+      "time_of_day": "D",
+      "meeting_type": "日賽",
+      "surface": "草泥混合",
+      "race_count": 11,
+      "group_races": [
+        "G3"
+      ],
+      "note": "日賽 · 草泥混合 · 11 場 · G3"
     },
     {
       "date": "2027-01-13",
       "weekday": "三",
       "venue": "HV",
       "venue_zh": "跑馬地",
-      "note": "夜賽・一月盃"
+      "time_of_day": "N",
+      "meeting_type": "夜賽",
+      "surface": "草地",
+      "race_count": 9,
+      "group_races": [
+        "G3"
+      ],
+      "note": "夜賽 · 草地 · 9 場 · G3"
     },
     {
       "date": "2027-01-17",
       "weekday": "日",
       "venue": "ST",
       "venue_zh": "沙田",
-      "note": "日賽"
+      "time_of_day": "D",
+      "meeting_type": "日賽",
+      "surface": "草泥混合",
+      "race_count": 11,
+      "group_races": [],
+      "note": "日賽 · 草泥混合 · 11 場"
     },
     {
       "date": "2027-01-20",
       "weekday": "三",
       "venue": "HV",
       "venue_zh": "跑馬地",
-      "note": "夜賽"
+      "time_of_day": "N",
+      "meeting_type": "夜賽",
+      "surface": "草地",
+      "race_count": 9,
+      "group_races": [],
+      "note": "夜賽 · 草地 · 9 場"
     },
     {
       "date": "2027-01-24",
       "weekday": "日",
       "venue": "ST",
       "venue_zh": "沙田",
-      "note": "百週年紀念短途盃"
+      "time_of_day": "D",
+      "meeting_type": "日賽",
+      "surface": "草地",
+      "race_count": 11,
+      "group_races": [
+        "G1"
+      ],
+      "note": "日賽 · 草地 · 11 場 · G1"
     },
     {
       "date": "2027-01-27",
       "weekday": "三",
       "venue": "HV",
       "venue_zh": "跑馬地",
-      "note": "夜賽"
+      "time_of_day": "N",
+      "meeting_type": "夜賽",
+      "surface": "草地",
+      "race_count": 9,
+      "group_races": [],
+      "note": "夜賽 · 草地 · 9 場"
     },
     {
       "date": "2027-01-31",
       "weekday": "日",
       "venue": "ST",
       "venue_zh": "沙田",
-      "note": "董事盃・香港經典一哩賽"
+      "time_of_day": "D",
+      "meeting_type": "日賽",
+      "surface": "草地",
+      "race_count": 11,
+      "group_races": [
+        "4YO",
+        "G1"
+      ],
+      "note": "日賽 · 草地 · 11 場 · 4YO・G1"
+    },
+    {
+      "date": "2027-02-03",
+      "weekday": "三",
+      "venue": "HV",
+      "venue_zh": "跑馬地",
+      "time_of_day": "N",
+      "meeting_type": "夜賽",
+      "surface": "草地",
+      "race_count": 9,
+      "group_races": [],
+      "note": "夜賽 · 草地 · 9 場"
+    },
+    {
+      "date": "2027-02-08",
+      "weekday": "一",
+      "venue": "ST",
+      "venue_zh": "沙田",
+      "time_of_day": "D",
+      "meeting_type": "日賽",
+      "surface": "草地",
+      "race_count": 11,
+      "group_races": [],
+      "note": "日賽 · 草地 · 11 場"
+    },
+    {
+      "date": "2027-02-11",
+      "weekday": "四",
+      "venue": "HV",
+      "venue_zh": "跑馬地",
+      "time_of_day": "N",
+      "meeting_type": "夜賽",
+      "surface": "草地",
+      "race_count": 9,
+      "group_races": [],
+      "note": "夜賽 · 草地 · 9 場"
+    },
+    {
+      "date": "2027-02-14",
+      "weekday": "日",
+      "venue": "ST",
+      "venue_zh": "沙田",
+      "time_of_day": "D",
+      "meeting_type": "日賽",
+      "surface": "草泥混合",
+      "race_count": 11,
+      "group_races": [
+        "G3"
+      ],
+      "note": "日賽 · 草泥混合 · 11 場 · G3"
+    },
+    {
+      "date": "2027-02-17",
+      "weekday": "三",
+      "venue": "HV",
+      "venue_zh": "跑馬地",
+      "time_of_day": "N",
+      "meeting_type": "夜賽",
+      "surface": "草地",
+      "race_count": 9,
+      "group_races": [],
+      "note": "夜賽 · 草地 · 9 場"
+    },
+    {
+      "date": "2027-02-21",
+      "weekday": "日",
+      "venue": "ST",
+      "venue_zh": "沙田",
+      "time_of_day": "D",
+      "meeting_type": "日賽",
+      "surface": "草泥混合",
+      "race_count": 11,
+      "group_races": [
+        "G1"
+      ],
+      "note": "日賽 · 草泥混合 · 11 場 · G1"
+    },
+    {
+      "date": "2027-02-24",
+      "weekday": "三",
+      "venue": "HV",
+      "venue_zh": "跑馬地",
+      "time_of_day": "N",
+      "meeting_type": "夜賽",
+      "surface": "草地",
+      "race_count": 9,
+      "group_races": [],
+      "note": "夜賽 · 草地 · 9 場"
+    },
+    {
+      "date": "2027-02-28",
+      "weekday": "日",
+      "venue": "ST",
+      "venue_zh": "沙田",
+      "time_of_day": "D",
+      "meeting_type": "日賽",
+      "surface": "草地",
+      "race_count": 11,
+      "group_races": [
+        "4YO",
+        "G1"
+      ],
+      "note": "日賽 · 草地 · 11 場 · 4YO・G1"
+    },
+    {
+      "date": "2027-03-03",
+      "weekday": "三",
+      "venue": "HV",
+      "venue_zh": "跑馬地",
+      "time_of_day": "N",
+      "meeting_type": "夜賽",
+      "surface": "草地",
+      "race_count": 9,
+      "group_races": [],
+      "note": "夜賽 · 草地 · 9 場"
+    },
+    {
+      "date": "2027-03-07",
+      "weekday": "日",
+      "venue": "ST",
+      "venue_zh": "沙田",
+      "time_of_day": "D",
+      "meeting_type": "日賽",
+      "surface": "草地",
+      "race_count": 11,
+      "group_races": [],
+      "note": "日賽 · 草地 · 11 場"
+    },
+    {
+      "date": "2027-03-10",
+      "weekday": "三",
+      "venue": "ST",
+      "venue_zh": "沙田",
+      "time_of_day": "N",
+      "meeting_type": "夜賽",
+      "surface": "全天候跑道",
+      "race_count": 9,
+      "group_races": [],
+      "note": "夜賽 · 全天候跑道 · 9 場"
+    },
+    {
+      "date": "2027-03-14",
+      "weekday": "日",
+      "venue": "ST",
+      "venue_zh": "沙田",
+      "time_of_day": "D",
+      "meeting_type": "日賽",
+      "surface": "草地",
+      "race_count": 11,
+      "group_races": [],
+      "note": "日賽 · 草地 · 11 場"
+    },
+    {
+      "date": "2027-03-17",
+      "weekday": "三",
+      "venue": "HV",
+      "venue_zh": "跑馬地",
+      "time_of_day": "N",
+      "meeting_type": "夜賽",
+      "surface": "草地",
+      "race_count": 9,
+      "group_races": [],
+      "note": "夜賽 · 草地 · 9 場"
+    },
+    {
+      "date": "2027-03-21",
+      "weekday": "日",
+      "venue": "ST",
+      "venue_zh": "沙田",
+      "time_of_day": "D",
+      "meeting_type": "日賽",
+      "surface": "草地",
+      "race_count": 11,
+      "group_races": [
+        "4YO"
+      ],
+      "note": "日賽 · 草地 · 11 場 · 4YO"
+    },
+    {
+      "date": "2027-03-24",
+      "weekday": "三",
+      "venue": "HV",
+      "venue_zh": "跑馬地",
+      "time_of_day": "N",
+      "meeting_type": "夜賽",
+      "surface": "草地",
+      "race_count": 9,
+      "group_races": [],
+      "note": "夜賽 · 草地 · 9 場"
+    },
+    {
+      "date": "2027-03-28",
+      "weekday": "日",
+      "venue": "ST",
+      "venue_zh": "沙田",
+      "time_of_day": "D",
+      "meeting_type": "日賽",
+      "surface": "草泥混合",
+      "race_count": 11,
+      "group_races": [],
+      "note": "日賽 · 草泥混合 · 11 場"
+    },
+    {
+      "date": "2027-03-31",
+      "weekday": "三",
+      "venue": "HV",
+      "venue_zh": "跑馬地",
+      "time_of_day": "N",
+      "meeting_type": "夜賽",
+      "surface": "草地",
+      "race_count": 9,
+      "group_races": [],
+      "note": "夜賽 · 草地 · 9 場"
+    },
+    {
+      "date": "2027-04-04",
+      "weekday": "日",
+      "venue": "ST",
+      "venue_zh": "沙田",
+      "time_of_day": "D",
+      "meeting_type": "日賽",
+      "surface": "草泥混合",
+      "race_count": null,
+      "group_races": [],
+      "note": "日賽 · 草泥混合"
+    },
+    {
+      "date": "2027-04-07",
+      "weekday": "三",
+      "venue": "HV",
+      "venue_zh": "跑馬地",
+      "time_of_day": "N",
+      "meeting_type": "夜賽",
+      "surface": "草地",
+      "race_count": null,
+      "group_races": [],
+      "note": "夜賽 · 草地"
+    },
+    {
+      "date": "2027-04-11",
+      "weekday": "日",
+      "venue": "ST",
+      "venue_zh": "沙田",
+      "time_of_day": "D",
+      "meeting_type": "日賽",
+      "surface": "草泥混合",
+      "race_count": null,
+      "group_races": [],
+      "note": "日賽 · 草泥混合"
+    },
+    {
+      "date": "2027-04-14",
+      "weekday": "三",
+      "venue": "HV",
+      "venue_zh": "跑馬地",
+      "time_of_day": "N",
+      "meeting_type": "夜賽",
+      "surface": "草地",
+      "race_count": null,
+      "group_races": [],
+      "note": "夜賽 · 草地"
+    },
+    {
+      "date": "2027-04-18",
+      "weekday": "日",
+      "venue": "ST",
+      "venue_zh": "沙田",
+      "time_of_day": "D",
+      "meeting_type": "日賽",
+      "surface": "草泥混合",
+      "race_count": null,
+      "group_races": [],
+      "note": "日賽 · 草泥混合"
+    },
+    {
+      "date": "2027-04-21",
+      "weekday": "三",
+      "venue": "HV",
+      "venue_zh": "跑馬地",
+      "time_of_day": "N",
+      "meeting_type": "夜賽",
+      "surface": "草地",
+      "race_count": null,
+      "group_races": [],
+      "note": "夜賽 · 草地"
+    },
+    {
+      "date": "2027-04-25",
+      "weekday": "日",
+      "venue": "ST",
+      "venue_zh": "沙田",
+      "time_of_day": "D",
+      "meeting_type": "日賽",
+      "surface": "草泥混合",
+      "race_count": null,
+      "group_races": [],
+      "note": "日賽 · 草泥混合"
+    },
+    {
+      "date": "2027-04-28",
+      "weekday": "三",
+      "venue": "ST",
+      "venue_zh": "沙田",
+      "time_of_day": "N",
+      "meeting_type": "夜賽",
+      "surface": "草泥混合",
+      "race_count": null,
+      "group_races": [],
+      "note": "夜賽 · 草泥混合"
+    },
+    {
+      "date": "2027-05-02",
+      "weekday": "日",
+      "venue": "ST",
+      "venue_zh": "沙田",
+      "time_of_day": "D",
+      "meeting_type": "日賽",
+      "surface": "草泥混合",
+      "race_count": null,
+      "group_races": [],
+      "note": "日賽 · 草泥混合"
+    },
+    {
+      "date": "2027-05-05",
+      "weekday": "三",
+      "venue": "HV",
+      "venue_zh": "跑馬地",
+      "time_of_day": "N",
+      "meeting_type": "夜賽",
+      "surface": "草地",
+      "race_count": null,
+      "group_races": [],
+      "note": "夜賽 · 草地"
+    },
+    {
+      "date": "2027-05-08",
+      "weekday": "六",
+      "venue": "ST",
+      "venue_zh": "沙田",
+      "time_of_day": "D",
+      "meeting_type": "日賽",
+      "surface": "草泥混合",
+      "race_count": null,
+      "group_races": [],
+      "note": "日賽 · 草泥混合"
+    },
+    {
+      "date": "2027-05-12",
+      "weekday": "三",
+      "venue": "HV",
+      "venue_zh": "跑馬地",
+      "time_of_day": "N",
+      "meeting_type": "夜賽",
+      "surface": "草地",
+      "race_count": null,
+      "group_races": [],
+      "note": "夜賽 · 草地"
+    },
+    {
+      "date": "2027-05-16",
+      "weekday": "日",
+      "venue": "ST",
+      "venue_zh": "沙田",
+      "time_of_day": "D",
+      "meeting_type": "日賽",
+      "surface": "草泥混合",
+      "race_count": null,
+      "group_races": [],
+      "note": "日賽 · 草泥混合"
+    },
+    {
+      "date": "2027-05-19",
+      "weekday": "三",
+      "venue": "HV",
+      "venue_zh": "跑馬地",
+      "time_of_day": "N",
+      "meeting_type": "夜賽",
+      "surface": "草地",
+      "race_count": null,
+      "group_races": [],
+      "note": "夜賽 · 草地"
+    },
+    {
+      "date": "2027-05-23",
+      "weekday": "日",
+      "venue": "ST",
+      "venue_zh": "沙田",
+      "time_of_day": "D",
+      "meeting_type": "日賽",
+      "surface": "草泥混合",
+      "race_count": null,
+      "group_races": [],
+      "note": "日賽 · 草泥混合"
+    },
+    {
+      "date": "2027-05-26",
+      "weekday": "三",
+      "venue": "HV",
+      "venue_zh": "跑馬地",
+      "time_of_day": "N",
+      "meeting_type": "夜賽",
+      "surface": "草地",
+      "race_count": null,
+      "group_races": [],
+      "note": "夜賽 · 草地"
+    },
+    {
+      "date": "2027-05-30",
+      "weekday": "日",
+      "venue": "ST",
+      "venue_zh": "沙田",
+      "time_of_day": "D",
+      "meeting_type": "日賽",
+      "surface": "草泥混合",
+      "race_count": null,
+      "group_races": [],
+      "note": "日賽 · 草泥混合"
+    },
+    {
+      "date": "2027-06-02",
+      "weekday": "三",
+      "venue": "HV",
+      "venue_zh": "跑馬地",
+      "time_of_day": "N",
+      "meeting_type": "夜賽",
+      "surface": "草地",
+      "race_count": null,
+      "group_races": [],
+      "note": "夜賽 · 草地"
+    },
+    {
+      "date": "2027-06-06",
+      "weekday": "日",
+      "venue": "ST",
+      "venue_zh": "沙田",
+      "time_of_day": "D",
+      "meeting_type": "日賽",
+      "surface": "草泥混合",
+      "race_count": null,
+      "group_races": [],
+      "note": "日賽 · 草泥混合"
+    },
+    {
+      "date": "2027-06-09",
+      "weekday": "三",
+      "venue": "HV",
+      "venue_zh": "跑馬地",
+      "time_of_day": "N",
+      "meeting_type": "夜賽",
+      "surface": "草地",
+      "race_count": null,
+      "group_races": [],
+      "note": "夜賽 · 草地"
+    },
+    {
+      "date": "2027-06-12",
+      "weekday": "六",
+      "venue": "ST",
+      "venue_zh": "沙田",
+      "time_of_day": "D",
+      "meeting_type": "日賽",
+      "surface": "草泥混合",
+      "race_count": null,
+      "group_races": [],
+      "note": "日賽 · 草泥混合"
+    },
+    {
+      "date": "2027-06-20",
+      "weekday": "日",
+      "venue": "ST",
+      "venue_zh": "沙田",
+      "time_of_day": "D",
+      "meeting_type": "日賽",
+      "surface": "草泥混合",
+      "race_count": null,
+      "group_races": [],
+      "note": "日賽 · 草泥混合"
+    },
+    {
+      "date": "2027-06-23",
+      "weekday": "三",
+      "venue": "HV",
+      "venue_zh": "跑馬地",
+      "time_of_day": "N",
+      "meeting_type": "夜賽",
+      "surface": "草地",
+      "race_count": null,
+      "group_races": [],
+      "note": "夜賽 · 草地"
+    },
+    {
+      "date": "2027-06-26",
+      "weekday": "六",
+      "venue": "ST",
+      "venue_zh": "沙田",
+      "time_of_day": "D",
+      "meeting_type": "日賽",
+      "surface": "草泥混合",
+      "race_count": null,
+      "group_races": [],
+      "note": "日賽 · 草泥混合"
+    },
+    {
+      "date": "2027-07-01",
+      "weekday": "四",
+      "venue": "ST",
+      "venue_zh": "沙田",
+      "time_of_day": "D",
+      "meeting_type": "日賽",
+      "surface": "草泥混合",
+      "race_count": null,
+      "group_races": [],
+      "note": "日賽 · 草泥混合"
+    },
+    {
+      "date": "2027-07-04",
+      "weekday": "日",
+      "venue": "ST",
+      "venue_zh": "沙田",
+      "time_of_day": "D",
+      "meeting_type": "日賽",
+      "surface": "草泥混合",
+      "race_count": null,
+      "group_races": [],
+      "note": "日賽 · 草泥混合"
+    },
+    {
+      "date": "2027-07-07",
+      "weekday": "三",
+      "venue": "HV",
+      "venue_zh": "跑馬地",
+      "time_of_day": "N",
+      "meeting_type": "夜賽",
+      "surface": "草地",
+      "race_count": null,
+      "group_races": [],
+      "note": "夜賽 · 草地"
+    },
+    {
+      "date": "2027-07-11",
+      "weekday": "日",
+      "venue": "ST",
+      "venue_zh": "沙田",
+      "time_of_day": "D",
+      "meeting_type": "日賽",
+      "surface": "草泥混合",
+      "race_count": null,
+      "group_races": [],
+      "note": "日賽 · 草泥混合"
+    },
+    {
+      "date": "2027-07-14",
+      "weekday": "三",
+      "venue": "HV",
+      "venue_zh": "跑馬地",
+      "time_of_day": "N",
+      "meeting_type": "夜賽",
+      "surface": "草地",
+      "race_count": null,
+      "group_races": [],
+      "note": "夜賽 · 草地"
     }
   ]
 };
