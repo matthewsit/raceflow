@@ -187,7 +187,7 @@ if (!data || typeof data !== "object" || Array.isArray(data)) {
 
           // prob is required and in [0, 1]
           if (!isFiniteNum(row.prob) || row.prob < 0 || row.prob > 1) {
-            errors.push(`${mrp}.prob is required and must be finite number in [0, 1]: ${row.prob}`);
+            errors.push(`${mrp}.prob invalid (required finite number in [0, 1]): ${row.prob}`);
           } else {
             probSum += row.prob;
           }
