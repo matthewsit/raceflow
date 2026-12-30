@@ -198,6 +198,11 @@ if (!data || typeof data !== "object" || Array.isArray(data)) {
               }
             }
           }
+          for (const ffield of ["ev", "strength_score", "kelly_fraction", "kelly_stake"]) {
+            if (row[ffield] !== undefined && row[ffield] !== null && !isFiniteNum(row[ffield])) {
+              errors.push(`${mrp}.${ffield} must be finite number: ${row[ffield]}`);
+            }
+          }
 
           totalModelRows += 1;
         });
@@ -217,7 +222,11 @@ if (!data || typeof data !== "object" || Array.isArray(data)) {
     } else {
         data.signals_feed.forEach((s, si) => {
           const sp = `signals_feed[${si}]`;
-          if (typeof s.race_key !== "string" || !s.race_key.trim()) errors.push(`${sp}.race_key required`);
+          if (typeof s.race_key !== "string" || !s.race_key.trim()) {
+            errors.push(`${sp}.race_key required`);
+          } else if (!raceKeys.has(s.race_key)) {
+            errors.push(`${sp}.race_key (${s.race_key}) does not match any race in races[]`);
+          }
           if (s.race_date !== undefined && !isValidYMD(s.race_date)) {
             errors.push(`${sp}.race_date invalid: ${s.race_date}`);
           }
@@ -233,6 +242,26 @@ if (!data || typeof data !== "object" || Array.isArray(data)) {
             errors.push(`${sp}.flow_score must be finite number`);
           }
         });
+    }
+
+    if (data.upcoming_fixtures !== undefined) {
+      if (!Array.isArray(data.upcoming_fixtures)) {
+        errors.push("upcoming_fixtures must be an array when present");
+      } else {
+        data.upcoming_fixtures.forEach((uf, ufi) => {
+          const ufp = `upcoming_fixtures[${ufi}]`;
+          if (uf && typeof uf === "object") {
+            if (uf.race_date !== undefined && !isValidYMD(uf.race_date)) {
+              errors.push(`${ufp}.race_date invalid: ${uf.race_date}`);
+            }
+            if (uf.venue !== undefined && (typeof uf.venue !== "string" || !uf.venue.trim())) {
+              errors.push(`${ufp}.venue must be non-empty string`);
+            }
+          } else {
+            errors.push(`${ufp} must be an object`);
+          }
+        });
+      }
     }
 
     // Validate timeline[] (REQUIRED array)
