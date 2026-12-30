@@ -7,67 +7,123 @@ import path from "node:path";
 
 const VALIDATOR = path.resolve("scripts/validate-feed.mjs");
 
-function runValidator(filePath) {
+function runValidator(filePath, extraArgs = []) {
   try {
-    const out = execFileSync(process.execPath, [VALIDATOR, filePath], { encoding: "utf8", stdio: "pipe" });
+    const out = execFileSync(process.execPath, [VALIDATOR, filePath, ...extraArgs], {
+      encoding: "utf8",
+      stdio: "pipe"
+    });
     return { status: 0, stdout: out, stderr: "" };
   } catch (err) {
     return { status: err.status ?? 1, stdout: err.stdout || "", stderr: err.stderr || "" };
   }
 }
 
-test("validator passes on valid minimal feed", () => {
-  const tmp = path.join(os.tmpdir(), "raceflow-valid-feed.js");
-  fs.writeFileSync(
-    tmp,
-    `window.RACEFLOW_DATA = {
-      generated_at: "2026-12-30 12:00:00",
-      timezone: "Asia/Hong_Kong",
-      races: [{
-        race_key: "20261230_ST_R1",
-        race_date: "2026-12-30",
-        venue: "ST",
-        race_no: 1,
-        name: "測試讓賽",
-        runners: [
-          { no: 1, name: "馬一", win_odds: 3.5 },
-          { no: 2, name: "馬二", win_odds: 8.0 }
-        ]
-      }]
-    };`,
-    "utf8"
-  );
-  const res = runValidator(tmp);
+function makeTempFeed(jsContent) {
+  const tmp = path.join(os.tmpdir(), `rf-test-${Date.now()}-${Math.random().toString(16).slice(2)}.js`);
+  fs.writeFileSync(tmp, jsContent, "utf8");
+  return tmp;
+}
+
+const VALID_BASE = {
+  generated_at: "2026-12-30 12:00:00",
+  timezone: "Asia/Hong_Kong",
+  races: [{
+    race_key: "20261230_ST_R1",
+    race_date: "2026-12-30",
+    venue: "ST",
+    race_no: 1,
+    name: "測試讓賽",
+    runners: [
+      { no: 1, name: "馬一" },
+      { no: 2, name: "馬二" }
+    ],
+    model: {
+      rows: [
+        { no: 1, name: "馬一", prob: 0.6, win_odds: 2.0 },
+        { no: 2, name: "馬二", prob: 0.4, win_odds: 3.0 }
+      ]
+    }
+  }],
+  signals_feed: [
+    { race_key: "20261230_ST_R1", race_date: "2026-12-30", race_no: 1, no: 1, name: "馬一", signals: ["STEAM"], first_win: 2.5, latest_win: 2.0, flow_score: 70 }
+  ],
+  timeline: [
+    { race_key: "20261230_ST_R1", race_date: "2026-12-30", race_no: 1, captured_at: "2026-12-30T11:50:00+08:00", source: "tipsme", pool_win: 100000, pool_pla: 80000 }
+  ]
+};
+
+test("validator passes valid feed with real model.rows, signals_feed, timeline", () => {
+  const tmp = makeTempFeed(`window.RACEFLOW_DATA = ${JSON.stringify(VALID_BASE)};`);
+  const res = runValidator(tmp, ["--now=2026-12-30T13:00:00+08:00"]);
   fs.unlinkSync(tmp);
   assert.equal(res.status, 0);
   assert.match(res.stdout, /\[OK\] Feed valid/);
 });
 
-test("validator rejects duplicate race_key and invalid win_odds", () => {
-  const tmp = path.join(os.tmpdir(), "raceflow-bad-feed.js");
-  fs.writeFileSync(
-    tmp,
-    `window.RACEFLOW_DATA = {
-      generated_at: "2026-12-30 12:00:00",
-      races: [
-        { race_key: "DUP", race_date: "2026-12-30", venue: "HV", race_no: 1, name: "A", runners: [{ no: 1, name: "M", win_odds: 0.5 }] },
-        { race_key: "DUP", race_date: "2026-12-30", venue: "HV", race_no: 2, name: "B", runners: [{ no: 1, name: "N" }] }
-      ]
-    };`,
-    "utf8"
-  );
-  const res = runValidator(tmp);
+test("rejects model.rows prob = 5 and broken probability sum", () => {
+  const bad = structuredClone(VALID_BASE);
+  bad.races[0].model.rows[0].prob = 5;
+  const tmp = makeTempFeed(`window.RACEFLOW_DATA = ${JSON.stringify(bad)};`);
+  const res = runValidator(tmp, ["--now=2026-12-30T13:00:00+08:00"]);
   fs.unlinkSync(tmp);
   assert.notEqual(res.status, 0);
-  assert.match(res.stderr, /Duplicate race_key/);
-  assert.match(res.stderr, /win_odds out of reasonable range/);
+  assert.match(res.stderr, /model\.rows\[0\]\.prob invalid/);
+  assert.match(res.stderr, /prob sum/);
 });
 
-test("validator rejects empty races array", () => {
-  const tmp = path.join(os.tmpdir(), "raceflow-empty-feed.js");
-  fs.writeFileSync(tmp, `window.RACEFLOW_DATA = { generated_at: "2026-12-30 12:00:00", races: [] };`, "utf8");
-  const res = runValidator(tmp);
+test("rejects model.rows win_odds = 0.5", () => {
+  const bad = structuredClone(VALID_BASE);
+  bad.races[0].model.rows[0].win_odds = 0.5;
+  const tmp = makeTempFeed(`window.RACEFLOW_DATA = ${JSON.stringify(bad)};`);
+  const res = runValidator(tmp, ["--now=2026-12-30T13:00:00+08:00"]);
   fs.unlinkSync(tmp);
   assert.notEqual(res.status, 0);
-  assert.match(res.stderr, /non-empty array/);
+  assert.match(res.stderr, /win_odds invalid/);
+});
+
+test("rejects NaN in model.rows.win_odds / prob", () => {
+  const tmp = makeTempFeed(
+    `window.RACEFLOW_DATA = { generated_at: "2026-12-30 12:00:00", races: [{ race_key: "R1", race_date: "2026-12-30", venue: "ST", race_no: 1, name: "A", runners: [{ no: 1, name: "M" }], model: { rows: [{ no: 1, name: "M", prob: 1.0, win_odds: NaN }] } }] };`
+  );
+  const res = runValidator(tmp, ["--now=2026-12-30T13:00:00+08:00"]);
+  fs.unlinkSync(tmp);
+  assert.notEqual(res.status, 0);
+  assert.match(res.stderr, /win_odds invalid/);
+});
+
+test("rejects impossible race_date 2026-99-99", () => {
+  const bad = structuredClone(VALID_BASE);
+  bad.races[0].race_date = "2026-99-99";
+  const tmp = makeTempFeed(`window.RACEFLOW_DATA = ${JSON.stringify(bad)};`);
+  const res = runValidator(tmp, ["--now=2026-12-30T13:00:00+08:00"]);
+  fs.unlinkSync(tmp);
+  assert.notEqual(res.status, 0);
+  assert.match(res.stderr, /race_date is not a valid calendar date/);
+});
+
+test("rejects invalid generated_at 'not-a-date'", () => {
+  const bad = structuredClone(VALID_BASE);
+  bad.generated_at = "not-a-date";
+  const tmp = makeTempFeed(`window.RACEFLOW_DATA = ${JSON.stringify(bad)};`);
+  const res = runValidator(tmp, ["--now=2026-12-30T13:00:00+08:00"]);
+  fs.unlinkSync(tmp);
+  assert.notEqual(res.status, 0);
+  assert.match(res.stderr, /generated_at is missing or invalid date/);
+});
+
+test("warns or fails on stale 2020 snapshot with injectable --now", () => {
+  const stale = structuredClone(VALID_BASE);
+  stale.generated_at = "2020-01-01 12:00:00";
+  const tmp = makeTempFeed(`window.RACEFLOW_DATA = ${JSON.stringify(stale)};`);
+
+  const warnRes = runValidator(tmp, ["--now=2026-12-30T13:00:00+08:00", "--max-age-hours=168"]);
+  assert.equal(warnRes.status, 0);
+  assert.match(warnRes.stderr, /\[WARN\] Snapshot is/);
+
+  const failRes = runValidator(tmp, ["--now=2026-12-30T13:00:00+08:00", "--max-age-hours=168", "--fail-on-stale"]);
+  assert.notEqual(failRes.status, 0);
+  assert.match(failRes.stderr, /Snapshot is/);
+
+  fs.unlinkSync(tmp);
 });
