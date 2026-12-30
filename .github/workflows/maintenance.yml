@@ -1,0 +1,47 @@
+name: Weekly Maintenance
+
+on:
+  schedule:
+    # Every Monday 09:00 HKT (01:00 UTC)
+    - cron: "0 1 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  health-check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Feed schema & freshness check (warn > 168h)
+        run: |
+          echo "## RaceFlow Weekly Maintenance Summary" >> "$GITHUB_STEP_SUMMARY"
+          OUT=$(node scripts/validate-feed.mjs data/feed.js 168 2>&1)
+          echo "$OUT"
+          echo '```' >> "$GITHUB_STEP_SUMMARY"
+          echo "$OUT" >> "$GITHUB_STEP_SUMMARY"
+          echo '```' >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Feed validator tests
+        run: |
+          node --test tests/feed.test.mjs
+          echo "- Validator tests: passed" >> "$GITHUB_STEP_SUMMARY"
+
+      - name: PWA & SW hygiene check
+        run: |
+          node --check js/app.js sw.js
+          if grep -q "user-scalable=no" index.html; then
+            echo "ERROR: user-scalable=no found in index.html"
+            exit 1
+          fi
+          if ! grep -q "cache.put" sw.js; then
+            echo "ERROR: sw.js missing cache.put for data/feed.js"
+            exit 1
+          fi
+          echo "- SW caching & viewport hygiene: passed" >> "$GITHUB_STEP_SUMMARY"
