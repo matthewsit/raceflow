@@ -46,6 +46,19 @@
     if (btn) btn.textContent = t === "dark" ? "☀️" : "🌙";
   }
 
+  const STALE_WARN_HOURS = 168;
+
+  function formatGeneratedAtStatus(generatedAt) {
+    if (!generatedAt) return { text: "無資料", isStale: true, ageHours: Infinity };
+    const ts = Date.parse(generatedAt.replace(" ", "T") + (generatedAt.includes("+") || generatedAt.endsWith("Z") ? "" : "+08:00"));
+    if (Number.isNaN(ts)) return { text: generatedAt, isStale: true, ageHours: Infinity };
+    const ageHours = Math.max(0, (Date.now() - ts) / 3600000);
+    const ageLabel = ageHours < 1 ? `${Math.round(ageHours * 60)} 分鐘前` : `${ageHours.toFixed(1)} 小時前`;
+    const isStale = ageHours > STALE_WARN_HOURS;
+    const text = isStale ? `⚠️ 數據已過期 (${generatedAt} · ${ageLabel})` : `${generatedAt} (${ageLabel})`;
+    return { text, isStale, ageHours };
+  }
+
   function updateChrome() {
     const d = state.data;
     const races = d.races || [];
@@ -54,7 +67,9 @@
 
     const updatedEl = document.getElementById("lastUpdatedText");
     if (updatedEl) {
-      updatedEl.textContent = d.generated_at ? d.generated_at.slice(5, 16) : "無資料";
+      const status = formatGeneratedAtStatus(d.generated_at);
+      updatedEl.textContent = status.text;
+      updatedEl.classList.toggle("stale-warning", status.isStale);
     }
     const rBadge = document.getElementById("raceCountBadge");
     if (rBadge) rBadge.textContent = String(races.length);

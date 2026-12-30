@@ -1,9 +1,10 @@
-const CACHE_NAME = "raceflow-shell-v3";
+const CACHE_NAME = "raceflow-shell-v4";
 const SHELL_ASSETS = [
   "./",
   "./index.html",
   "./styles.css",
   "./js/app.js",
+  "./data/feed.js",
   "./manifest.json",
   "./icon.svg"
 ];

@@ -20,10 +20,12 @@ jobs:
         with:
           node-version: "22"
 
-      - name: Stage A2 Red check (prove old validator missed bad model.rows / dates)
+      - name: Validate production feed schema (real model.rows / signals / timeline)
+        run: node scripts/validate-feed.mjs data/feed.js --now="$(date -u +%Y-%m-%dT%H:%M:%SZ)" --max-age-hours=168
+
+      - name: Reject bad feed fixture (CI gate)
         run: |
-          if git show origin/main:scripts/validate-feed.mjs > /tmp/old-validate-feed.mjs 2>/dev/null; then
-            cat > /tmp/red-feed.js <<'EOF'
+          cat > /tmp/bad-feed.js <<'EOF'
           window.RACEFLOW_DATA = {
             generated_at: "not-a-date",
             races: [{
@@ -34,15 +36,16 @@ jobs:
               name: "Bad",
               runners: [{ no: 1, name: "M" }],
               model: { rows: [{ no: 1, name: "M", prob: 5, win_odds: 0.5 }] }
-            }]
+            }],
+            signals_feed: [],
+            timeline: []
           };
           EOF
-            echo "[RED PROOF] old validator result on prob=5 / odds=0.5 / 2026-99-99:"
-            node /tmp/old-validate-feed.mjs /tmp/red-feed.js || true
+          if node scripts/validate-feed.mjs /tmp/bad-feed.js; then
+            echo "ERROR: feed validator accepted invalid fixture!"
+            exit 1
           fi
-
-      - name: Validate production feed schema (real model.rows / signals / timeline)
-        run: node scripts/validate-feed.mjs data/feed.js --now="$(date -u +%Y-%m-%dT%H:%M:%SZ)" --max-age-hours=168
+          echo "[OK] bad feed fixture rejected as expected"
 
       - name: Run hardened feed validator tests (GREEN)
         run: node --test tests/feed.test.mjs
