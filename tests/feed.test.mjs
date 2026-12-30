@@ -126,7 +126,7 @@ test("warns or fails on stale 2020 snapshot with injectable --now", () => {
 test("P0-3: rejects missing model, missing prob, missing win_odds, runner mismatch, or missing signals_feed/timeline", () => {
   const cases = [
     ["missing model", (d) => { delete d.races[0].model; }, /model is required/],
-    ["missing prob", (d) => { delete d.races[0].model.rows[0].prob; }, /prob is required/],
+    ["missing prob", (d) => { delete d.races[0].model.rows[0].prob; }, /prob invalid/],
     ["missing win_odds without odds_pending", (d) => { delete d.races[0].model.rows[0].win_odds; }, /win_odds is required/],
     ["runner no mismatch", (d) => { d.races[0].model.rows[0].no = 99; }, /does not match any runner/],
     ["missing signals_feed", (d) => { delete d.signals_feed; }, /signals_feed is required/],
