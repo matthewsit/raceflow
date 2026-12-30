@@ -1,0 +1,42 @@
+name: CI
+
+on:
+  push:
+    branches: ["**"]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  validate-and-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Validate production feed schema
+        run: node scripts/validate-feed.mjs data/feed.js
+
+      - name: Run feed validator unit tests
+        run: node --test tests/feed.test.mjs
+
+      - name: Check JS syntax
+        run: |
+          node --check js/app.js
+          node --check sw.js
+
+      - name: Check viewport zoom and SW feed caching
+        run: |
+          if grep -q "user-scalable=no" index.html; then
+            echo "ERROR: user-scalable=no found in index.html"
+            exit 1
+          fi
+          if ! grep -q "cache.put" sw.js; then
+            echo "ERROR: sw.js does not cache data/feed.js responses"
+            exit 1
+          fi
+          echo "OK: viewport and SW checks passed"

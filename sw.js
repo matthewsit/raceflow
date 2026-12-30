@@ -1,5 +1,6 @@
-const CACHE_NAME = "raceflow-shell-v1";
+const CACHE_NAME = "raceflow-shell-v2";
 const SHELL_ASSETS = [
+  "./",
   "./index.html",
   "./styles.css",
   "./js/app.js",
@@ -24,15 +25,36 @@ self.addEventListener("activate", (event) => {
 });
 
 self.addEventListener("fetch", (event) => {
+  if (event.request.method !== "GET") return;
   const url = event.request.url;
-  // 資料檔一律 network-first，確保每次重新整理都讀到最新快照
+
+  // 資料檔 network-first：成功取得後寫入快取，離線時可退回最後一份有效快照
   if (url.includes("data/feed.js")) {
     event.respondWith(
-      fetch(event.request).catch(() => caches.match(event.request))
+      fetch(event.request)
+        .then((networkRes) => {
+          if (networkRes && networkRes.ok) {
+            const copy = networkRes.clone();
+            caches.open(CACHE_NAME).then((cache) => cache.put(event.request, copy));
+          }
+          return networkRes;
+        })
+        .catch(() => caches.match(event.request))
     );
     return;
   }
+
   event.respondWith(
-    caches.match(event.request).then((cached) => cached || fetch(event.request))
+    caches.match(event.request).then(
+      (cached) =>
+        cached ||
+        fetch(event.request).then((networkRes) => {
+          if (networkRes && networkRes.ok && url.startsWith(self.location.origin)) {
+            const copy = networkRes.clone();
+            caches.open(CACHE_NAME).then((cache) => cache.put(event.request, copy));
+          }
+          return networkRes;
+        })
+    )
   );
 });
