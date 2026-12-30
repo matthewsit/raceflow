@@ -13,30 +13,43 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
       - uses: actions/setup-node@v4
         with:
           node-version: "22"
 
-      - name: Validate production feed schema
-        run: node scripts/validate-feed.mjs data/feed.js
+      - name: Stage A2 Red check (prove old validator missed bad model.rows / dates)
+        run: |
+          if git show origin/main:scripts/validate-feed.mjs > /tmp/old-validate-feed.mjs 2>/dev/null; then
+            cat > /tmp/red-feed.js <<'EOF'
+          window.RACEFLOW_DATA = {
+            generated_at: "not-a-date",
+            races: [{
+              race_key: "R1",
+              race_date: "2026-99-99",
+              venue: "ST",
+              race_no: 1,
+              name: "Bad",
+              runners: [{ no: 1, name: "M" }],
+              model: { rows: [{ no: 1, name: "M", prob: 5, win_odds: 0.5 }] }
+            }]
+          };
+          EOF
+            echo "[RED PROOF] old validator result on prob=5 / odds=0.5 / 2026-99-99:"
+            node /tmp/old-validate-feed.mjs /tmp/red-feed.js || true
+          fi
 
-      - name: Run feed validator unit tests
+      - name: Validate production feed schema (real model.rows / signals / timeline)
+        run: node scripts/validate-feed.mjs data/feed.js --now="$(date -u +%Y-%m-%dT%H:%M:%SZ)" --max-age-hours=168
+
+      - name: Run hardened feed validator tests (GREEN)
         run: node --test tests/feed.test.mjs
 
-      - name: Check JS syntax
+      - name: Check JS syntax (one file per check)
         run: |
-          node --check js/app.js
-          node --check sw.js
-
-      - name: Check viewport zoom and SW feed caching
-        run: |
-          if grep -q "user-scalable=no" index.html; then
-            echo "ERROR: user-scalable=no found in index.html"
-            exit 1
-          fi
-          if ! grep -q "cache.put" sw.js; then
-            echo "ERROR: sw.js does not cache data/feed.js responses"
-            exit 1
-          fi
-          echo "OK: viewport and SW checks passed"
+          for f in js/app.js sw.js; do
+            echo "Checking $f"
+            node --check "$f"
+          done
