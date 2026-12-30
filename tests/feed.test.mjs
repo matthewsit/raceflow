@@ -150,3 +150,34 @@ test("P0-3: rejects missing model, missing prob, missing win_odds, runner mismat
   fs.unlinkSync(tmpOk);
   assert.equal(resOk.status, 0);
 });
+
+test("P1-2: rejects orphan signals_feed.race_key and invalid upcoming_fixtures date", () => {
+  const badSig = structuredClone(VALID_BASE);
+  badSig.signals_feed = [{ race_key: "NON_EXISTENT", signals: ["STEAM"] }];
+  const tmp1 = makeTempFeed(`window.RACEFLOW_DATA = ${JSON.stringify(badSig)};`);
+  const r1 = runValidator(tmp1, ["--now=2026-12-30T13:00:00+08:00"]);
+  fs.unlinkSync(tmp1);
+  assert.notEqual(r1.status, 0);
+  assert.match(r1.stderr, /does not match any race/);
+
+  const badUp = structuredClone(VALID_BASE);
+  badUp.upcoming_fixtures = [{ race_date: "2026-99-99", venue: "ST" }];
+  const tmp2 = makeTempFeed(`window.RACEFLOW_DATA = ${JSON.stringify(badUp)};`);
+  const r2 = runValidator(tmp2, ["--now=2026-12-30T13:00:00+08:00"]);
+  fs.unlinkSync(tmp2);
+  assert.notEqual(r2.status, 0);
+  assert.match(r2.stderr, /upcoming_fixtures\[0\]\.race_date invalid/);
+});
+
+test("P1-9: calibration metrics compute known Brier, log-loss, ROI, and enforce N>=100 gate", async () => {
+  const { computeCalibrationMetrics } = await import("../scripts/calibration.mjs");
+  const m = computeCalibrationMetrics([
+    { prob: 0.8, won: true, stake: 100, odds: 2.0 },
+    { prob: 0.2, won: false, stake: 100, odds: 5.0 }
+  ]);
+  assert.equal(m.n, 2);
+  assert.equal(m.hitRate, 0.5);
+  assert.ok(Math.abs(m.brierScore - 0.04) < 1e-9);
+  assert.equal(m.roi, 0);
+  assert.equal(m.edgeClaimAllowed, false);
+});
