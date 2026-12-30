@@ -1,4 +1,4 @@
-import test from "node:test";
+﻿import test from "node:test";
 import assert from "node:assert/strict";
 import { spawnSync } from "node:child_process";
 import fs from "node:fs";
@@ -121,4 +121,32 @@ test("warns or fails on stale 2020 snapshot with injectable --now", () => {
   assert.match(failRes.stderr, /Snapshot is/);
 
   fs.unlinkSync(tmp);
+});
+
+test("P0-3: rejects missing model, missing prob, missing win_odds, runner mismatch, or missing signals_feed/timeline", () => {
+  const cases = [
+    ["missing model", (d) => { delete d.races[0].model; }, /model is required/],
+    ["missing prob", (d) => { delete d.races[0].model.rows[0].prob; }, /prob invalid/],
+    ["missing win_odds without odds_pending", (d) => { delete d.races[0].model.rows[0].win_odds; }, /win_odds is required/],
+    ["runner no mismatch", (d) => { d.races[0].model.rows[0].no = 99; }, /does not match any runner/],
+    ["missing signals_feed", (d) => { delete d.signals_feed; }, /signals_feed is required/],
+    ["missing timeline", (d) => { delete d.timeline; }, /timeline is required/]
+  ];
+  for (const [label, mutate, rx] of cases) {
+    const bad = structuredClone(VALID_BASE);
+    mutate(bad);
+    const tmp = makeTempFeed(`window.RACEFLOW_DATA = ${JSON.stringify(bad)};`);
+    const res = runValidator(tmp, ["--now=2026-12-30T13:00:00+08:00"]);
+    fs.unlinkSync(tmp);
+    assert.notEqual(res.status, 0, `Expected failure for ${label}`);
+    assert.match(res.stderr, rx);
+  }
+
+  const pending = structuredClone(VALID_BASE);
+  delete pending.races[0].model.rows[0].win_odds;
+  pending.races[0].model.rows[0].odds_pending = true;
+  const tmpOk = makeTempFeed(`window.RACEFLOW_DATA = ${JSON.stringify(pending)};`);
+  const resOk = runValidator(tmpOk, ["--now=2026-12-30T13:00:00+08:00"]);
+  fs.unlinkSync(tmpOk);
+  assert.equal(resOk.status, 0);
 });

@@ -1,4 +1,4 @@
-import fs from "node:fs";
+﻿import fs from "node:fs";
 import path from "node:path";
 import vm from "node:vm";
 
@@ -121,10 +121,11 @@ if (!data || typeof data !== "object" || Array.isArray(data)) {
         errors.push(`${rp}.race_date is not a valid calendar date: ${race.race_date}`);
       }
 
+      let runnerNos = null;
       if (!Array.isArray(race.runners) || race.runners.length === 0) {
         errors.push(`${rp}.runners must be a non-empty array`);
       } else {
-        const runnerNos = new Set();
+        runnerNos = new Set();
         race.runners.forEach((r, rri) => {
           const rrp = `${rp}.runners[${rri}]`;
           if (!isFiniteNum(r.no) || !Number.isInteger(r.no) || r.no < 1) {
@@ -146,68 +147,74 @@ if (!data || typeof data !== "object" || Array.isArray(data)) {
         });
       }
 
-      // Validate real model odds & probability fields in race.model.rows[]
-      if (race.model !== undefined && race.model !== null) {
-        const mp = `${rp}.model`;
-        if (typeof race.model !== "object" || Array.isArray(race.model)) {
-          errors.push(`${mp} must be an object`);
-        } else if (!Array.isArray(race.model.rows) || race.model.rows.length === 0) {
-          errors.push(`${mp}.rows must be a non-empty array`);
-        } else {
-          let probSum = 0;
-          let hasAnyProb = false;
-          const rowNos = new Set();
+      // Validate real model odds & probability fields in race.model.rows[] (REQUIRED)
+      const mp = `${rp}.model`;
+      if (!race.model || typeof race.model !== "object" || Array.isArray(race.model)) {
+        errors.push(`${mp} is required and must be an object`);
+      } else if (!Array.isArray(race.model.rows) || race.model.rows.length === 0) {
+        errors.push(`${mp}.rows must be a non-empty array`);
+      } else {
+        let probSum = 0;
+        const rowNos = new Set();
 
-          race.model.rows.forEach((row, mri) => {
-            const mrp = `${mp}.rows[${mri}]`;
-            if (!isFiniteNum(row.no) || !Number.isInteger(row.no) || row.no < 1) {
-              errors.push(`${mrp}.no must be a positive integer`);
-            } else if (rowNos.has(row.no)) {
-              errors.push(`Duplicate model row no ${row.no} in ${race.race_key}`);
-            } else {
-              rowNos.add(row.no);
+        race.model.rows.forEach((row, mri) => {
+          const mrp = `${mp}.rows[${mri}]`;
+          if (!isFiniteNum(row.no) || !Number.isInteger(row.no) || row.no < 1) {
+            errors.push(`${mrp}.no must be a positive integer`);
+          } else if (rowNos.has(row.no)) {
+            errors.push(`Duplicate model row no ${row.no} in ${race.race_key}`);
+          } else {
+            rowNos.add(row.no);
+            if (runnerNos && !runnerNos.has(row.no)) {
+              errors.push(`${mrp}.no (${row.no}) does not match any runner in ${race.race_key}`);
             }
-            if (typeof row.name !== "string" || !row.name.trim()) {
-              errors.push(`${mrp}.name must be a non-empty string`);
-            }
-
-            // Odds fields (must be finite and > 1.0 when present)
-            for (const ofield of ["win_odds", "first_win", "min_win_seen"]) {
-              if (row[ofield] !== undefined && row[ofield] !== null) {
-                if (!isFiniteNum(row[ofield]) || row[ofield] <= 1.0 || row[ofield] > 1000) {
-                  errors.push(`${mrp}.${ofield} invalid (must be finite number in (1, 1000]): ${row[ofield]}`);
-                }
-              }
-            }
-
-            // Probability fields (must be finite in [0, 1])
-            for (const pfield of ["prob", "base_prob", "implied_prob", "market_prob"]) {
-              if (row[pfield] !== undefined && row[pfield] !== null) {
-                if (!isFiniteNum(row[pfield]) || row[pfield] < 0 || row[pfield] > 1) {
-                  errors.push(`${mrp}.${pfield} invalid (must be finite number in [0, 1]): ${row[pfield]}`);
-                }
-              }
-            }
-
-            if (isFiniteNum(row.prob)) {
-              probSum += row.prob;
-              hasAnyProb = true;
-            }
-            totalModelRows += 1;
-          });
-
-          if (hasAnyProb && Math.abs(probSum - 1.0) > PROB_SUM_TOL) {
-            errors.push(`${mp}.rows prob sum (${probSum.toFixed(6)}) deviates from 1.0 by more than ±${PROB_SUM_TOL}`);
           }
+          if (typeof row.name !== "string" || !row.name.trim()) {
+            errors.push(`${mrp}.name must be a non-empty string`);
+          }
+
+          // win_odds required unless odds_pending === true
+          if ((row.win_odds === undefined || row.win_odds === null) && row.odds_pending !== true) {
+            errors.push(`${mrp}.win_odds is required (or set odds_pending: true)`);
+          }
+          for (const ofield of ["win_odds", "first_win", "min_win_seen"]) {
+            if (row[ofield] !== undefined && row[ofield] !== null) {
+              if (!isFiniteNum(row[ofield]) || row[ofield] <= 1.0 || row[ofield] > 1000) {
+                errors.push(`${mrp}.${ofield} invalid (must be finite number in (1, 1000]): ${row[ofield]}`);
+              }
+            }
+          }
+
+          // prob is required and in [0, 1]
+          if (!isFiniteNum(row.prob) || row.prob < 0 || row.prob > 1) {
+            errors.push(`${mrp}.prob invalid (required finite number in [0, 1]): ${row.prob}`);
+          } else {
+            probSum += row.prob;
+          }
+          for (const pfield of ["base_prob", "implied_prob", "market_prob"]) {
+            if (row[pfield] !== undefined && row[pfield] !== null) {
+              if (!isFiniteNum(row[pfield]) || row[pfield] < 0 || row[pfield] > 1) {
+                errors.push(`${mrp}.${pfield} invalid (must be finite number in [0, 1]): ${row[pfield]}`);
+              }
+            }
+          }
+
+          totalModelRows += 1;
+        });
+
+        if (runnerNos && rowNos.size !== runnerNos.size) {
+          errors.push(`${mp}.rows count (${rowNos.size}) does not match runners count (${runnerNos.size}) in ${race.race_key}`);
+        }
+        if (Math.abs(probSum - 1.0) > PROB_SUM_TOL) {
+          errors.push(`${mp}.rows prob sum (${probSum.toFixed(6)}) deviates from 1.0 by more than ±${PROB_SUM_TOL}`);
         }
       }
     });
 
-    // Validate signals_feed[]
-    if (data.signals_feed !== undefined) {
-      if (!Array.isArray(data.signals_feed)) {
-        errors.push("signals_feed must be an array");
-      } else {
+    // Validate signals_feed[] (REQUIRED array)
+    if (!Array.isArray(data.signals_feed)) {
+      errors.push("signals_feed is required and must be an array");
+    } else {
         data.signals_feed.forEach((s, si) => {
           const sp = `signals_feed[${si}]`;
           if (typeof s.race_key !== "string" || !s.race_key.trim()) errors.push(`${sp}.race_key required`);
@@ -226,14 +233,12 @@ if (!data || typeof data !== "object" || Array.isArray(data)) {
             errors.push(`${sp}.flow_score must be finite number`);
           }
         });
-      }
     }
 
-    // Validate timeline[]
-    if (data.timeline !== undefined) {
-      if (!Array.isArray(data.timeline)) {
-        errors.push("timeline must be an array");
-      } else {
+    // Validate timeline[] (REQUIRED array)
+    if (!Array.isArray(data.timeline)) {
+      errors.push("timeline is required and must be an array");
+    } else {
         data.timeline.forEach((t, ti) => {
           const tp = `timeline[${ti}]`;
           if (typeof t.race_key !== "string" || !t.race_key.trim()) errors.push(`${tp}.race_key required`);
@@ -250,7 +255,6 @@ if (!data || typeof data !== "object" || Array.isArray(data)) {
             errors.push(`${tp}.pool_pla invalid: ${t.pool_pla}`);
           }
         });
-      }
     }
 
     if (errors.length === 0) {
