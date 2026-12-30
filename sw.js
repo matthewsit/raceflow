@@ -1,4 +1,4 @@
-const CACHE_NAME = "raceflow-shell-v2";
+const CACHE_NAME = "raceflow-shell-v3";
 const SHELL_ASSETS = [
   "./",
   "./index.html",
@@ -26,35 +26,38 @@ self.addEventListener("activate", (event) => {
 
 self.addEventListener("fetch", (event) => {
   if (event.request.method !== "GET") return;
-  const url = event.request.url;
+  const req = event.request;
+  const url = req.url;
 
-  // 資料檔 network-first：成功取得後寫入快取，離線時可退回最後一份有效快照
+  // 資料檔 network-first：以忽略 ?t=timestamp 的標準化 key 快取，確保更新與離線讀取對齊
   if (url.includes("data/feed.js")) {
     event.respondWith(
-      fetch(event.request)
+      fetch(req)
         .then((networkRes) => {
           if (networkRes && networkRes.ok) {
             const copy = networkRes.clone();
-            caches.open(CACHE_NAME).then((cache) => cache.put(event.request, copy));
+            caches.open(CACHE_NAME).then((cache) => cache.put("./data/feed.js", copy));
           }
           return networkRes;
         })
-        .catch(() => caches.match(event.request))
+        .catch(() => caches.match("./data/feed.js", { ignoreSearch: true }))
     );
     return;
   }
 
   event.respondWith(
-    caches.match(event.request).then(
+    caches.match(req, { ignoreSearch: true }).then(
       (cached) =>
         cached ||
-        fetch(event.request).then((networkRes) => {
-          if (networkRes && networkRes.ok && url.startsWith(self.location.origin)) {
-            const copy = networkRes.clone();
-            caches.open(CACHE_NAME).then((cache) => cache.put(event.request, copy));
-          }
-          return networkRes;
-        })
+        fetch(req)
+          .then((networkRes) => {
+            if (networkRes && networkRes.ok && url.startsWith(self.location.origin)) {
+              const copy = networkRes.clone();
+              caches.open(CACHE_NAME).then((cache) => cache.put(req, copy));
+            }
+            return networkRes;
+          })
+          .catch(() => (req.mode === "navigate" ? caches.match("./index.html") : undefined))
     )
   );
 });

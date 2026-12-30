@@ -22,7 +22,7 @@ jobs:
       - name: Feed schema & freshness check (warn > 168h)
         run: |
           echo "## RaceFlow Weekly Maintenance Summary" >> "$GITHUB_STEP_SUMMARY"
-          OUT=$(node scripts/validate-feed.mjs data/feed.js 168 2>&1)
+          OUT=$(node scripts/validate-feed.mjs data/feed.js --now="$(date -u +%Y-%m-%dT%H:%M:%SZ)" --max-age-hours=168 2>&1)
           echo "$OUT"
           echo '```' >> "$GITHUB_STEP_SUMMARY"
           echo "$OUT" >> "$GITHUB_STEP_SUMMARY"
@@ -33,15 +33,22 @@ jobs:
           node --test tests/feed.test.mjs
           echo "- Validator tests: passed" >> "$GITHUB_STEP_SUMMARY"
 
-      - name: PWA & SW hygiene check
+      - name: PWA & SW hygiene check (loop every JS file)
         run: |
-          node --check js/app.js sw.js
+          for f in js/app.js sw.js; do
+            echo "Checking syntax: $f"
+            node --check "$f"
+          done
           if grep -q "user-scalable=no" index.html; then
             echo "ERROR: user-scalable=no found in index.html"
             exit 1
           fi
           if ! grep -q "cache.put" sw.js; then
             echo "ERROR: sw.js missing cache.put for data/feed.js"
+            exit 1
+          fi
+          if ! grep -q "networkRes.ok" sw.js; then
+            echo "ERROR: sw.js must check networkRes.ok before caching"
             exit 1
           fi
           echo "- SW caching & viewport hygiene: passed" >> "$GITHUB_STEP_SUMMARY"
