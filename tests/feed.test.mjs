@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { execFileSync } from "node:child_process";
+import { spawnSync } from "node:child_process";
 import fs from "node:fs";
 import os from "node:os";
 import path from "node:path";
@@ -8,15 +8,10 @@ import path from "node:path";
 const VALIDATOR = path.resolve("scripts/validate-feed.mjs");
 
 function runValidator(filePath, extraArgs = []) {
-  try {
-    const out = execFileSync(process.execPath, [VALIDATOR, filePath, ...extraArgs], {
-      encoding: "utf8",
-      stdio: "pipe"
-    });
-    return { status: 0, stdout: out, stderr: "" };
-  } catch (err) {
-    return { status: err.status ?? 1, stdout: err.stdout || "", stderr: err.stderr || "" };
-  }
+  const res = spawnSync(process.execPath, [VALIDATOR, filePath, ...extraArgs], {
+    encoding: "utf8"
+  });
+  return { status: res.status ?? 1, stdout: res.stdout || "", stderr: res.stderr || "" };
 }
 
 function makeTempFeed(jsContent) {
