@@ -1,7 +1,7836 @@
 window.RACEFLOW_DATA = {
-  "generated_at": "2026-12-29 23:35:25",
+  "generated_at": "2027-01-01 01:18:05",
   "timezone": "Asia/Hong_Kong",
   "races": [
+    {
+      "race_key": "20270101_ST_R1",
+      "race_date": "2027-01-01",
+      "venue": "ST",
+      "venue_zh": "沙田",
+      "race_no": 1,
+      "name": "白樺讓賽",
+      "post_time": "12:30",
+      "surface": "草地",
+      "course": "B+2",
+      "distance_m": 1000,
+      "going": "好地",
+      "class": "第五班",
+      "rating_band": "40-0",
+      "prize": "$875,000",
+      "runners": [
+        {
+          "race_key": "20270101_ST_R1",
+          "no": 1,
+          "name": "鄉村樂韻",
+          "brand": "H436",
+          "draw": 9,
+          "weight_lb": 135,
+          "jockey": "袁幸堯",
+          "jockey_allowance": -7,
+          "trainer": "蔡約翰",
+          "rating": 40,
+          "rating_delta": 1,
+          "declared_wt": 1155,
+          "declared_wt_delta": -15,
+          "last6": "2/3/1/8/5/10",
+          "best_time": "0.57.25",
+          "age": 6,
+          "days_since_last": 177,
+          "gear": "E",
+          "raw_json": "{\"no\": 1, \"name\": \"鄉村樂韻\", \"brand\": \"H436\", \"draw\": 9, \"weight_lb\": 135, \"jockey\": \"袁幸堯\", \"jockey_allowance\": -7, \"trainer\": \"蔡約翰\", \"rating\": 40, \"rating_delta\": 1, \"declared_wt\": 1155, \"declared_wt_delta\": -15, \"last6\": \"2/3/1/8/5/10\", \"best_time\": \"0.57.25\", \"age\": 6, \"days_since_last\": 177, \"gear\": \"E\"}"
+        },
+        {
+          "race_key": "20270101_ST_R1",
+          "no": 2,
+          "name": "摯友心得",
+          "brand": "K263",
+          "draw": 3,
+          "weight_lb": 134,
+          "jockey": "奧爾民",
+          "jockey_allowance": 0,
+          "trainer": "桂福特",
+          "rating": 39,
+          "rating_delta": 0,
+          "declared_wt": 1167,
+          "declared_wt_delta": -21,
+          "last6": "10/1/11/8/7/5",
+          "best_time": "0.57.08",
+          "age": 6,
+          "days_since_last": 54,
+          "gear": "CP",
+          "raw_json": "{\"no\": 2, \"name\": \"摯友心得\", \"brand\": \"K263\", \"draw\": 3, \"weight_lb\": 134, \"jockey\": \"奧爾民\", \"jockey_allowance\": 0, \"trainer\": \"桂福特\", \"rating\": 39, \"rating_delta\": 0, \"declared_wt\": 1167, \"declared_wt_delta\": -21, \"last6\": \"10/1/11/8/7/5\", \"best_time\": \"0.57.08\", \"age\": 6, \"days_since_last\": 54, \"gear\": \"CP\"}"
+        },
+        {
+          "race_key": "20270101_ST_R1",
+          "no": 3,
+          "name": "龍之尊",
+          "brand": "K462",
+          "draw": 8,
+          "weight_lb": 133,
+          "jockey": "艾兆禮",
+          "jockey_allowance": 0,
+          "trainer": "游達榮",
+          "rating": 38,
+          "rating_delta": -2,
+          "declared_wt": 1105,
+          "declared_wt_delta": -12,
+          "last6": "12/5/6/13/10/10",
+          "best_time": null,
+          "age": 5,
+          "days_since_last": 12,
+          "gear": "B",
+          "raw_json": "{\"no\": 3, \"name\": \"龍之尊\", \"brand\": \"K462\", \"draw\": 8, \"weight_lb\": 133, \"jockey\": \"艾兆禮\", \"jockey_allowance\": 0, \"trainer\": \"游達榮\", \"rating\": 38, \"rating_delta\": -2, \"declared_wt\": 1105, \"declared_wt_delta\": -12, \"last6\": \"12/5/6/13/10/10\", \"best_time\": null, \"age\": 5, \"days_since_last\": 12, \"gear\": \"B\"}"
+        },
+        {
+          "race_key": "20270101_ST_R1",
+          "no": 4,
+          "name": "幸運二十",
+          "brand": "K392",
+          "draw": 6,
+          "weight_lb": 132,
+          "jockey": "金誠剛",
+          "jockey_allowance": 0,
+          "trainer": "丁冠豪",
+          "rating": 37,
+          "rating_delta": -3,
+          "declared_wt": 1088,
+          "declared_wt_delta": 11,
+          "last6": "14/12/10/11/12/6",
+          "best_time": "0.57.20",
+          "age": 5,
+          "days_since_last": 40,
+          "gear": "B-/PC1",
+          "raw_json": "{\"no\": 4, \"name\": \"幸運二十\", \"brand\": \"K392\", \"draw\": 6, \"weight_lb\": 132, \"jockey\": \"金誠剛\", \"jockey_allowance\": 0, \"trainer\": \"丁冠豪\", \"rating\": 37, \"rating_delta\": -3, \"declared_wt\": 1088, \"declared_wt_delta\": 11, \"last6\": \"14/12/10/11/12/6\", \"best_time\": \"0.57.20\", \"age\": 5, \"days_since_last\": 40, \"gear\": \"B-/PC1\"}"
+        },
+        {
+          "race_key": "20270101_ST_R1",
+          "no": 5,
+          "name": "威威神駒",
+          "brand": "K565",
+          "draw": 4,
+          "weight_lb": 131,
+          "jockey": "梁家俊",
+          "jockey_allowance": 0,
+          "trainer": "韋達",
+          "rating": 36,
+          "rating_delta": -2,
+          "declared_wt": 1064,
+          "declared_wt_delta": -6,
+          "last6": "12/11/8/8/13/9",
+          "best_time": null,
+          "age": 4,
+          "days_since_last": 37,
+          "gear": "SR-/B2/TT",
+          "raw_json": "{\"no\": 5, \"name\": \"威威神駒\", \"brand\": \"K565\", \"draw\": 4, \"weight_lb\": 131, \"jockey\": \"梁家俊\", \"jockey_allowance\": 0, \"trainer\": \"韋達\", \"rating\": 36, \"rating_delta\": -2, \"declared_wt\": 1064, \"declared_wt_delta\": -6, \"last6\": \"12/11/8/8/13/9\", \"best_time\": null, \"age\": 4, \"days_since_last\": 37, \"gear\": \"SR-/B2/TT\"}"
+        },
+        {
+          "race_key": "20270101_ST_R1",
+          "no": 6,
+          "name": "辣得金",
+          "brand": "J087",
+          "draw": 2,
+          "weight_lb": 131,
+          "jockey": "蔡明紹",
+          "jockey_allowance": 0,
+          "trainer": "巫偉傑",
+          "rating": 36,
+          "rating_delta": -1,
+          "declared_wt": 1134,
+          "declared_wt_delta": 1,
+          "last6": "4/8/9/5/1/6",
+          "best_time": "0.57.32",
+          "age": 6,
+          "days_since_last": 16,
+          "gear": "H/CP1/TT",
+          "raw_json": "{\"no\": 6, \"name\": \"辣得金\", \"brand\": \"J087\", \"draw\": 2, \"weight_lb\": 131, \"jockey\": \"蔡明紹\", \"jockey_allowance\": 0, \"trainer\": \"巫偉傑\", \"rating\": 36, \"rating_delta\": -1, \"declared_wt\": 1134, \"declared_wt_delta\": 1, \"last6\": \"4/8/9/5/1/6\", \"best_time\": \"0.57.32\", \"age\": 6, \"days_since_last\": 16, \"gear\": \"H/CP1/TT\"}"
+        },
+        {
+          "race_key": "20270101_ST_R1",
+          "no": 7,
+          "name": "領航多財",
+          "brand": "L101",
+          "draw": 11,
+          "weight_lb": 130,
+          "jockey": "鍾易禮",
+          "jockey_allowance": -2,
+          "trainer": "鄭俊偉",
+          "rating": 35,
+          "rating_delta": -4,
+          "declared_wt": 1153,
+          "declared_wt_delta": 7,
+          "last6": "12/13/12/11/12/13",
+          "best_time": "0.58.23",
+          "age": 4,
+          "days_since_last": 30,
+          "gear": "B-/TT",
+          "raw_json": "{\"no\": 7, \"name\": \"領航多財\", \"brand\": \"L101\", \"draw\": 11, \"weight_lb\": 130, \"jockey\": \"鍾易禮\", \"jockey_allowance\": -2, \"trainer\": \"鄭俊偉\", \"rating\": 35, \"rating_delta\": -4, \"declared_wt\": 1153, \"declared_wt_delta\": 7, \"last6\": \"12/13/12/11/12/13\", \"best_time\": \"0.58.23\", \"age\": 4, \"days_since_last\": 30, \"gear\": \"B-/TT\"}"
+        },
+        {
+          "race_key": "20270101_ST_R1",
+          "no": 8,
+          "name": "增旺",
+          "brand": "K148",
+          "draw": 10,
+          "weight_lb": 128,
+          "jockey": "艾道拿",
+          "jockey_allowance": 0,
+          "trainer": "賀賢",
+          "rating": 33,
+          "rating_delta": -1,
+          "declared_wt": 1115,
+          "declared_wt_delta": 5,
+          "last6": "3/9/4/6/11/5",
+          "best_time": null,
+          "age": 5,
+          "days_since_last": 16,
+          "gear": "TT",
+          "raw_json": "{\"no\": 8, \"name\": \"增旺\", \"brand\": \"K148\", \"draw\": 10, \"weight_lb\": 128, \"jockey\": \"艾道拿\", \"jockey_allowance\": 0, \"trainer\": \"賀賢\", \"rating\": 33, \"rating_delta\": -1, \"declared_wt\": 1115, \"declared_wt_delta\": 5, \"last6\": \"3/9/4/6/11/5\", \"best_time\": null, \"age\": 5, \"days_since_last\": 16, \"gear\": \"TT\"}"
+        },
+        {
+          "race_key": "20270101_ST_R1",
+          "no": 9,
+          "name": "紅衣財神",
+          "brand": "K423",
+          "draw": 5,
+          "weight_lb": 127,
+          "jockey": "何澤堯",
+          "jockey_allowance": 0,
+          "trainer": "羅富全",
+          "rating": 32,
+          "rating_delta": -4,
+          "declared_wt": 1176,
+          "declared_wt_delta": 32,
+          "last6": "9/11/11/8/14/11",
+          "best_time": "0.56.94",
+          "age": 4,
+          "days_since_last": 181,
+          "gear": null,
+          "raw_json": "{\"no\": 9, \"name\": \"紅衣財神\", \"brand\": \"K423\", \"draw\": 5, \"weight_lb\": 127, \"jockey\": \"何澤堯\", \"jockey_allowance\": 0, \"trainer\": \"羅富全\", \"rating\": 32, \"rating_delta\": -4, \"declared_wt\": 1176, \"declared_wt_delta\": 32, \"last6\": \"9/11/11/8/14/11\", \"best_time\": \"0.56.94\", \"age\": 4, \"days_since_last\": 181, \"gear\": null}"
+        },
+        {
+          "race_key": "20270101_ST_R1",
+          "no": 10,
+          "name": "果然僥倖",
+          "brand": "H252",
+          "draw": 13,
+          "weight_lb": 123,
+          "jockey": "黎應揚",
+          "jockey_allowance": 0,
+          "trainer": "蘇偉賢",
+          "rating": 28,
+          "rating_delta": 0,
+          "declared_wt": 1085,
+          "declared_wt_delta": -16,
+          "last6": "10/2/7/3/3/12",
+          "best_time": null,
+          "age": 7,
+          "days_since_last": 3,
+          "gear": "B/H/TT",
+          "raw_json": "{\"no\": 10, \"name\": \"果然僥倖\", \"brand\": \"H252\", \"draw\": 13, \"weight_lb\": 123, \"jockey\": \"黎應揚\", \"jockey_allowance\": 0, \"trainer\": \"蘇偉賢\", \"rating\": 28, \"rating_delta\": 0, \"declared_wt\": 1085, \"declared_wt_delta\": -16, \"last6\": \"10/2/7/3/3/12\", \"best_time\": null, \"age\": 7, \"days_since_last\": 3, \"gear\": \"B/H/TT\"}"
+        },
+        {
+          "race_key": "20270101_ST_R1",
+          "no": 11,
+          "name": "建測精英",
+          "brand": "K198",
+          "draw": 7,
+          "weight_lb": 122,
+          "jockey": "紀仁安",
+          "jockey_allowance": 0,
+          "trainer": "黎昭昇",
+          "rating": 27,
+          "rating_delta": 0,
+          "declared_wt": 1178,
+          "declared_wt_delta": 16,
+          "last6": "6/2/11/2/7/10",
+          "best_time": "0.57.34",
+          "age": 6,
+          "days_since_last": 61,
+          "gear": "TT",
+          "raw_json": "{\"no\": 11, \"name\": \"建測精英\", \"brand\": \"K198\", \"draw\": 7, \"weight_lb\": 122, \"jockey\": \"紀仁安\", \"jockey_allowance\": 0, \"trainer\": \"黎昭昇\", \"rating\": 27, \"rating_delta\": 0, \"declared_wt\": 1178, \"declared_wt_delta\": 16, \"last6\": \"6/2/11/2/7/10\", \"best_time\": \"0.57.34\", \"age\": 6, \"days_since_last\": 61, \"gear\": \"TT\"}"
+        },
+        {
+          "race_key": "20270101_ST_R1",
+          "no": 12,
+          "name": "藍爵爺",
+          "brand": "J448",
+          "draw": 14,
+          "weight_lb": 117,
+          "jockey": "巫顯東",
+          "jockey_allowance": -2,
+          "trainer": "徐雨石",
+          "rating": 22,
+          "rating_delta": -3,
+          "declared_wt": 1270,
+          "declared_wt_delta": 8,
+          "last6": "10/14/7/8/7/5",
+          "best_time": "0.56.43",
+          "age": 6,
+          "days_since_last": 51,
+          "gear": "TT2",
+          "raw_json": "{\"no\": 12, \"name\": \"藍爵爺\", \"brand\": \"J448\", \"draw\": 14, \"weight_lb\": 117, \"jockey\": \"巫顯東\", \"jockey_allowance\": -2, \"trainer\": \"徐雨石\", \"rating\": 22, \"rating_delta\": -3, \"declared_wt\": 1270, \"declared_wt_delta\": 8, \"last6\": \"10/14/7/8/7/5\", \"best_time\": \"0.56.43\", \"age\": 6, \"days_since_last\": 51, \"gear\": \"TT2\"}"
+        },
+        {
+          "race_key": "20270101_ST_R1",
+          "no": 13,
+          "name": "不勞而獲",
+          "brand": "K377",
+          "draw": 12,
+          "weight_lb": 115,
+          "jockey": "楊明綸",
+          "jockey_allowance": 0,
+          "trainer": "葉楚航",
+          "rating": 19,
+          "rating_delta": -2,
+          "declared_wt": 1108,
+          "declared_wt_delta": -2,
+          "last6": "5/13/9/8/11/6",
+          "best_time": "0.56.35",
+          "age": 5,
+          "days_since_last": 26,
+          "gear": "TT",
+          "raw_json": "{\"no\": 13, \"name\": \"不勞而獲\", \"brand\": \"K377\", \"draw\": 12, \"weight_lb\": 115, \"jockey\": \"楊明綸\", \"jockey_allowance\": 0, \"trainer\": \"葉楚航\", \"rating\": 19, \"rating_delta\": -2, \"declared_wt\": 1108, \"declared_wt_delta\": -2, \"last6\": \"5/13/9/8/11/6\", \"best_time\": \"0.56.35\", \"age\": 5, \"days_since_last\": 26, \"gear\": \"TT\"}"
+        },
+        {
+          "race_key": "20270101_ST_R1",
+          "no": 14,
+          "name": "千杯",
+          "brand": "J482",
+          "draw": 1,
+          "weight_lb": 115,
+          "jockey": "田泰安",
+          "jockey_allowance": 0,
+          "trainer": "告東尼",
+          "rating": 17,
+          "rating_delta": -2,
+          "declared_wt": 1101,
+          "declared_wt_delta": 2,
+          "last6": "7/10/5/9/5/6",
+          "best_time": "0.59.15",
+          "age": 6,
+          "days_since_last": 16,
+          "gear": "TT",
+          "raw_json": "{\"no\": 14, \"name\": \"千杯\", \"brand\": \"J482\", \"draw\": 1, \"weight_lb\": 115, \"jockey\": \"田泰安\", \"jockey_allowance\": 0, \"trainer\": \"告東尼\", \"rating\": 17, \"rating_delta\": -2, \"declared_wt\": 1101, \"declared_wt_delta\": 2, \"last6\": \"7/10/5/9/5/6\", \"best_time\": \"0.59.15\", \"age\": 6, \"days_since_last\": 16, \"gear\": \"TT\"}"
+        }
+      ],
+      "snapshot_count": 1,
+      "odds_snapshot_count": 1,
+      "has_trend": false,
+      "flow_status": "單一快照（無走勢）",
+      "latest_captured_at": "2027-01-01T01:15:15+08:00",
+      "latest_minutes_to_post": 674.75,
+      "latest_pool_win": 1434299.0,
+      "latest_pool_pla": 1207613.0,
+      "flow": {
+        "snapshot_count": 1,
+        "odds_snapshot_count": 1,
+        "has_trend": false,
+        "has_frozen_data": false,
+        "status": "單一快照（無走勢）",
+        "first_captured_at": "2027-01-01T01:15:15+08:00",
+        "latest_captured_at": "2027-01-01T01:15:15+08:00",
+        "latest_minutes_to_post": 674.75,
+        "latest_pool_win": 1434299.0,
+        "latest_pool_pla": 1207613.0,
+        "horses": {
+          "1": {
+            "no": 1,
+            "scratched": false,
+            "first_win": 3.7,
+            "prev_win": null,
+            "latest_win": 3.7,
+            "latest_place": 1.9,
+            "market_prob_first": 0.2189,
+            "market_prob_latest": 0.2189,
+            "odds_chg_vs_first": null,
+            "odds_chg_vs_prev": null,
+            "min_win_seen": 3.7,
+            "max_drop_pct": null,
+            "delta_share_vs_first": null,
+            "delta_share_vs_prev": null,
+            "est_bet_delta_share": null,
+            "signals": [
+              "無走勢"
+            ],
+            "flow_score": null,
+            "moneyflow_notes": [
+              {
+                "captured_at": "2027-01-01T01:15:15+08:00",
+                "source": "tipsme",
+                "metric": "win_inv",
+                "value": 116900.0,
+                "text": "獨贏隔夜106.7K+4h 10.2K(116.9K)；位置隔夜94.7K+4h 9.1K(103.8K)"
+              }
+            ]
+          },
+          "2": {
+            "no": 2,
+            "scratched": false,
+            "first_win": 23.0,
+            "prev_win": null,
+            "latest_win": 23.0,
+            "latest_place": 6.0,
+            "market_prob_first": 0.0352,
+            "market_prob_latest": 0.0352,
+            "odds_chg_vs_first": null,
+            "odds_chg_vs_prev": null,
+            "min_win_seen": 23.0,
+            "max_drop_pct": null,
+            "delta_share_vs_first": null,
+            "delta_share_vs_prev": null,
+            "est_bet_delta_share": null,
+            "signals": [
+              "無走勢"
+            ],
+            "flow_score": null,
+            "moneyflow_notes": [
+              {
+                "captured_at": "2027-01-01T01:15:15+08:00",
+                "source": "tipsme",
+                "metric": "win_inv",
+                "value": 94900.0,
+                "text": "獨贏隔夜85.7K+4h 9.2K(94.9K)；位置隔夜71.1K+4h 9.5K(80.6K)；標記:優"
+              }
+            ]
+          },
+          "3": {
+            "no": 3,
+            "scratched": false,
+            "first_win": 16.0,
+            "prev_win": null,
+            "latest_win": 16.0,
+            "latest_place": 4.8,
+            "market_prob_first": 0.0506,
+            "market_prob_latest": 0.0506,
+            "odds_chg_vs_first": null,
+            "odds_chg_vs_prev": null,
+            "min_win_seen": 16.0,
+            "max_drop_pct": null,
+            "delta_share_vs_first": null,
+            "delta_share_vs_prev": null,
+            "est_bet_delta_share": null,
+            "signals": [
+              "無走勢"
+            ],
+            "flow_score": null,
+            "moneyflow_notes": [
+              {
+                "captured_at": "2027-01-01T01:15:15+08:00",
+                "source": "tipsme",
+                "metric": "win_inv",
+                "value": 116100.0,
+                "text": "獨贏隔夜107.2K+4h 8.9K(116.1K)；位置隔夜76.6K+4h 5.2K(81.8K)；標記:優"
+              }
+            ]
+          },
+          "4": {
+            "no": 4,
+            "scratched": false,
+            "first_win": 23.0,
+            "prev_win": null,
+            "latest_win": 23.0,
+            "latest_place": 7.1,
+            "market_prob_first": 0.0352,
+            "market_prob_latest": 0.0352,
+            "odds_chg_vs_first": null,
+            "odds_chg_vs_prev": null,
+            "min_win_seen": 23.0,
+            "max_drop_pct": null,
+            "delta_share_vs_first": null,
+            "delta_share_vs_prev": null,
+            "est_bet_delta_share": null,
+            "signals": [
+              "無走勢"
+            ],
+            "flow_score": null,
+            "moneyflow_notes": [
+              {
+                "captured_at": "2027-01-01T01:15:15+08:00",
+                "source": "tipsme",
+                "metric": "win_inv",
+                "value": 97200.0,
+                "text": "獨贏隔夜89.7K+4h 7.5K(97.2K)；位置隔夜54.9K+4h 3.5K(58.4K)；標記:優"
+              }
+            ]
+          },
+          "5": {
+            "no": 5,
+            "scratched": false,
+            "first_win": 50.0,
+            "prev_win": null,
+            "latest_win": 50.0,
+            "latest_place": 12.0,
+            "market_prob_first": 0.0162,
+            "market_prob_latest": 0.0162,
+            "odds_chg_vs_first": null,
+            "odds_chg_vs_prev": null,
+            "min_win_seen": 50.0,
+            "max_drop_pct": null,
+            "delta_share_vs_first": null,
+            "delta_share_vs_prev": null,
+            "est_bet_delta_share": null,
+            "signals": [
+              "無走勢"
+            ],
+            "flow_score": null,
+            "moneyflow_notes": [
+              {
+                "captured_at": "2027-01-01T01:15:15+08:00",
+                "source": "tipsme",
+                "metric": "win_inv",
+                "value": 57700.0,
+                "text": "獨贏隔夜55.5K+4h 2.2K(57.7K)；位置隔夜45.2K+4h 2.1K(47.3K)；標記:皇"
+              }
+            ]
+          },
+          "6": {
+            "no": 6,
+            "scratched": false,
+            "first_win": 13.0,
+            "prev_win": null,
+            "latest_win": 13.0,
+            "latest_place": 4.0,
+            "market_prob_first": 0.0623,
+            "market_prob_latest": 0.0623,
+            "odds_chg_vs_first": null,
+            "odds_chg_vs_prev": null,
+            "min_win_seen": 13.0,
+            "max_drop_pct": null,
+            "delta_share_vs_first": null,
+            "delta_share_vs_prev": null,
+            "est_bet_delta_share": null,
+            "signals": [
+              "無走勢"
+            ],
+            "flow_score": null,
+            "moneyflow_notes": [
+              {
+                "captured_at": "2027-01-01T01:15:15+08:00",
+                "source": "tipsme",
+                "metric": "win_inv",
+                "value": 110800.0,
+                "text": "獨贏隔夜99.1K+4h 11.7K(110.8K)；位置隔夜88.3K+4h 10.2K(98.5K)"
+              }
+            ]
+          },
+          "7": {
+            "no": 7,
+            "scratched": false,
+            "first_win": 59.0,
+            "prev_win": null,
+            "latest_win": 59.0,
+            "latest_place": 13.0,
+            "market_prob_first": 0.0137,
+            "market_prob_latest": 0.0137,
+            "odds_chg_vs_first": null,
+            "odds_chg_vs_prev": null,
+            "min_win_seen": 59.0,
+            "max_drop_pct": null,
+            "delta_share_vs_first": null,
+            "delta_share_vs_prev": null,
+            "est_bet_delta_share": null,
+            "signals": [
+              "無走勢"
+            ],
+            "flow_score": null,
+            "moneyflow_notes": [
+              {
+                "captured_at": "2027-01-01T01:15:15+08:00",
+                "source": "tipsme",
+                "metric": "win_inv",
+                "value": 61400.0,
+                "text": "獨贏隔夜58.0K+4h 3.4K(61.4K)；位置隔夜68.1K+4h 10.2K(78.3K)；標記:皇"
+              }
+            ]
+          },
+          "8": {
+            "no": 8,
+            "scratched": false,
+            "first_win": 5.6,
+            "prev_win": null,
+            "latest_win": 5.6,
+            "latest_place": 1.9,
+            "market_prob_first": 0.1447,
+            "market_prob_latest": 0.1447,
+            "odds_chg_vs_first": null,
+            "odds_chg_vs_prev": null,
+            "min_win_seen": 5.6,
+            "max_drop_pct": null,
+            "delta_share_vs_first": null,
+            "delta_share_vs_prev": null,
+            "est_bet_delta_share": null,
+            "signals": [
+              "無走勢"
+            ],
+            "flow_score": null,
+            "moneyflow_notes": [
+              {
+                "captured_at": "2027-01-01T01:15:15+08:00",
+                "source": "tipsme",
+                "metric": "win_inv",
+                "value": 119500.0,
+                "text": "獨贏隔夜108.9K+4h 10.6K(119.5K)；位置隔夜91.1K+4h 5.8K(96.9K)；標記:皇"
+              }
+            ]
+          },
+          "9": {
+            "no": 9,
+            "scratched": false,
+            "first_win": 40.0,
+            "prev_win": null,
+            "latest_win": 40.0,
+            "latest_place": 10.0,
+            "market_prob_first": 0.0203,
+            "market_prob_latest": 0.0203,
+            "odds_chg_vs_first": null,
+            "odds_chg_vs_prev": null,
+            "min_win_seen": 40.0,
+            "max_drop_pct": null,
+            "delta_share_vs_first": null,
+            "delta_share_vs_prev": null,
+            "est_bet_delta_share": null,
+            "signals": [
+              "無走勢"
+            ],
+            "flow_score": null,
+            "moneyflow_notes": [
+              {
+                "captured_at": "2027-01-01T01:15:15+08:00",
+                "source": "tipsme",
+                "metric": "win_inv",
+                "value": 78100.0,
+                "text": "獨贏隔夜70.2K+4h 7.9K(78.1K)；位置隔夜52.5K+4h 4.7K(57.2K)；標記:優"
+              }
+            ]
+          },
+          "10": {
+            "no": 10,
+            "scratched": false,
+            "first_win": 13.0,
+            "prev_win": null,
+            "latest_win": 13.0,
+            "latest_place": 3.9,
+            "market_prob_first": 0.0623,
+            "market_prob_latest": 0.0623,
+            "odds_chg_vs_first": null,
+            "odds_chg_vs_prev": null,
+            "min_win_seen": 13.0,
+            "max_drop_pct": null,
+            "delta_share_vs_first": null,
+            "delta_share_vs_prev": null,
+            "est_bet_delta_share": null,
+            "signals": [
+              "無走勢"
+            ],
+            "flow_score": null,
+            "moneyflow_notes": [
+              {
+                "captured_at": "2027-01-01T01:15:15+08:00",
+                "source": "tipsme",
+                "metric": "win_inv",
+                "value": 108900.0,
+                "text": "獨贏隔夜98.4K+4h 10.5K(108.9K)；位置隔夜85.9K+4h 9.5K(95.4K)"
+              }
+            ]
+          },
+          "11": {
+            "no": 11,
+            "scratched": false,
+            "first_win": 7.8,
+            "prev_win": null,
+            "latest_win": 7.8,
+            "latest_place": 2.4,
+            "market_prob_first": 0.1039,
+            "market_prob_latest": 0.1039,
+            "odds_chg_vs_first": null,
+            "odds_chg_vs_prev": null,
+            "min_win_seen": 7.8,
+            "max_drop_pct": null,
+            "delta_share_vs_first": null,
+            "delta_share_vs_prev": null,
+            "est_bet_delta_share": null,
+            "signals": [
+              "無走勢"
+            ],
+            "flow_score": null,
+            "moneyflow_notes": [
+              {
+                "captured_at": "2027-01-01T01:15:15+08:00",
+                "source": "tipsme",
+                "metric": "win_inv",
+                "value": 114700.0,
+                "text": "獨贏隔夜103.1K+4h 11.6K(114.7K)；位置隔夜104.8K+4h 13.3K(118.1K)；標記:皇"
+              }
+            ]
+          },
+          "12": {
+            "no": 12,
+            "scratched": false,
+            "first_win": 14.0,
+            "prev_win": null,
+            "latest_win": 14.0,
+            "latest_place": 4.2,
+            "market_prob_first": 0.0579,
+            "market_prob_latest": 0.0579,
+            "odds_chg_vs_first": null,
+            "odds_chg_vs_prev": null,
+            "min_win_seen": 14.0,
+            "max_drop_pct": null,
+            "delta_share_vs_first": null,
+            "delta_share_vs_prev": null,
+            "est_bet_delta_share": null,
+            "signals": [
+              "無走勢"
+            ],
+            "flow_score": null,
+            "moneyflow_notes": [
+              {
+                "captured_at": "2027-01-01T01:15:15+08:00",
+                "source": "tipsme",
+                "metric": "win_inv",
+                "value": 108500.0,
+                "text": "獨贏隔夜99.4K+4h 9.1K(108.5K)；位置隔夜72.9K+4h 8.9K(81.8K)；標記:優"
+              }
+            ]
+          },
+          "13": {
+            "no": 13,
+            "scratched": false,
+            "first_win": 6.7,
+            "prev_win": null,
+            "latest_win": 6.7,
+            "latest_place": 2.2,
+            "market_prob_first": 0.1209,
+            "market_prob_latest": 0.1209,
+            "odds_chg_vs_first": null,
+            "odds_chg_vs_prev": null,
+            "min_win_seen": 6.7,
+            "max_drop_pct": null,
+            "delta_share_vs_first": null,
+            "delta_share_vs_prev": null,
+            "est_bet_delta_share": null,
+            "signals": [
+              "無走勢"
+            ],
+            "flow_score": null,
+            "moneyflow_notes": [
+              {
+                "captured_at": "2027-01-01T01:15:15+08:00",
+                "source": "tipsme",
+                "metric": "win_inv",
+                "value": 121500.0,
+                "text": "獨贏隔夜111.9K+4h 9.6K(121.5K)；位置隔夜97.2K+4h 9.5K(106.7K)；標記:皇"
+              }
+            ]
+          },
+          "14": {
+            "no": 14,
+            "scratched": false,
+            "first_win": 14.0,
+            "prev_win": null,
+            "latest_win": 14.0,
+            "latest_place": 4.4,
+            "market_prob_first": 0.0579,
+            "market_prob_latest": 0.0579,
+            "odds_chg_vs_first": null,
+            "odds_chg_vs_prev": null,
+            "min_win_seen": 14.0,
+            "max_drop_pct": null,
+            "delta_share_vs_first": null,
+            "delta_share_vs_prev": null,
+            "est_bet_delta_share": null,
+            "signals": [
+              "無走勢"
+            ],
+            "flow_score": null,
+            "moneyflow_notes": [
+              {
+                "captured_at": "2027-01-01T01:15:15+08:00",
+                "source": "tipsme",
+                "metric": "win_inv",
+                "value": 110000.0,
+                "text": "獨贏隔夜102.0K+4h 8.0K(110.0K)；位置隔夜83.1K+4h 7.2K(90.3K)；標記:皇"
+              }
+            ]
+          }
+        }
+      },
+      "model": null,
+      "top_pick": null,
+      "has_report": false,
+      "report_md": null,
+      "checkpoints": [
+        {
+          "label": "T-30m",
+          "time": "12:00"
+        },
+        {
+          "label": "T-15m",
+          "time": "12:15"
+        },
+        {
+          "label": "T-5m",
+          "time": "12:25"
+        }
+      ]
+    },
+    {
+      "race_key": "20270101_ST_R2",
+      "race_date": "2027-01-01",
+      "venue": "ST",
+      "venue_zh": "沙田",
+      "race_no": 2,
+      "name": "開源讓賽",
+      "post_time": "13:00",
+      "surface": "草地",
+      "course": "B+2",
+      "distance_m": 1200,
+      "going": "好地",
+      "class": "第四班",
+      "rating_band": "60-40",
+      "prize": "$1,170,000",
+      "runners": [
+        {
+          "race_key": "20270101_ST_R2",
+          "no": 1,
+          "name": "丙午傳奇",
+          "brand": "M046",
+          "draw": 13,
+          "weight_lb": 135,
+          "jockey": "周俊樂",
+          "jockey_allowance": -2,
+          "trainer": "沈集成",
+          "rating": 60,
+          "rating_delta": 0,
+          "declared_wt": 1186,
+          "declared_wt_delta": 15,
+          "last6": "2/1",
+          "best_time": "1.08.41",
+          "age": 3,
+          "days_since_last": 48,
+          "gear": "TT",
+          "raw_json": "{\"no\": 1, \"name\": \"丙午傳奇\", \"brand\": \"M046\", \"draw\": 13, \"weight_lb\": 135, \"jockey\": \"周俊樂\", \"jockey_allowance\": -2, \"trainer\": \"沈集成\", \"rating\": 60, \"rating_delta\": 0, \"declared_wt\": 1186, \"declared_wt_delta\": 15, \"last6\": \"2/1\", \"best_time\": \"1.08.41\", \"age\": 3, \"days_since_last\": 48, \"gear\": \"TT\"}"
+        },
+        {
+          "race_key": "20270101_ST_R2",
+          "no": 2,
+          "name": "騰龍踏雪",
+          "brand": "L111",
+          "draw": 6,
+          "weight_lb": 128,
+          "jockey": "鍾易禮",
+          "jockey_allowance": -2,
+          "trainer": "黎昭昇",
+          "rating": 53,
+          "rating_delta": -2,
+          "declared_wt": 1068,
+          "declared_wt_delta": 80,
+          "last6": "10/12/9/14/10/8",
+          "best_time": null,
+          "age": 5,
+          "days_since_last": 79,
+          "gear": "B-/XB-",
+          "raw_json": "{\"no\": 2, \"name\": \"騰龍踏雪\", \"brand\": \"L111\", \"draw\": 6, \"weight_lb\": 128, \"jockey\": \"鍾易禮\", \"jockey_allowance\": -2, \"trainer\": \"黎昭昇\", \"rating\": 53, \"rating_delta\": -2, \"declared_wt\": 1068, \"declared_wt_delta\": 80, \"last6\": \"10/12/9/14/10/8\", \"best_time\": null, \"age\": 5, \"days_since_last\": 79, \"gear\": \"B-/XB-\"}"
+        },
+        {
+          "race_key": "20270101_ST_R2",
+          "no": 3,
+          "name": "共利高",
+          "brand": "M080",
+          "draw": 2,
+          "weight_lb": 127,
+          "jockey": "奧爾民",
+          "jockey_allowance": 0,
+          "trainer": "伍鵬志",
+          "rating": 52,
+          "rating_delta": null,
+          "declared_wt": 1189,
+          "declared_wt_delta": null,
+          "last6": null,
+          "best_time": null,
+          "age": 4,
+          "days_since_last": null,
+          "gear": "TT1",
+          "raw_json": "{\"no\": 3, \"name\": \"共利高\", \"brand\": \"M080\", \"draw\": 2, \"weight_lb\": 127, \"jockey\": \"奧爾民\", \"jockey_allowance\": 0, \"trainer\": \"伍鵬志\", \"rating\": 52, \"rating_delta\": null, \"declared_wt\": 1189, \"declared_wt_delta\": null, \"last6\": null, \"best_time\": null, \"age\": 4, \"days_since_last\": null, \"gear\": \"TT1\"}"
+        },
+        {
+          "race_key": "20270101_ST_R2",
+          "no": 4,
+          "name": "烈火寶貝",
+          "brand": "M007",
+          "draw": 9,
+          "weight_lb": 127,
+          "jockey": "巴度",
+          "jockey_allowance": 0,
+          "trainer": "桂福特",
+          "rating": 52,
+          "rating_delta": 0,
+          "declared_wt": 1123,
+          "declared_wt_delta": -15,
+          "last6": "11",
+          "best_time": null,
+          "age": 4,
+          "days_since_last": 30,
+          "gear": null,
+          "raw_json": "{\"no\": 4, \"name\": \"烈火寶貝\", \"brand\": \"M007\", \"draw\": 9, \"weight_lb\": 127, \"jockey\": \"巴度\", \"jockey_allowance\": 0, \"trainer\": \"桂福特\", \"rating\": 52, \"rating_delta\": 0, \"declared_wt\": 1123, \"declared_wt_delta\": -15, \"last6\": \"11\", \"best_time\": null, \"age\": 4, \"days_since_last\": 30, \"gear\": null}"
+        },
+        {
+          "race_key": "20270101_ST_R2",
+          "no": 5,
+          "name": "魯班傳承",
+          "brand": "M052",
+          "draw": 3,
+          "weight_lb": 127,
+          "jockey": "金誠剛",
+          "jockey_allowance": 0,
+          "trainer": "丁冠豪",
+          "rating": 52,
+          "rating_delta": null,
+          "declared_wt": 1152,
+          "declared_wt_delta": null,
+          "last6": null,
+          "best_time": null,
+          "age": 4,
+          "days_since_last": null,
+          "gear": "CP1",
+          "raw_json": "{\"no\": 5, \"name\": \"魯班傳承\", \"brand\": \"M052\", \"draw\": 3, \"weight_lb\": 127, \"jockey\": \"金誠剛\", \"jockey_allowance\": 0, \"trainer\": \"丁冠豪\", \"rating\": 52, \"rating_delta\": null, \"declared_wt\": 1152, \"declared_wt_delta\": null, \"last6\": null, \"best_time\": null, \"age\": 4, \"days_since_last\": null, \"gear\": \"CP1\"}"
+        },
+        {
+          "race_key": "20270101_ST_R2",
+          "no": 6,
+          "name": "騰雲絕影",
+          "brand": "L401",
+          "draw": 4,
+          "weight_lb": 127,
+          "jockey": "潘頓",
+          "jockey_allowance": 0,
+          "trainer": "賀賢",
+          "rating": 52,
+          "rating_delta": 0,
+          "declared_wt": 1128,
+          "declared_wt_delta": 16,
+          "last6": "4/2/3",
+          "best_time": null,
+          "age": 4,
+          "days_since_last": 40,
+          "gear": null,
+          "raw_json": "{\"no\": 6, \"name\": \"騰雲絕影\", \"brand\": \"L401\", \"draw\": 4, \"weight_lb\": 127, \"jockey\": \"潘頓\", \"jockey_allowance\": 0, \"trainer\": \"賀賢\", \"rating\": 52, \"rating_delta\": 0, \"declared_wt\": 1128, \"declared_wt_delta\": 16, \"last6\": \"4/2/3\", \"best_time\": null, \"age\": 4, \"days_since_last\": 40, \"gear\": null}"
+        },
+        {
+          "race_key": "20270101_ST_R2",
+          "no": 7,
+          "name": "智盛人生",
+          "brand": "M201",
+          "draw": 5,
+          "weight_lb": 127,
+          "jockey": "黎應揚",
+          "jockey_allowance": 0,
+          "trainer": "方嘉柏",
+          "rating": 52,
+          "rating_delta": null,
+          "declared_wt": 1119,
+          "declared_wt_delta": null,
+          "last6": null,
+          "best_time": null,
+          "age": 3,
+          "days_since_last": null,
+          "gear": "TT1",
+          "raw_json": "{\"no\": 7, \"name\": \"智盛人生\", \"brand\": \"M201\", \"draw\": 5, \"weight_lb\": 127, \"jockey\": \"黎應揚\", \"jockey_allowance\": 0, \"trainer\": \"方嘉柏\", \"rating\": 52, \"rating_delta\": null, \"declared_wt\": 1119, \"declared_wt_delta\": null, \"last6\": null, \"best_time\": null, \"age\": 3, \"days_since_last\": null, \"gear\": \"TT1\"}"
+        },
+        {
+          "race_key": "20270101_ST_R2",
+          "no": 8,
+          "name": "青春無敵",
+          "brand": "M120",
+          "draw": 14,
+          "weight_lb": 127,
+          "jockey": "梁家俊",
+          "jockey_allowance": 0,
+          "trainer": "羅富全",
+          "rating": 52,
+          "rating_delta": null,
+          "declared_wt": 1128,
+          "declared_wt_delta": null,
+          "last6": null,
+          "best_time": null,
+          "age": 3,
+          "days_since_last": null,
+          "gear": "TT1",
+          "raw_json": "{\"no\": 8, \"name\": \"青春無敵\", \"brand\": \"M120\", \"draw\": 14, \"weight_lb\": 127, \"jockey\": \"梁家俊\", \"jockey_allowance\": 0, \"trainer\": \"羅富全\", \"rating\": 52, \"rating_delta\": null, \"declared_wt\": 1128, \"declared_wt_delta\": null, \"last6\": null, \"best_time\": null, \"age\": 3, \"days_since_last\": null, \"gear\": \"TT1\"}"
+        },
+        {
+          "race_key": "20270101_ST_R2",
+          "no": 9,
+          "name": "錶之星晨",
+          "brand": "L496",
+          "draw": 12,
+          "weight_lb": 127,
+          "jockey": "何澤堯",
+          "jockey_allowance": 0,
+          "trainer": "文家良",
+          "rating": 52,
+          "rating_delta": null,
+          "declared_wt": 1150,
+          "declared_wt_delta": null,
+          "last6": null,
+          "best_time": null,
+          "age": 4,
+          "days_since_last": null,
+          "gear": null,
+          "raw_json": "{\"no\": 9, \"name\": \"錶之星晨\", \"brand\": \"L496\", \"draw\": 12, \"weight_lb\": 127, \"jockey\": \"何澤堯\", \"jockey_allowance\": 0, \"trainer\": \"文家良\", \"rating\": 52, \"rating_delta\": null, \"declared_wt\": 1150, \"declared_wt_delta\": null, \"last6\": null, \"best_time\": null, \"age\": 4, \"days_since_last\": null, \"gear\": null}"
+        },
+        {
+          "race_key": "20270101_ST_R2",
+          "no": 10,
+          "name": "跨境駿馬",
+          "brand": "L022",
+          "draw": 7,
+          "weight_lb": 126,
+          "jockey": "艾兆禮",
+          "jockey_allowance": 0,
+          "trainer": "蔡約翰",
+          "rating": 51,
+          "rating_delta": -2,
+          "declared_wt": 1194,
+          "declared_wt_delta": 14,
+          "last6": "9/7/7/8/5/3",
+          "best_time": "1.09.11",
+          "age": 4,
+          "days_since_last": 23,
+          "gear": "B",
+          "raw_json": "{\"no\": 10, \"name\": \"跨境駿馬\", \"brand\": \"L022\", \"draw\": 7, \"weight_lb\": 126, \"jockey\": \"艾兆禮\", \"jockey_allowance\": 0, \"trainer\": \"蔡約翰\", \"rating\": 51, \"rating_delta\": -2, \"declared_wt\": 1194, \"declared_wt_delta\": 14, \"last6\": \"9/7/7/8/5/3\", \"best_time\": \"1.09.11\", \"age\": 4, \"days_since_last\": 23, \"gear\": \"B\"}"
+        },
+        {
+          "race_key": "20270101_ST_R2",
+          "no": 11,
+          "name": "時尚歡欣",
+          "brand": "H041",
+          "draw": 1,
+          "weight_lb": 122,
+          "jockey": "楊明綸",
+          "jockey_allowance": 0,
+          "trainer": "鄭俊偉",
+          "rating": 47,
+          "rating_delta": -6,
+          "declared_wt": 1172,
+          "declared_wt_delta": 7,
+          "last6": "13/13/10/10/11/4",
+          "best_time": "1.10.11",
+          "age": 8,
+          "days_since_last": 264,
+          "gear": "CP/TT",
+          "raw_json": "{\"no\": 11, \"name\": \"時尚歡欣\", \"brand\": \"H041\", \"draw\": 1, \"weight_lb\": 122, \"jockey\": \"楊明綸\", \"jockey_allowance\": 0, \"trainer\": \"鄭俊偉\", \"rating\": 47, \"rating_delta\": -6, \"declared_wt\": 1172, \"declared_wt_delta\": 7, \"last6\": \"13/13/10/10/11/4\", \"best_time\": \"1.10.11\", \"age\": 8, \"days_since_last\": 264, \"gear\": \"CP/TT\"}"
+        },
+        {
+          "race_key": "20270101_ST_R2",
+          "no": 12,
+          "name": "千杯敬典",
+          "brand": "H321",
+          "draw": 10,
+          "weight_lb": 122,
+          "jockey": "袁幸堯",
+          "jockey_allowance": -7,
+          "trainer": "姚本輝",
+          "rating": 47,
+          "rating_delta": -2,
+          "declared_wt": 1136,
+          "declared_wt_delta": 2,
+          "last6": "10/6/6/11/2/9",
+          "best_time": "1.09.08",
+          "age": 7,
+          "days_since_last": 30,
+          "gear": null,
+          "raw_json": "{\"no\": 12, \"name\": \"千杯敬典\", \"brand\": \"H321\", \"draw\": 10, \"weight_lb\": 122, \"jockey\": \"袁幸堯\", \"jockey_allowance\": -7, \"trainer\": \"姚本輝\", \"rating\": 47, \"rating_delta\": -2, \"declared_wt\": 1136, \"declared_wt_delta\": 2, \"last6\": \"10/6/6/11/2/9\", \"best_time\": \"1.09.08\", \"age\": 7, \"days_since_last\": 30, \"gear\": null}"
+        },
+        {
+          "race_key": "20270101_ST_R2",
+          "no": 13,
+          "name": "美好夢想",
+          "brand": "K329",
+          "draw": 11,
+          "weight_lb": 121,
+          "jockey": "艾道拿",
+          "jockey_allowance": 0,
+          "trainer": "大衛希斯",
+          "rating": 46,
+          "rating_delta": -4,
+          "declared_wt": 1244,
+          "declared_wt_delta": 49,
+          "last6": "5/8/7",
+          "best_time": "1.09.67",
+          "age": 5,
+          "days_since_last": 365,
+          "gear": "B-/CP2",
+          "raw_json": "{\"no\": 13, \"name\": \"美好夢想\", \"brand\": \"K329\", \"draw\": 11, \"weight_lb\": 121, \"jockey\": \"艾道拿\", \"jockey_allowance\": 0, \"trainer\": \"大衛希斯\", \"rating\": 46, \"rating_delta\": -4, \"declared_wt\": 1244, \"declared_wt_delta\": 49, \"last6\": \"5/8/7\", \"best_time\": \"1.09.67\", \"age\": 5, \"days_since_last\": 365, \"gear\": \"B-/CP2\"}"
+        },
+        {
+          "race_key": "20270101_ST_R2",
+          "no": 14,
+          "name": "加州勇勝",
+          "brand": "K364",
+          "draw": 8,
+          "weight_lb": 120,
+          "jockey": "田泰安",
+          "jockey_allowance": 0,
+          "trainer": "告東尼",
+          "rating": 45,
+          "rating_delta": -2,
+          "declared_wt": 1081,
+          "declared_wt_delta": -3,
+          "last6": "8/6/4/3/10/12",
+          "best_time": "1.09.60",
+          "age": 5,
+          "days_since_last": 26,
+          "gear": "V/TT",
+          "raw_json": "{\"no\": 14, \"name\": \"加州勇勝\", \"brand\": \"K364\", \"draw\": 8, \"weight_lb\": 120, \"jockey\": \"田泰安\", \"jockey_allowance\": 0, \"trainer\": \"告東尼\", \"rating\": 45, \"rating_delta\": -2, \"declared_wt\": 1081, \"declared_wt_delta\": -3, \"last6\": \"8/6/4/3/10/12\", \"best_time\": \"1.09.60\", \"age\": 5, \"days_since_last\": 26, \"gear\": \"V/TT\"}"
+        }
+      ],
+      "snapshot_count": 1,
+      "odds_snapshot_count": 1,
+      "has_trend": false,
+      "flow_status": "單一快照（無走勢）",
+      "latest_captured_at": "2027-01-01T01:15:15+08:00",
+      "latest_minutes_to_post": 704.75,
+      "latest_pool_win": 937747.0,
+      "latest_pool_pla": 721248.0,
+      "flow": {
+        "snapshot_count": 1,
+        "odds_snapshot_count": 1,
+        "has_trend": false,
+        "has_frozen_data": false,
+        "status": "單一快照（無走勢）",
+        "first_captured_at": "2027-01-01T01:15:15+08:00",
+        "latest_captured_at": "2027-01-01T01:15:15+08:00",
+        "latest_minutes_to_post": 704.75,
+        "latest_pool_win": 937747.0,
+        "latest_pool_pla": 721248.0,
+        "horses": {
+          "1": {
+            "no": 1,
+            "scratched": false,
+            "first_win": 3.5,
+            "prev_win": null,
+            "latest_win": 3.5,
+            "latest_place": 1.3,
+            "market_prob_first": 0.2325,
+            "market_prob_latest": 0.2325,
+            "odds_chg_vs_first": null,
+            "odds_chg_vs_prev": null,
+            "min_win_seen": 3.5,
+            "max_drop_pct": null,
+            "delta_share_vs_first": null,
+            "delta_share_vs_prev": null,
+            "est_bet_delta_share": null,
+            "signals": [
+              "無走勢"
+            ],
+            "flow_score": null,
+            "moneyflow_notes": [
+              {
+                "captured_at": "2027-01-01T01:15:15+08:00",
+                "source": "tipsme",
+                "metric": "win_inv",
+                "value": 73900.0,
+                "text": "獨贏隔夜69.2K+4h 4.7K(73.9K)；位置隔夜61.6K+4h 6.0K(67.6K)；標記:皇"
+              }
+            ]
+          },
+          "2": {
+            "no": 2,
+            "scratched": false,
+            "first_win": 63.0,
+            "prev_win": null,
+            "latest_win": 63.0,
+            "latest_place": 14.0,
+            "market_prob_first": 0.0129,
+            "market_prob_latest": 0.0129,
+            "odds_chg_vs_first": null,
+            "odds_chg_vs_prev": null,
+            "min_win_seen": 63.0,
+            "max_drop_pct": null,
+            "delta_share_vs_first": null,
+            "delta_share_vs_prev": null,
+            "est_bet_delta_share": null,
+            "signals": [
+              "無走勢"
+            ],
+            "flow_score": null,
+            "moneyflow_notes": [
+              {
+                "captured_at": "2027-01-01T01:15:15+08:00",
+                "source": "tipsme",
+                "metric": "win_inv",
+                "value": 32600.0,
+                "text": "獨贏隔夜30.7K+4h 1.9K(32.6K)；位置隔夜23.8K+4h 1.6K(25.4K)；標記:優"
+              }
+            ]
+          },
+          "3": {
+            "no": 3,
+            "scratched": false,
+            "first_win": 14.0,
+            "prev_win": null,
+            "latest_win": 14.0,
+            "latest_place": 4.8,
+            "market_prob_first": 0.0581,
+            "market_prob_latest": 0.0581,
+            "odds_chg_vs_first": null,
+            "odds_chg_vs_prev": null,
+            "min_win_seen": 14.0,
+            "max_drop_pct": null,
+            "delta_share_vs_first": null,
+            "delta_share_vs_prev": null,
+            "est_bet_delta_share": null,
+            "signals": [
+              "無走勢"
+            ],
+            "flow_score": null,
+            "moneyflow_notes": [
+              {
+                "captured_at": "2027-01-01T01:15:15+08:00",
+                "source": "tipsme",
+                "metric": "win_inv",
+                "value": 77200.0,
+                "text": "獨贏隔夜71.6K+4h 5.6K(77.2K)；位置隔夜51.3K+4h 5.6K(56.9K)；標記:優"
+              }
+            ]
+          },
+          "4": {
+            "no": 4,
+            "scratched": false,
+            "first_win": 87.0,
+            "prev_win": null,
+            "latest_win": 87.0,
+            "latest_place": 17.0,
+            "market_prob_first": 0.0094,
+            "market_prob_latest": 0.0094,
+            "odds_chg_vs_first": null,
+            "odds_chg_vs_prev": null,
+            "min_win_seen": 87.0,
+            "max_drop_pct": null,
+            "delta_share_vs_first": null,
+            "delta_share_vs_prev": null,
+            "est_bet_delta_share": null,
+            "signals": [
+              "無走勢"
+            ],
+            "flow_score": null,
+            "moneyflow_notes": [
+              {
+                "captured_at": "2027-01-01T01:15:15+08:00",
+                "source": "tipsme",
+                "metric": "win_inv",
+                "value": 28000.0,
+                "text": "獨贏隔夜26.3K+4h 1.7K(28.0K)；位置隔夜13.1K+4h 0.5K(13.6K)；標記:優"
+              }
+            ]
+          },
+          "5": {
+            "no": 5,
+            "scratched": false,
+            "first_win": 21.0,
+            "prev_win": null,
+            "latest_win": 21.0,
+            "latest_place": 6.1,
+            "market_prob_first": 0.0387,
+            "market_prob_latest": 0.0387,
+            "odds_chg_vs_first": null,
+            "odds_chg_vs_prev": null,
+            "min_win_seen": 21.0,
+            "max_drop_pct": null,
+            "delta_share_vs_first": null,
+            "delta_share_vs_prev": null,
+            "est_bet_delta_share": null,
+            "signals": [
+              "無走勢"
+            ],
+            "flow_score": null,
+            "moneyflow_notes": [
+              {
+                "captured_at": "2027-01-01T01:15:15+08:00",
+                "source": "tipsme",
+                "metric": "win_inv",
+                "value": 70300.0,
+                "text": "獨贏隔夜66.3K+4h 4.0K(70.3K)；位置隔夜48.1K+4h 4.3K(52.4K)；標記:皇,優"
+              }
+            ]
+          },
+          "6": {
+            "no": 6,
+            "scratched": false,
+            "first_win": 3.3,
+            "prev_win": null,
+            "latest_win": 3.3,
+            "latest_place": 1.4,
+            "market_prob_first": 0.2466,
+            "market_prob_latest": 0.2466,
+            "odds_chg_vs_first": null,
+            "odds_chg_vs_prev": null,
+            "min_win_seen": 3.3,
+            "max_drop_pct": null,
+            "delta_share_vs_first": null,
+            "delta_share_vs_prev": null,
+            "est_bet_delta_share": null,
+            "signals": [
+              "無走勢"
+            ],
+            "flow_score": null,
+            "moneyflow_notes": [
+              {
+                "captured_at": "2027-01-01T01:15:15+08:00",
+                "source": "tipsme",
+                "metric": "win_inv",
+                "value": 74700.0,
+                "text": "獨贏隔夜69.7K+4h 5.0K(74.7K)；位置隔夜62.9K+4h 6.1K(69.0K)；標記:優"
+              }
+            ]
+          },
+          "7": {
+            "no": 7,
+            "scratched": false,
+            "first_win": 35.0,
+            "prev_win": null,
+            "latest_win": 35.0,
+            "latest_place": 9.4,
+            "market_prob_first": 0.0232,
+            "market_prob_latest": 0.0232,
+            "odds_chg_vs_first": null,
+            "odds_chg_vs_prev": null,
+            "min_win_seen": 35.0,
+            "max_drop_pct": null,
+            "delta_share_vs_first": null,
+            "delta_share_vs_prev": null,
+            "est_bet_delta_share": null,
+            "signals": [
+              "無走勢"
+            ],
+            "flow_score": null,
+            "moneyflow_notes": [
+              {
+                "captured_at": "2027-01-01T01:15:15+08:00",
+                "source": "tipsme",
+                "metric": "win_inv",
+                "value": 72400.0,
+                "text": "獨贏隔夜66.3K+4h 6.1K(72.4K)；位置隔夜35.1K+4h 5.1K(40.2K)；標記:優"
+              }
+            ]
+          },
+          "8": {
+            "no": 8,
+            "scratched": false,
+            "first_win": 6.1,
+            "prev_win": null,
+            "latest_win": 6.1,
+            "latest_place": 2.0,
+            "market_prob_first": 0.1334,
+            "market_prob_latest": 0.1334,
+            "odds_chg_vs_first": null,
+            "odds_chg_vs_prev": null,
+            "min_win_seen": 6.1,
+            "max_drop_pct": null,
+            "delta_share_vs_first": null,
+            "delta_share_vs_prev": null,
+            "est_bet_delta_share": null,
+            "signals": [
+              "無走勢"
+            ],
+            "flow_score": null,
+            "moneyflow_notes": [
+              {
+                "captured_at": "2027-01-01T01:15:15+08:00",
+                "source": "tipsme",
+                "metric": "win_inv",
+                "value": 75000.0,
+                "text": "獨贏隔夜70.2K+4h 4.8K(75.0K)；位置隔夜68.3K+4h 5.3K(73.6K)；標記:優"
+              }
+            ]
+          },
+          "9": {
+            "no": 9,
+            "scratched": false,
+            "first_win": 23.0,
+            "prev_win": null,
+            "latest_win": 23.0,
+            "latest_place": 6.9,
+            "market_prob_first": 0.0354,
+            "market_prob_latest": 0.0354,
+            "odds_chg_vs_first": null,
+            "odds_chg_vs_prev": null,
+            "min_win_seen": 23.0,
+            "max_drop_pct": null,
+            "delta_share_vs_first": null,
+            "delta_share_vs_prev": null,
+            "est_bet_delta_share": null,
+            "signals": [
+              "無走勢"
+            ],
+            "flow_score": null,
+            "moneyflow_notes": [
+              {
+                "captured_at": "2027-01-01T01:15:15+08:00",
+                "source": "tipsme",
+                "metric": "win_inv",
+                "value": 68700.0,
+                "text": "獨贏隔夜64.2K+4h 4.5K(68.7K)；位置隔夜47.0K+4h 4.1K(51.1K)；標記:優"
+              }
+            ]
+          },
+          "10": {
+            "no": 10,
+            "scratched": false,
+            "first_win": 10.0,
+            "prev_win": null,
+            "latest_win": 10.0,
+            "latest_place": 3.5,
+            "market_prob_first": 0.0814,
+            "market_prob_latest": 0.0814,
+            "odds_chg_vs_first": null,
+            "odds_chg_vs_prev": null,
+            "min_win_seen": 10.0,
+            "max_drop_pct": null,
+            "delta_share_vs_first": null,
+            "delta_share_vs_prev": null,
+            "est_bet_delta_share": null,
+            "signals": [
+              "無走勢"
+            ],
+            "flow_score": null,
+            "moneyflow_notes": [
+              {
+                "captured_at": "2027-01-01T01:15:15+08:00",
+                "source": "tipsme",
+                "metric": "win_inv",
+                "value": 74700.0,
+                "text": "獨贏隔夜69.8K+4h 4.9K(74.7K)；位置隔夜54.1K+4h 4.6K(58.7K)；標記:優"
+              }
+            ]
+          },
+          "11": {
+            "no": 11,
+            "scratched": false,
+            "first_win": 35.0,
+            "prev_win": null,
+            "latest_win": 35.0,
+            "latest_place": 8.1,
+            "market_prob_first": 0.0232,
+            "market_prob_latest": 0.0232,
+            "odds_chg_vs_first": null,
+            "odds_chg_vs_prev": null,
+            "min_win_seen": 35.0,
+            "max_drop_pct": null,
+            "delta_share_vs_first": null,
+            "delta_share_vs_prev": null,
+            "est_bet_delta_share": null,
+            "signals": [
+              "無走勢"
+            ],
+            "flow_score": null,
+            "moneyflow_notes": [
+              {
+                "captured_at": "2027-01-01T01:15:15+08:00",
+                "source": "tipsme",
+                "metric": "win_inv",
+                "value": 54300.0,
+                "text": "獨贏隔夜50.8K+4h 3.5K(54.3K)；位置隔夜40.8K+4h 3.6K(44.4K)；標記:優"
+              }
+            ]
+          },
+          "12": {
+            "no": 12,
+            "scratched": false,
+            "first_win": 24.0,
+            "prev_win": null,
+            "latest_win": 24.0,
+            "latest_place": 5.8,
+            "market_prob_first": 0.0339,
+            "market_prob_latest": 0.0339,
+            "odds_chg_vs_first": null,
+            "odds_chg_vs_prev": null,
+            "min_win_seen": 24.0,
+            "max_drop_pct": null,
+            "delta_share_vs_first": null,
+            "delta_share_vs_prev": null,
+            "est_bet_delta_share": null,
+            "signals": [
+              "無走勢"
+            ],
+            "flow_score": null,
+            "moneyflow_notes": [
+              {
+                "captured_at": "2027-01-01T01:15:15+08:00",
+                "source": "tipsme",
+                "metric": "win_inv",
+                "value": 73700.0,
+                "text": "獨贏隔夜68.7K+4h 5.0K(73.7K)；位置隔夜49.2K+4h 5.5K(54.7K)；標記:皇,優"
+              }
+            ]
+          },
+          "13": {
+            "no": 13,
+            "scratched": false,
+            "first_win": 21.0,
+            "prev_win": null,
+            "latest_win": 21.0,
+            "latest_place": 5.0,
+            "market_prob_first": 0.0387,
+            "market_prob_latest": 0.0387,
+            "odds_chg_vs_first": null,
+            "odds_chg_vs_prev": null,
+            "min_win_seen": 21.0,
+            "max_drop_pct": null,
+            "delta_share_vs_first": null,
+            "delta_share_vs_prev": null,
+            "est_bet_delta_share": null,
+            "signals": [
+              "無走勢"
+            ],
+            "flow_score": null,
+            "moneyflow_notes": [
+              {
+                "captured_at": "2027-01-01T01:15:15+08:00",
+                "source": "tipsme",
+                "metric": "win_inv",
+                "value": 69200.0,
+                "text": "獨贏隔夜63.8K+4h 5.4K(69.2K)；位置隔夜50.3K+4h 6.1K(56.4K)；標記:優"
+              }
+            ]
+          },
+          "14": {
+            "no": 14,
+            "scratched": false,
+            "first_win": 25.0,
+            "prev_win": null,
+            "latest_win": 25.0,
+            "latest_place": 6.6,
+            "market_prob_first": 0.0325,
+            "market_prob_latest": 0.0325,
+            "odds_chg_vs_first": null,
+            "odds_chg_vs_prev": null,
+            "min_win_seen": 25.0,
+            "max_drop_pct": null,
+            "delta_share_vs_first": null,
+            "delta_share_vs_prev": null,
+            "est_bet_delta_share": null,
+            "signals": [
+              "無走勢"
+            ],
+            "flow_score": null,
+            "moneyflow_notes": [
+              {
+                "captured_at": "2027-01-01T01:15:15+08:00",
+                "source": "tipsme",
+                "metric": "win_inv",
+                "value": 73100.0,
+                "text": "獨贏隔夜68.8K+4h 4.3K(73.1K)；位置隔夜46.0K+4h 4.9K(50.9K)；標記:優"
+              }
+            ]
+          }
+        }
+      },
+      "model": null,
+      "top_pick": null,
+      "has_report": false,
+      "report_md": null,
+      "checkpoints": [
+        {
+          "label": "T-30m",
+          "time": "12:30"
+        },
+        {
+          "label": "T-15m",
+          "time": "12:45"
+        },
+        {
+          "label": "T-5m",
+          "time": "12:55"
+        }
+      ]
+    },
+    {
+      "race_key": "20270101_ST_R3",
+      "race_date": "2027-01-01",
+      "venue": "ST",
+      "venue_zh": "沙田",
+      "race_no": 3,
+      "name": "水泉澳讓賽",
+      "post_time": "13:30",
+      "surface": "草地",
+      "course": "B+2",
+      "distance_m": 1600,
+      "going": "好地",
+      "class": "第二班",
+      "rating_band": "100-75",
+      "prize": "$3,120,000",
+      "runners": [
+        {
+          "race_key": "20270101_ST_R3",
+          "no": 1,
+          "name": "包裝戰仕",
+          "brand": "L112",
+          "draw": 2,
+          "weight_lb": 135,
+          "jockey": "潘頓",
+          "jockey_allowance": 0,
+          "trainer": "沈集成",
+          "rating": 98,
+          "rating_delta": 11,
+          "declared_wt": 1229,
+          "declared_wt_delta": 15,
+          "last6": "1/1/1/1/2/5",
+          "best_time": "1.32.85",
+          "age": 5,
+          "days_since_last": 33,
+          "gear": "XB/TT",
+          "raw_json": "{\"no\": 1, \"name\": \"包裝戰仕\", \"brand\": \"L112\", \"draw\": 2, \"weight_lb\": 135, \"jockey\": \"潘頓\", \"jockey_allowance\": 0, \"trainer\": \"沈集成\", \"rating\": 98, \"rating_delta\": 11, \"declared_wt\": 1229, \"declared_wt_delta\": 15, \"last6\": \"1/1/1/1/2/5\", \"best_time\": \"1.32.85\", \"age\": 5, \"days_since_last\": 33, \"gear\": \"XB/TT\"}"
+        },
+        {
+          "race_key": "20270101_ST_R3",
+          "no": 2,
+          "name": "太陽勇士",
+          "brand": "J127",
+          "draw": 3,
+          "weight_lb": 134,
+          "jockey": "袁幸堯",
+          "jockey_allowance": -7,
+          "trainer": "大衛希斯",
+          "rating": 97,
+          "rating_delta": -2,
+          "declared_wt": 1131,
+          "declared_wt_delta": 16,
+          "last6": "12/7/7/5/7/4",
+          "best_time": "1.33.03",
+          "age": 7,
+          "days_since_last": 23,
+          "gear": "H-/TT",
+          "raw_json": "{\"no\": 2, \"name\": \"太陽勇士\", \"brand\": \"J127\", \"draw\": 3, \"weight_lb\": 134, \"jockey\": \"袁幸堯\", \"jockey_allowance\": -7, \"trainer\": \"大衛希斯\", \"rating\": 97, \"rating_delta\": -2, \"declared_wt\": 1131, \"declared_wt_delta\": 16, \"last6\": \"12/7/7/5/7/4\", \"best_time\": \"1.33.03\", \"age\": 7, \"days_since_last\": 23, \"gear\": \"H-/TT\"}"
+        },
+        {
+          "race_key": "20270101_ST_R3",
+          "no": 3,
+          "name": "超輕鬆",
+          "brand": "L148",
+          "draw": 5,
+          "weight_lb": 131,
+          "jockey": "周俊樂",
+          "jockey_allowance": -2,
+          "trainer": "姚本輝",
+          "rating": 94,
+          "rating_delta": 0,
+          "declared_wt": 1110,
+          "declared_wt_delta": -5,
+          "last6": "9/1/6/1/1/2",
+          "best_time": "1.33.26",
+          "age": 5,
+          "days_since_last": 33,
+          "gear": "CP",
+          "raw_json": "{\"no\": 3, \"name\": \"超輕鬆\", \"brand\": \"L148\", \"draw\": 5, \"weight_lb\": 131, \"jockey\": \"周俊樂\", \"jockey_allowance\": -2, \"trainer\": \"姚本輝\", \"rating\": 94, \"rating_delta\": 0, \"declared_wt\": 1110, \"declared_wt_delta\": -5, \"last6\": \"9/1/6/1/1/2\", \"best_time\": \"1.33.26\", \"age\": 5, \"days_since_last\": 33, \"gear\": \"CP\"}"
+        },
+        {
+          "race_key": "20270101_ST_R3",
+          "no": 4,
+          "name": "風再起時",
+          "brand": "J534",
+          "draw": 1,
+          "weight_lb": 128,
+          "jockey": "梁家俊",
+          "jockey_allowance": 0,
+          "trainer": "巫偉傑",
+          "rating": 91,
+          "rating_delta": 0,
+          "declared_wt": 1235,
+          "declared_wt_delta": 24,
+          "last6": "8/2/9/4/9/6",
+          "best_time": "1.33.84",
+          "age": 6,
+          "days_since_last": 19,
+          "gear": "B/XB/TT",
+          "raw_json": "{\"no\": 4, \"name\": \"風再起時\", \"brand\": \"J534\", \"draw\": 1, \"weight_lb\": 128, \"jockey\": \"梁家俊\", \"jockey_allowance\": 0, \"trainer\": \"巫偉傑\", \"rating\": 91, \"rating_delta\": 0, \"declared_wt\": 1235, \"declared_wt_delta\": 24, \"last6\": \"8/2/9/4/9/6\", \"best_time\": \"1.33.84\", \"age\": 6, \"days_since_last\": 19, \"gear\": \"B/XB/TT\"}"
+        },
+        {
+          "race_key": "20270101_ST_R3",
+          "no": 5,
+          "name": "櫻花酒杯",
+          "brand": "L230",
+          "draw": 7,
+          "weight_lb": 124,
+          "jockey": "何澤堯",
+          "jockey_allowance": 0,
+          "trainer": "呂健威",
+          "rating": 87,
+          "rating_delta": 0,
+          "declared_wt": 1163,
+          "declared_wt_delta": 4,
+          "last6": "11/1/1/1/4/1",
+          "best_time": "1.35.55",
+          "age": 4,
+          "days_since_last": 33,
+          "gear": "TT",
+          "raw_json": "{\"no\": 5, \"name\": \"櫻花酒杯\", \"brand\": \"L230\", \"draw\": 7, \"weight_lb\": 124, \"jockey\": \"何澤堯\", \"jockey_allowance\": 0, \"trainer\": \"呂健威\", \"rating\": 87, \"rating_delta\": 0, \"declared_wt\": 1163, \"declared_wt_delta\": 4, \"last6\": \"11/1/1/1/4/1\", \"best_time\": \"1.35.55\", \"age\": 4, \"days_since_last\": 33, \"gear\": \"TT\"}"
+        },
+        {
+          "race_key": "20270101_ST_R3",
+          "no": 6,
+          "name": "一起美麗",
+          "brand": "J260",
+          "draw": 4,
+          "weight_lb": 119,
+          "jockey": "艾兆禮",
+          "jockey_allowance": 0,
+          "trainer": "蔡約翰",
+          "rating": 82,
+          "rating_delta": 1,
+          "declared_wt": 1238,
+          "declared_wt_delta": 9,
+          "last6": "2/10/8/11/12/2",
+          "best_time": "1.34.00",
+          "age": 6,
+          "days_since_last": 9,
+          "gear": null,
+          "raw_json": "{\"no\": 6, \"name\": \"一起美麗\", \"brand\": \"J260\", \"draw\": 4, \"weight_lb\": 119, \"jockey\": \"艾兆禮\", \"jockey_allowance\": 0, \"trainer\": \"蔡約翰\", \"rating\": 82, \"rating_delta\": 1, \"declared_wt\": 1238, \"declared_wt_delta\": 9, \"last6\": \"2/10/8/11/12/2\", \"best_time\": \"1.34.00\", \"age\": 6, \"days_since_last\": 9, \"gear\": null}"
+        },
+        {
+          "race_key": "20270101_ST_R3",
+          "no": 7,
+          "name": "千帆駒",
+          "brand": "L153",
+          "draw": 6,
+          "weight_lb": 117,
+          "jockey": "巴度",
+          "jockey_allowance": 0,
+          "trainer": "蘇偉賢",
+          "rating": 80,
+          "rating_delta": -2,
+          "declared_wt": 1172,
+          "declared_wt_delta": 23,
+          "last6": "4/3/5/6/8/3",
+          "best_time": "1.33.89",
+          "age": 5,
+          "days_since_last": 12,
+          "gear": "CP/XB/TT",
+          "raw_json": "{\"no\": 7, \"name\": \"千帆駒\", \"brand\": \"L153\", \"draw\": 6, \"weight_lb\": 117, \"jockey\": \"巴度\", \"jockey_allowance\": 0, \"trainer\": \"蘇偉賢\", \"rating\": 80, \"rating_delta\": -2, \"declared_wt\": 1172, \"declared_wt_delta\": 23, \"last6\": \"4/3/5/6/8/3\", \"best_time\": \"1.33.89\", \"age\": 5, \"days_since_last\": 12, \"gear\": \"CP/XB/TT\"}"
+        }
+      ],
+      "snapshot_count": 1,
+      "odds_snapshot_count": 1,
+      "has_trend": false,
+      "flow_status": "單一快照（無走勢）",
+      "latest_captured_at": "2027-01-01T01:15:15+08:00",
+      "latest_minutes_to_post": 734.75,
+      "latest_pool_win": 476846.0,
+      "latest_pool_pla": 265588.0,
+      "flow": {
+        "snapshot_count": 1,
+        "odds_snapshot_count": 1,
+        "has_trend": false,
+        "has_frozen_data": false,
+        "status": "單一快照（無走勢）",
+        "first_captured_at": "2027-01-01T01:15:15+08:00",
+        "latest_captured_at": "2027-01-01T01:15:15+08:00",
+        "latest_minutes_to_post": 734.75,
+        "latest_pool_win": 476846.0,
+        "latest_pool_pla": 265588.0,
+        "horses": {
+          "1": {
+            "no": 1,
+            "scratched": false,
+            "first_win": 1.4,
+            "prev_win": null,
+            "latest_win": 1.4,
+            "latest_place": 1.0,
+            "market_prob_first": 0.5706,
+            "market_prob_latest": 0.5706,
+            "odds_chg_vs_first": null,
+            "odds_chg_vs_prev": null,
+            "min_win_seen": 1.4,
+            "max_drop_pct": null,
+            "delta_share_vs_first": null,
+            "delta_share_vs_prev": null,
+            "est_bet_delta_share": null,
+            "signals": [
+              "無走勢"
+            ],
+            "flow_score": null,
+            "moneyflow_notes": [
+              {
+                "captured_at": "2027-01-01T01:15:15+08:00",
+                "source": "tipsme",
+                "metric": "win_inv",
+                "value": 98700.0,
+                "text": "獨贏隔夜91.8K+4h 6.9K(98.7K)；位置隔夜43.3K+4h 2.7K(46.0K)"
+              }
+            ]
+          },
+          "2": {
+            "no": 2,
+            "scratched": false,
+            "first_win": 11.0,
+            "prev_win": null,
+            "latest_win": 11.0,
+            "latest_place": 4.7,
+            "market_prob_first": 0.0726,
+            "market_prob_latest": 0.0726,
+            "odds_chg_vs_first": null,
+            "odds_chg_vs_prev": null,
+            "min_win_seen": 11.0,
+            "max_drop_pct": null,
+            "delta_share_vs_first": null,
+            "delta_share_vs_prev": null,
+            "est_bet_delta_share": null,
+            "signals": [
+              "無走勢"
+            ],
+            "flow_score": null,
+            "moneyflow_notes": [
+              {
+                "captured_at": "2027-01-01T01:15:15+08:00",
+                "source": "tipsme",
+                "metric": "win_inv",
+                "value": 48800.0,
+                "text": "獨贏隔夜44.3K+4h 4.5K(48.8K)；位置隔夜23.3K+4h 1.2K(24.5K)"
+              }
+            ]
+          },
+          "3": {
+            "no": 3,
+            "scratched": false,
+            "first_win": 7.9,
+            "prev_win": null,
+            "latest_win": 7.9,
+            "latest_place": 1.3,
+            "market_prob_first": 0.1011,
+            "market_prob_latest": 0.1011,
+            "odds_chg_vs_first": null,
+            "odds_chg_vs_prev": null,
+            "min_win_seen": 7.9,
+            "max_drop_pct": null,
+            "delta_share_vs_first": null,
+            "delta_share_vs_prev": null,
+            "est_bet_delta_share": null,
+            "signals": [
+              "無走勢"
+            ],
+            "flow_score": null,
+            "moneyflow_notes": [
+              {
+                "captured_at": "2027-01-01T01:15:15+08:00",
+                "source": "tipsme",
+                "metric": "win_inv",
+                "value": 78400.0,
+                "text": "獨贏隔夜71.7K+4h 6.7K(78.4K)；位置隔夜42.6K+4h 2.7K(45.3K)"
+              }
+            ]
+          },
+          "4": {
+            "no": 4,
+            "scratched": false,
+            "first_win": 15.0,
+            "prev_win": null,
+            "latest_win": 15.0,
+            "latest_place": 2.9,
+            "market_prob_first": 0.0533,
+            "market_prob_latest": 0.0533,
+            "odds_chg_vs_first": null,
+            "odds_chg_vs_prev": null,
+            "min_win_seen": 15.0,
+            "max_drop_pct": null,
+            "delta_share_vs_first": null,
+            "delta_share_vs_prev": null,
+            "est_bet_delta_share": null,
+            "signals": [
+              "無走勢"
+            ],
+            "flow_score": null,
+            "moneyflow_notes": [
+              {
+                "captured_at": "2027-01-01T01:15:15+08:00",
+                "source": "tipsme",
+                "metric": "win_inv",
+                "value": 40400.0,
+                "text": "獨贏隔夜34.6K+4h 5.8K(40.4K)；位置隔夜33.0K+4h 2.0K(35.0K)"
+              }
+            ]
+          },
+          "5": {
+            "no": 5,
+            "scratched": false,
+            "first_win": 11.0,
+            "prev_win": null,
+            "latest_win": 11.0,
+            "latest_place": 2.2,
+            "market_prob_first": 0.0726,
+            "market_prob_latest": 0.0726,
+            "odds_chg_vs_first": null,
+            "odds_chg_vs_prev": null,
+            "min_win_seen": 11.0,
+            "max_drop_pct": null,
+            "delta_share_vs_first": null,
+            "delta_share_vs_prev": null,
+            "est_bet_delta_share": null,
+            "signals": [
+              "無走勢"
+            ],
+            "flow_score": null,
+            "moneyflow_notes": [
+              {
+                "captured_at": "2027-01-01T01:15:15+08:00",
+                "source": "tipsme",
+                "metric": "win_inv",
+                "value": 75500.0,
+                "text": "獨贏隔夜67.2K+4h 8.3K(75.5K)；位置隔夜31.9K+4h 2.7K(34.6K)"
+              }
+            ]
+          },
+          "6": {
+            "no": 6,
+            "scratched": false,
+            "first_win": 16.0,
+            "prev_win": null,
+            "latest_win": 16.0,
+            "latest_place": 3.6,
+            "market_prob_first": 0.0499,
+            "market_prob_latest": 0.0499,
+            "odds_chg_vs_first": null,
+            "odds_chg_vs_prev": null,
+            "min_win_seen": 16.0,
+            "max_drop_pct": null,
+            "delta_share_vs_first": null,
+            "delta_share_vs_prev": null,
+            "est_bet_delta_share": null,
+            "signals": [
+              "無走勢"
+            ],
+            "flow_score": null,
+            "moneyflow_notes": [
+              {
+                "captured_at": "2027-01-01T01:15:15+08:00",
+                "source": "tipsme",
+                "metric": "win_inv",
+                "value": 68400.0,
+                "text": "獨贏隔夜67.9K+4h 0.5K(68.4K)；位置隔夜39.8K+4h 0.9K(40.7K)"
+              }
+            ]
+          },
+          "7": {
+            "no": 7,
+            "scratched": false,
+            "first_win": 10.0,
+            "prev_win": null,
+            "latest_win": 10.0,
+            "latest_place": 2.0,
+            "market_prob_first": 0.0799,
+            "market_prob_latest": 0.0799,
+            "odds_chg_vs_first": null,
+            "odds_chg_vs_prev": null,
+            "min_win_seen": 10.0,
+            "max_drop_pct": null,
+            "delta_share_vs_first": null,
+            "delta_share_vs_prev": null,
+            "est_bet_delta_share": null,
+            "signals": [
+              "無走勢"
+            ],
+            "flow_score": null,
+            "moneyflow_notes": [
+              {
+                "captured_at": "2027-01-01T01:15:15+08:00",
+                "source": "tipsme",
+                "metric": "win_inv",
+                "value": 61700.0,
+                "text": "獨贏隔夜59.5K+4h 2.2K(61.7K)；位置隔夜32.0K+4h 2.7K(34.7K)"
+              }
+            ]
+          }
+        }
+      },
+      "model": null,
+      "top_pick": null,
+      "has_report": false,
+      "report_md": null,
+      "checkpoints": [
+        {
+          "label": "T-30m",
+          "time": "13:00"
+        },
+        {
+          "label": "T-15m",
+          "time": "13:15"
+        },
+        {
+          "label": "T-5m",
+          "time": "13:25"
+        }
+      ]
+    },
+    {
+      "race_key": "20270101_ST_R4",
+      "race_date": "2027-01-01",
+      "venue": "ST",
+      "venue_zh": "沙田",
+      "race_no": 4,
+      "name": "種植讓賽",
+      "post_time": "14:00",
+      "surface": "草地",
+      "course": "B+2",
+      "distance_m": 2000,
+      "going": "好地",
+      "class": "第四班",
+      "rating_band": "60-40",
+      "prize": "$1,170,000",
+      "runners": [
+        {
+          "race_key": "20270101_ST_R4",
+          "no": 1,
+          "name": "傲聖",
+          "brand": "L384",
+          "draw": 3,
+          "weight_lb": 135,
+          "jockey": "奧爾民",
+          "jockey_allowance": 0,
+          "trainer": "賀賢",
+          "rating": 60,
+          "rating_delta": -2,
+          "declared_wt": 1113,
+          "declared_wt_delta": 10,
+          "last6": "10/5/9/11/9/10",
+          "best_time": null,
+          "age": 4,
+          "days_since_last": 30,
+          "gear": "B",
+          "raw_json": "{\"no\": 1, \"name\": \"傲聖\", \"brand\": \"L384\", \"draw\": 3, \"weight_lb\": 135, \"jockey\": \"奧爾民\", \"jockey_allowance\": 0, \"trainer\": \"賀賢\", \"rating\": 60, \"rating_delta\": -2, \"declared_wt\": 1113, \"declared_wt_delta\": 10, \"last6\": \"10/5/9/11/9/10\", \"best_time\": null, \"age\": 4, \"days_since_last\": 30, \"gear\": \"B\"}"
+        },
+        {
+          "race_key": "20270101_ST_R4",
+          "no": 2,
+          "name": "雙贏",
+          "brand": "H382",
+          "draw": 13,
+          "weight_lb": 132,
+          "jockey": "黎應揚",
+          "jockey_allowance": 0,
+          "trainer": "文家良",
+          "rating": 57,
+          "rating_delta": -1,
+          "declared_wt": 1157,
+          "declared_wt_delta": -2,
+          "last6": "10/11/8/1/2/5",
+          "best_time": "2.01.23",
+          "age": 7,
+          "days_since_last": 30,
+          "gear": "TT",
+          "raw_json": "{\"no\": 2, \"name\": \"雙贏\", \"brand\": \"H382\", \"draw\": 13, \"weight_lb\": 132, \"jockey\": \"黎應揚\", \"jockey_allowance\": 0, \"trainer\": \"文家良\", \"rating\": 57, \"rating_delta\": -1, \"declared_wt\": 1157, \"declared_wt_delta\": -2, \"last6\": \"10/11/8/1/2/5\", \"best_time\": \"2.01.23\", \"age\": 7, \"days_since_last\": 30, \"gear\": \"TT\"}"
+        },
+        {
+          "race_key": "20270101_ST_R4",
+          "no": 3,
+          "name": "澄心知遇",
+          "brand": "L446",
+          "draw": 8,
+          "weight_lb": 131,
+          "jockey": "艾兆禮",
+          "jockey_allowance": 0,
+          "trainer": "蔡約翰",
+          "rating": 56,
+          "rating_delta": 0,
+          "declared_wt": 1045,
+          "declared_wt_delta": 5,
+          "last6": "10/1/5/2/7/13",
+          "best_time": null,
+          "age": 4,
+          "days_since_last": 12,
+          "gear": null,
+          "raw_json": "{\"no\": 3, \"name\": \"澄心知遇\", \"brand\": \"L446\", \"draw\": 8, \"weight_lb\": 131, \"jockey\": \"艾兆禮\", \"jockey_allowance\": 0, \"trainer\": \"蔡約翰\", \"rating\": 56, \"rating_delta\": 0, \"declared_wt\": 1045, \"declared_wt_delta\": 5, \"last6\": \"10/1/5/2/7/13\", \"best_time\": null, \"age\": 4, \"days_since_last\": 12, \"gear\": null}"
+        },
+        {
+          "race_key": "20270101_ST_R4",
+          "no": 4,
+          "name": "喜豐年",
+          "brand": "L185",
+          "draw": 12,
+          "weight_lb": 127,
+          "jockey": "潘頓",
+          "jockey_allowance": 0,
+          "trainer": "甘敏斯",
+          "rating": 52,
+          "rating_delta": 0,
+          "declared_wt": 1150,
+          "declared_wt_delta": -7,
+          "last6": "5/6/4/6/6/8",
+          "best_time": "2.02.21",
+          "age": 5,
+          "days_since_last": 6,
+          "gear": "TT",
+          "raw_json": "{\"no\": 4, \"name\": \"喜豐年\", \"brand\": \"L185\", \"draw\": 12, \"weight_lb\": 127, \"jockey\": \"潘頓\", \"jockey_allowance\": 0, \"trainer\": \"甘敏斯\", \"rating\": 52, \"rating_delta\": 0, \"declared_wt\": 1150, \"declared_wt_delta\": -7, \"last6\": \"5/6/4/6/6/8\", \"best_time\": \"2.02.21\", \"age\": 5, \"days_since_last\": 6, \"gear\": \"TT\"}"
+        },
+        {
+          "race_key": "20270101_ST_R4",
+          "no": 5,
+          "name": "本領多好",
+          "brand": "L315",
+          "draw": 9,
+          "weight_lb": 126,
+          "jockey": "梁家俊",
+          "jockey_allowance": 0,
+          "trainer": "桂福特",
+          "rating": 51,
+          "rating_delta": -2,
+          "declared_wt": 1112,
+          "declared_wt_delta": 5,
+          "last6": "9/13/9/10/6/12",
+          "best_time": null,
+          "age": 5,
+          "days_since_last": 16,
+          "gear": "V-/B2",
+          "raw_json": "{\"no\": 5, \"name\": \"本領多好\", \"brand\": \"L315\", \"draw\": 9, \"weight_lb\": 126, \"jockey\": \"梁家俊\", \"jockey_allowance\": 0, \"trainer\": \"桂福特\", \"rating\": 51, \"rating_delta\": -2, \"declared_wt\": 1112, \"declared_wt_delta\": 5, \"last6\": \"9/13/9/10/6/12\", \"best_time\": null, \"age\": 5, \"days_since_last\": 16, \"gear\": \"V-/B2\"}"
+        },
+        {
+          "race_key": "20270101_ST_R4",
+          "no": 6,
+          "name": "奪寶奇兵",
+          "brand": "M020",
+          "draw": 10,
+          "weight_lb": 125,
+          "jockey": "黃智弘",
+          "jockey_allowance": -3,
+          "trainer": "方嘉柏",
+          "rating": 50,
+          "rating_delta": -2,
+          "declared_wt": 1195,
+          "declared_wt_delta": 7,
+          "last6": "14/10",
+          "best_time": null,
+          "age": 4,
+          "days_since_last": 26,
+          "gear": "B1/TT1",
+          "raw_json": "{\"no\": 6, \"name\": \"奪寶奇兵\", \"brand\": \"M020\", \"draw\": 10, \"weight_lb\": 125, \"jockey\": \"黃智弘\", \"jockey_allowance\": -3, \"trainer\": \"方嘉柏\", \"rating\": 50, \"rating_delta\": -2, \"declared_wt\": 1195, \"declared_wt_delta\": 7, \"last6\": \"14/10\", \"best_time\": null, \"age\": 4, \"days_since_last\": 26, \"gear\": \"B1/TT1\"}"
+        },
+        {
+          "race_key": "20270101_ST_R4",
+          "no": 7,
+          "name": "風起雲湧",
+          "brand": "J183",
+          "draw": 7,
+          "weight_lb": 123,
+          "jockey": "紀仁安",
+          "jockey_allowance": 0,
+          "trainer": "蘇偉賢",
+          "rating": 48,
+          "rating_delta": -1,
+          "declared_wt": 1198,
+          "declared_wt_delta": 11,
+          "last6": "5/11/2/2/5/2",
+          "best_time": "2.02.63",
+          "age": 6,
+          "days_since_last": 16,
+          "gear": "B/TT",
+          "raw_json": "{\"no\": 7, \"name\": \"風起雲湧\", \"brand\": \"J183\", \"draw\": 7, \"weight_lb\": 123, \"jockey\": \"紀仁安\", \"jockey_allowance\": 0, \"trainer\": \"蘇偉賢\", \"rating\": 48, \"rating_delta\": -1, \"declared_wt\": 1198, \"declared_wt_delta\": 11, \"last6\": \"5/11/2/2/5/2\", \"best_time\": \"2.02.63\", \"age\": 6, \"days_since_last\": 16, \"gear\": \"B/TT\"}"
+        },
+        {
+          "race_key": "20270101_ST_R4",
+          "no": 8,
+          "name": "日出沙頭",
+          "brand": "L145",
+          "draw": 11,
+          "weight_lb": 122,
+          "jockey": "金誠剛",
+          "jockey_allowance": 0,
+          "trainer": "葉楚航",
+          "rating": 47,
+          "rating_delta": -2,
+          "declared_wt": 1197,
+          "declared_wt_delta": 5,
+          "last6": "10/14/14",
+          "best_time": null,
+          "age": 5,
+          "days_since_last": 72,
+          "gear": "B",
+          "raw_json": "{\"no\": 8, \"name\": \"日出沙頭\", \"brand\": \"L145\", \"draw\": 11, \"weight_lb\": 122, \"jockey\": \"金誠剛\", \"jockey_allowance\": 0, \"trainer\": \"葉楚航\", \"rating\": 47, \"rating_delta\": -2, \"declared_wt\": 1197, \"declared_wt_delta\": 5, \"last6\": \"10/14/14\", \"best_time\": null, \"age\": 5, \"days_since_last\": 72, \"gear\": \"B\"}"
+        },
+        {
+          "race_key": "20270101_ST_R4",
+          "no": 9,
+          "name": "浪漫老撾",
+          "brand": "G476",
+          "draw": 2,
+          "weight_lb": 122,
+          "jockey": "周俊樂",
+          "jockey_allowance": -2,
+          "trainer": "鄭俊偉",
+          "rating": 47,
+          "rating_delta": 0,
+          "declared_wt": 1162,
+          "declared_wt_delta": 10,
+          "last6": "9/2/8/4/4/5",
+          "best_time": "2.02.05",
+          "age": 8,
+          "days_since_last": 30,
+          "gear": "CP/TT",
+          "raw_json": "{\"no\": 9, \"name\": \"浪漫老撾\", \"brand\": \"G476\", \"draw\": 2, \"weight_lb\": 122, \"jockey\": \"周俊樂\", \"jockey_allowance\": -2, \"trainer\": \"鄭俊偉\", \"rating\": 47, \"rating_delta\": 0, \"declared_wt\": 1162, \"declared_wt_delta\": 10, \"last6\": \"9/2/8/4/4/5\", \"best_time\": \"2.02.05\", \"age\": 8, \"days_since_last\": 30, \"gear\": \"CP/TT\"}"
+        },
+        {
+          "race_key": "20270101_ST_R4",
+          "no": 10,
+          "name": "捷足奔馳",
+          "brand": "J524",
+          "draw": 14,
+          "weight_lb": 122,
+          "jockey": "田泰安",
+          "jockey_allowance": 0,
+          "trainer": "姚本輝",
+          "rating": 47,
+          "rating_delta": 0,
+          "declared_wt": 1127,
+          "declared_wt_delta": 18,
+          "last6": "10/2/1/1/2/7",
+          "best_time": "2.02.54",
+          "age": 6,
+          "days_since_last": 54,
+          "gear": "V/TT",
+          "raw_json": "{\"no\": 10, \"name\": \"捷足奔馳\", \"brand\": \"J524\", \"draw\": 14, \"weight_lb\": 122, \"jockey\": \"田泰安\", \"jockey_allowance\": 0, \"trainer\": \"姚本輝\", \"rating\": 47, \"rating_delta\": 0, \"declared_wt\": 1127, \"declared_wt_delta\": 18, \"last6\": \"10/2/1/1/2/7\", \"best_time\": \"2.02.54\", \"age\": 6, \"days_since_last\": 54, \"gear\": \"V/TT\"}"
+        },
+        {
+          "race_key": "20270101_ST_R4",
+          "no": 11,
+          "name": "晉步贏",
+          "brand": "L269",
+          "draw": 6,
+          "weight_lb": 120,
+          "jockey": "袁幸堯",
+          "jockey_allowance": -7,
+          "trainer": "伍鵬志",
+          "rating": 45,
+          "rating_delta": 0,
+          "declared_wt": 1118,
+          "declared_wt_delta": 3,
+          "last6": "3/4/6/7/8/6",
+          "best_time": "2.03.59",
+          "age": 5,
+          "days_since_last": 16,
+          "gear": "CP",
+          "raw_json": "{\"no\": 11, \"name\": \"晉步贏\", \"brand\": \"L269\", \"draw\": 6, \"weight_lb\": 120, \"jockey\": \"袁幸堯\", \"jockey_allowance\": -7, \"trainer\": \"伍鵬志\", \"rating\": 45, \"rating_delta\": 0, \"declared_wt\": 1118, \"declared_wt_delta\": 3, \"last6\": \"3/4/6/7/8/6\", \"best_time\": \"2.03.59\", \"age\": 5, \"days_since_last\": 16, \"gear\": \"CP\"}"
+        },
+        {
+          "race_key": "20270101_ST_R4",
+          "no": 12,
+          "name": "夢照發",
+          "brand": "H168",
+          "draw": 4,
+          "weight_lb": 120,
+          "jockey": "巴度",
+          "jockey_allowance": 0,
+          "trainer": "黎昭昇",
+          "rating": 45,
+          "rating_delta": 1,
+          "declared_wt": 1179,
+          "declared_wt_delta": 12,
+          "last6": "2/12/9/11/12/9",
+          "best_time": "2.01.96",
+          "age": 7,
+          "days_since_last": 30,
+          "gear": null,
+          "raw_json": "{\"no\": 12, \"name\": \"夢照發\", \"brand\": \"H168\", \"draw\": 4, \"weight_lb\": 120, \"jockey\": \"巴度\", \"jockey_allowance\": 0, \"trainer\": \"黎昭昇\", \"rating\": 45, \"rating_delta\": 1, \"declared_wt\": 1179, \"declared_wt_delta\": 12, \"last6\": \"2/12/9/11/12/9\", \"best_time\": \"2.01.96\", \"age\": 7, \"days_since_last\": 30, \"gear\": null}"
+        },
+        {
+          "race_key": "20270101_ST_R4",
+          "no": 13,
+          "name": "滿洛城",
+          "brand": "K374",
+          "draw": 1,
+          "weight_lb": 119,
+          "jockey": "楊明綸",
+          "jockey_allowance": 0,
+          "trainer": "大衛希斯",
+          "rating": 44,
+          "rating_delta": -2,
+          "declared_wt": 1074,
+          "declared_wt_delta": 26,
+          "last6": "6/4/7/10/6/2",
+          "best_time": "2.02.56",
+          "age": 4,
+          "days_since_last": 48,
+          "gear": "B-",
+          "raw_json": "{\"no\": 13, \"name\": \"滿洛城\", \"brand\": \"K374\", \"draw\": 1, \"weight_lb\": 119, \"jockey\": \"楊明綸\", \"jockey_allowance\": 0, \"trainer\": \"大衛希斯\", \"rating\": 44, \"rating_delta\": -2, \"declared_wt\": 1074, \"declared_wt_delta\": 26, \"last6\": \"6/4/7/10/6/2\", \"best_time\": \"2.02.56\", \"age\": 4, \"days_since_last\": 48, \"gear\": \"B-\"}"
+        },
+        {
+          "race_key": "20270101_ST_R4",
+          "no": 14,
+          "name": "智多多寶",
+          "brand": "K387",
+          "draw": 5,
+          "weight_lb": 116,
+          "jockey": "蔡明紹",
+          "jockey_allowance": 0,
+          "trainer": "廖康銘",
+          "rating": 41,
+          "rating_delta": -2,
+          "declared_wt": 1115,
+          "declared_wt_delta": -1,
+          "last6": "11/9/10/3/5/9",
+          "best_time": "2.02.59",
+          "age": 5,
+          "days_since_last": 48,
+          "gear": "XB",
+          "raw_json": "{\"no\": 14, \"name\": \"智多多寶\", \"brand\": \"K387\", \"draw\": 5, \"weight_lb\": 116, \"jockey\": \"蔡明紹\", \"jockey_allowance\": 0, \"trainer\": \"廖康銘\", \"rating\": 41, \"rating_delta\": -2, \"declared_wt\": 1115, \"declared_wt_delta\": -1, \"last6\": \"11/9/10/3/5/9\", \"best_time\": \"2.02.59\", \"age\": 5, \"days_since_last\": 48, \"gear\": \"XB\"}"
+        }
+      ],
+      "snapshot_count": 1,
+      "odds_snapshot_count": 1,
+      "has_trend": false,
+      "flow_status": "單一快照（無走勢）",
+      "latest_captured_at": "2027-01-01T01:15:15+08:00",
+      "latest_minutes_to_post": 764.75,
+      "latest_pool_win": 699614.0,
+      "latest_pool_pla": 534590.0,
+      "flow": {
+        "snapshot_count": 1,
+        "odds_snapshot_count": 1,
+        "has_trend": false,
+        "has_frozen_data": false,
+        "status": "單一快照（無走勢）",
+        "first_captured_at": "2027-01-01T01:15:15+08:00",
+        "latest_captured_at": "2027-01-01T01:15:15+08:00",
+        "latest_minutes_to_post": 764.75,
+        "latest_pool_win": 699614.0,
+        "latest_pool_pla": 534590.0,
+        "horses": {
+          "1": {
+            "no": 1,
+            "scratched": false,
+            "first_win": 24.0,
+            "prev_win": null,
+            "latest_win": 24.0,
+            "latest_place": 6.3,
+            "market_prob_first": 0.0336,
+            "market_prob_latest": 0.0336,
+            "odds_chg_vs_first": null,
+            "odds_chg_vs_prev": null,
+            "min_win_seen": 24.0,
+            "max_drop_pct": null,
+            "delta_share_vs_first": null,
+            "delta_share_vs_prev": null,
+            "est_bet_delta_share": null,
+            "signals": [
+              "無走勢"
+            ],
+            "flow_score": null,
+            "moneyflow_notes": [
+              {
+                "captured_at": "2027-01-01T01:15:15+08:00",
+                "source": "tipsme",
+                "metric": "win_inv",
+                "value": 46200.0,
+                "text": "獨贏隔夜42.9K+4h 3.3K(46.2K)；位置隔夜34.4K+4h 2.6K(37.0K)；標記:優"
+              }
+            ]
+          },
+          "2": {
+            "no": 2,
+            "scratched": false,
+            "first_win": 20.0,
+            "prev_win": null,
+            "latest_win": 20.0,
+            "latest_place": 5.8,
+            "market_prob_first": 0.0403,
+            "market_prob_latest": 0.0403,
+            "odds_chg_vs_first": null,
+            "odds_chg_vs_prev": null,
+            "min_win_seen": 20.0,
+            "max_drop_pct": null,
+            "delta_share_vs_first": null,
+            "delta_share_vs_prev": null,
+            "est_bet_delta_share": null,
+            "signals": [
+              "無走勢"
+            ],
+            "flow_score": null,
+            "moneyflow_notes": [
+              {
+                "captured_at": "2027-01-01T01:15:15+08:00",
+                "source": "tipsme",
+                "metric": "win_inv",
+                "value": 53000.0,
+                "text": "獨贏隔夜50.0K+4h 3.0K(53.0K)；位置隔夜36.9K+4h 2.6K(39.5K)"
+              }
+            ]
+          },
+          "3": {
+            "no": 3,
+            "scratched": false,
+            "first_win": 7.1,
+            "prev_win": null,
+            "latest_win": 7.1,
+            "latest_place": 4.3,
+            "market_prob_first": 0.1136,
+            "market_prob_latest": 0.1136,
+            "odds_chg_vs_first": null,
+            "odds_chg_vs_prev": null,
+            "min_win_seen": 7.1,
+            "max_drop_pct": null,
+            "delta_share_vs_first": null,
+            "delta_share_vs_prev": null,
+            "est_bet_delta_share": null,
+            "signals": [
+              "無走勢"
+            ],
+            "flow_score": null,
+            "moneyflow_notes": [
+              {
+                "captured_at": "2027-01-01T01:15:15+08:00",
+                "source": "tipsme",
+                "metric": "win_inv",
+                "value": 57700.0,
+                "text": "獨贏隔夜55.0K+4h 2.7K(57.7K)；位置隔夜38.0K+4h 2.3K(40.3K)"
+              }
+            ]
+          },
+          "4": {
+            "no": 4,
+            "scratched": false,
+            "first_win": 4.1,
+            "prev_win": null,
+            "latest_win": 4.1,
+            "latest_place": 1.8,
+            "market_prob_first": 0.1968,
+            "market_prob_latest": 0.1968,
+            "odds_chg_vs_first": null,
+            "odds_chg_vs_prev": null,
+            "min_win_seen": 4.1,
+            "max_drop_pct": null,
+            "delta_share_vs_first": null,
+            "delta_share_vs_prev": null,
+            "est_bet_delta_share": null,
+            "signals": [
+              "無走勢"
+            ],
+            "flow_score": null,
+            "moneyflow_notes": [
+              {
+                "captured_at": "2027-01-01T01:15:15+08:00",
+                "source": "tipsme",
+                "metric": "win_inv",
+                "value": 56300.0,
+                "text": "獨贏隔夜53.3K+4h 3.0K(56.3K)；位置隔夜38.0K+4h 2.1K(40.1K)"
+              }
+            ]
+          },
+          "5": {
+            "no": 5,
+            "scratched": false,
+            "first_win": 38.0,
+            "prev_win": null,
+            "latest_win": 38.0,
+            "latest_place": 9.1,
+            "market_prob_first": 0.0212,
+            "market_prob_latest": 0.0212,
+            "odds_chg_vs_first": null,
+            "odds_chg_vs_prev": null,
+            "min_win_seen": 38.0,
+            "max_drop_pct": null,
+            "delta_share_vs_first": null,
+            "delta_share_vs_prev": null,
+            "est_bet_delta_share": null,
+            "signals": [
+              "無走勢"
+            ],
+            "flow_score": null,
+            "moneyflow_notes": [
+              {
+                "captured_at": "2027-01-01T01:15:15+08:00",
+                "source": "tipsme",
+                "metric": "win_inv",
+                "value": 36300.0,
+                "text": "獨贏隔夜34.0K+4h 2.3K(36.3K)；位置隔夜27.2K+4h 1.6K(28.8K)；標記:皇"
+              }
+            ]
+          },
+          "6": {
+            "no": 6,
+            "scratched": false,
+            "first_win": 66.0,
+            "prev_win": null,
+            "latest_win": 66.0,
+            "latest_place": 15.0,
+            "market_prob_first": 0.0122,
+            "market_prob_latest": 0.0122,
+            "odds_chg_vs_first": null,
+            "odds_chg_vs_prev": null,
+            "min_win_seen": 66.0,
+            "max_drop_pct": null,
+            "delta_share_vs_first": null,
+            "delta_share_vs_prev": null,
+            "est_bet_delta_share": null,
+            "signals": [
+              "無走勢"
+            ],
+            "flow_score": null,
+            "moneyflow_notes": [
+              {
+                "captured_at": "2027-01-01T01:15:15+08:00",
+                "source": "tipsme",
+                "metric": "win_inv",
+                "value": 26300.0,
+                "text": "獨贏隔夜25.2K+4h 1.1K(26.3K)；位置隔夜15.5K+4h 1.0K(16.5K)；標記:優"
+              }
+            ]
+          },
+          "7": {
+            "no": 7,
+            "scratched": false,
+            "first_win": 12.0,
+            "prev_win": null,
+            "latest_win": 12.0,
+            "latest_place": 3.2,
+            "market_prob_first": 0.0672,
+            "market_prob_latest": 0.0672,
+            "odds_chg_vs_first": null,
+            "odds_chg_vs_prev": null,
+            "min_win_seen": 12.0,
+            "max_drop_pct": null,
+            "delta_share_vs_first": null,
+            "delta_share_vs_prev": null,
+            "est_bet_delta_share": null,
+            "signals": [
+              "無走勢"
+            ],
+            "flow_score": null,
+            "moneyflow_notes": [
+              {
+                "captured_at": "2027-01-01T01:15:15+08:00",
+                "source": "tipsme",
+                "metric": "win_inv",
+                "value": 59700.0,
+                "text": "獨贏隔夜55.8K+4h 3.9K(59.7K)；位置隔夜41.4K+4h 2.9K(44.3K)"
+              }
+            ]
+          },
+          "8": {
+            "no": 8,
+            "scratched": false,
+            "first_win": 62.0,
+            "prev_win": null,
+            "latest_win": 62.0,
+            "latest_place": 13.0,
+            "market_prob_first": 0.013,
+            "market_prob_latest": 0.013,
+            "odds_chg_vs_first": null,
+            "odds_chg_vs_prev": null,
+            "min_win_seen": 62.0,
+            "max_drop_pct": null,
+            "delta_share_vs_first": null,
+            "delta_share_vs_prev": null,
+            "est_bet_delta_share": null,
+            "signals": [
+              "無走勢"
+            ],
+            "flow_score": null,
+            "moneyflow_notes": [
+              {
+                "captured_at": "2027-01-01T01:15:15+08:00",
+                "source": "tipsme",
+                "metric": "win_inv",
+                "value": 20500.0,
+                "text": "獨贏隔夜20.0K+4h 0.5K(20.5K)；位置隔夜27.9K+4h 2.0K(29.9K)"
+              }
+            ]
+          },
+          "9": {
+            "no": 9,
+            "scratched": false,
+            "first_win": 11.0,
+            "prev_win": null,
+            "latest_win": 11.0,
+            "latest_place": 3.5,
+            "market_prob_first": 0.0733,
+            "market_prob_latest": 0.0733,
+            "odds_chg_vs_first": null,
+            "odds_chg_vs_prev": null,
+            "min_win_seen": 11.0,
+            "max_drop_pct": null,
+            "delta_share_vs_first": null,
+            "delta_share_vs_prev": null,
+            "est_bet_delta_share": null,
+            "signals": [
+              "無走勢"
+            ],
+            "flow_score": null,
+            "moneyflow_notes": [
+              {
+                "captured_at": "2027-01-01T01:15:15+08:00",
+                "source": "tipsme",
+                "metric": "win_inv",
+                "value": 55000.0,
+                "text": "獨贏隔夜52.4K+4h 2.6K(55.0K)；位置隔夜40.6K+4h 2.9K(43.5K)；標記:優"
+              }
+            ]
+          },
+          "10": {
+            "no": 10,
+            "scratched": false,
+            "first_win": 6.8,
+            "prev_win": null,
+            "latest_win": 6.8,
+            "latest_place": 2.6,
+            "market_prob_first": 0.1186,
+            "market_prob_latest": 0.1186,
+            "odds_chg_vs_first": null,
+            "odds_chg_vs_prev": null,
+            "min_win_seen": 6.8,
+            "max_drop_pct": null,
+            "delta_share_vs_first": null,
+            "delta_share_vs_prev": null,
+            "est_bet_delta_share": null,
+            "signals": [
+              "無走勢"
+            ],
+            "flow_score": null,
+            "moneyflow_notes": [
+              {
+                "captured_at": "2027-01-01T01:15:15+08:00",
+                "source": "tipsme",
+                "metric": "win_inv",
+                "value": 56000.0,
+                "text": "獨贏隔夜53.1K+4h 2.9K(56.0K)；位置隔夜36.3K+4h 1.7K(38.0K)；標記:優"
+              }
+            ]
+          },
+          "11": {
+            "no": 11,
+            "scratched": false,
+            "first_win": 10.0,
+            "prev_win": null,
+            "latest_win": 10.0,
+            "latest_place": 3.8,
+            "market_prob_first": 0.0807,
+            "market_prob_latest": 0.0807,
+            "odds_chg_vs_first": null,
+            "odds_chg_vs_prev": null,
+            "min_win_seen": 10.0,
+            "max_drop_pct": null,
+            "delta_share_vs_first": null,
+            "delta_share_vs_prev": null,
+            "est_bet_delta_share": null,
+            "signals": [
+              "無走勢"
+            ],
+            "flow_score": null,
+            "moneyflow_notes": [
+              {
+                "captured_at": "2027-01-01T01:15:15+08:00",
+                "source": "tipsme",
+                "metric": "win_inv",
+                "value": 54500.0,
+                "text": "獨贏隔夜51.0K+4h 3.5K(54.5K)；位置隔夜34.4K+4h 1.8K(36.2K)"
+              }
+            ]
+          },
+          "12": {
+            "no": 12,
+            "scratched": false,
+            "first_win": 7.9,
+            "prev_win": null,
+            "latest_win": 7.9,
+            "latest_place": 2.2,
+            "market_prob_first": 0.1021,
+            "market_prob_latest": 0.1021,
+            "odds_chg_vs_first": null,
+            "odds_chg_vs_prev": null,
+            "min_win_seen": 7.9,
+            "max_drop_pct": null,
+            "delta_share_vs_first": null,
+            "delta_share_vs_prev": null,
+            "est_bet_delta_share": null,
+            "signals": [
+              "無走勢"
+            ],
+            "flow_score": null,
+            "moneyflow_notes": [
+              {
+                "captured_at": "2027-01-01T01:15:15+08:00",
+                "source": "tipsme",
+                "metric": "win_inv",
+                "value": 55200.0,
+                "text": "獨贏隔夜52.5K+4h 2.7K(55.2K)；位置隔夜43.7K+4h 2.1K(45.8K)"
+              }
+            ]
+          },
+          "13": {
+            "no": 13,
+            "scratched": false,
+            "first_win": 11.0,
+            "prev_win": null,
+            "latest_win": 11.0,
+            "latest_place": 2.6,
+            "market_prob_first": 0.0733,
+            "market_prob_latest": 0.0733,
+            "odds_chg_vs_first": null,
+            "odds_chg_vs_prev": null,
+            "min_win_seen": 11.0,
+            "max_drop_pct": null,
+            "delta_share_vs_first": null,
+            "delta_share_vs_prev": null,
+            "est_bet_delta_share": null,
+            "signals": [
+              "無走勢"
+            ],
+            "flow_score": null,
+            "moneyflow_notes": [
+              {
+                "captured_at": "2027-01-01T01:15:15+08:00",
+                "source": "tipsme",
+                "metric": "win_inv",
+                "value": 56200.0,
+                "text": "獨贏隔夜52.9K+4h 3.3K(56.2K)；位置隔夜41.3K+4h 3.9K(45.2K)；標記:優"
+              }
+            ]
+          },
+          "14": {
+            "no": 14,
+            "scratched": false,
+            "first_win": 15.0,
+            "prev_win": null,
+            "latest_win": 15.0,
+            "latest_place": 4.7,
+            "market_prob_first": 0.0538,
+            "market_prob_latest": 0.0538,
+            "odds_chg_vs_first": null,
+            "odds_chg_vs_prev": null,
+            "min_win_seen": 15.0,
+            "max_drop_pct": null,
+            "delta_share_vs_first": null,
+            "delta_share_vs_prev": null,
+            "est_bet_delta_share": null,
+            "signals": [
+              "無走勢"
+            ],
+            "flow_score": null,
+            "moneyflow_notes": [
+              {
+                "captured_at": "2027-01-01T01:15:15+08:00",
+                "source": "tipsme",
+                "metric": "win_inv",
+                "value": 53600.0,
+                "text": "獨贏隔夜51.0K+4h 2.6K(53.6K)；位置隔夜35.1K+4h 1.9K(37.0K)；標記:優"
+              }
+            ]
+          }
+        }
+      },
+      "model": null,
+      "top_pick": null,
+      "has_report": false,
+      "report_md": null,
+      "checkpoints": [
+        {
+          "label": "T-30m",
+          "time": "13:30"
+        },
+        {
+          "label": "T-15m",
+          "time": "13:45"
+        },
+        {
+          "label": "T-5m",
+          "time": "13:55"
+        }
+      ]
+    },
+    {
+      "race_key": "20270101_ST_R5",
+      "race_date": "2027-01-01",
+      "venue": "ST",
+      "venue_zh": "沙田",
+      "race_no": 5,
+      "name": "花圃讓賽",
+      "post_time": "14:30",
+      "surface": "草地",
+      "course": "B+2",
+      "distance_m": 1000,
+      "going": "好地",
+      "class": "第四班",
+      "rating_band": "60-40",
+      "prize": "$1,170,000",
+      "runners": [
+        {
+          "race_key": "20270101_ST_R5",
+          "no": 1,
+          "name": "金聖",
+          "brand": "L399",
+          "draw": 6,
+          "weight_lb": 135,
+          "jockey": "周俊樂",
+          "jockey_allowance": -2,
+          "trainer": "文家良",
+          "rating": 59,
+          "rating_delta": -2,
+          "declared_wt": 1178,
+          "declared_wt_delta": 3,
+          "last6": "9/5/5/11",
+          "best_time": "0.56.42",
+          "age": 4,
+          "days_since_last": 48,
+          "gear": "CP/TT",
+          "raw_json": "{\"no\": 1, \"name\": \"金聖\", \"brand\": \"L399\", \"draw\": 6, \"weight_lb\": 135, \"jockey\": \"周俊樂\", \"jockey_allowance\": -2, \"trainer\": \"文家良\", \"rating\": 59, \"rating_delta\": -2, \"declared_wt\": 1178, \"declared_wt_delta\": 3, \"last6\": \"9/5/5/11\", \"best_time\": \"0.56.42\", \"age\": 4, \"days_since_last\": 48, \"gear\": \"CP/TT\"}"
+        },
+        {
+          "race_key": "20270101_ST_R5",
+          "no": 2,
+          "name": "極速神影",
+          "brand": "L204",
+          "draw": 13,
+          "weight_lb": 134,
+          "jockey": "袁幸堯",
+          "jockey_allowance": -7,
+          "trainer": "姚本輝",
+          "rating": 58,
+          "rating_delta": 0,
+          "declared_wt": 1083,
+          "declared_wt_delta": 14,
+          "last6": "4/4/1/4/3",
+          "best_time": "0.55.79",
+          "age": 4,
+          "days_since_last": 96,
+          "gear": "XB1/TT-",
+          "raw_json": "{\"no\": 2, \"name\": \"極速神影\", \"brand\": \"L204\", \"draw\": 13, \"weight_lb\": 134, \"jockey\": \"袁幸堯\", \"jockey_allowance\": -7, \"trainer\": \"姚本輝\", \"rating\": 58, \"rating_delta\": 0, \"declared_wt\": 1083, \"declared_wt_delta\": 14, \"last6\": \"4/4/1/4/3\", \"best_time\": \"0.55.79\", \"age\": 4, \"days_since_last\": 96, \"gear\": \"XB1/TT-\"}"
+        },
+        {
+          "race_key": "20270101_ST_R5",
+          "no": 3,
+          "name": "一舖掂晒",
+          "brand": "L105",
+          "draw": 3,
+          "weight_lb": 133,
+          "jockey": "鍾易禮",
+          "jockey_allowance": -2,
+          "trainer": "巫偉傑",
+          "rating": 57,
+          "rating_delta": 0,
+          "declared_wt": 1183,
+          "declared_wt_delta": 21,
+          "last6": "11/8/10/1/14/5",
+          "best_time": "0.56.71",
+          "age": 4,
+          "days_since_last": 117,
+          "gear": "CP-/B1/TT",
+          "raw_json": "{\"no\": 3, \"name\": \"一舖掂晒\", \"brand\": \"L105\", \"draw\": 3, \"weight_lb\": 133, \"jockey\": \"鍾易禮\", \"jockey_allowance\": -2, \"trainer\": \"巫偉傑\", \"rating\": 57, \"rating_delta\": 0, \"declared_wt\": 1183, \"declared_wt_delta\": 21, \"last6\": \"11/8/10/1/14/5\", \"best_time\": \"0.56.71\", \"age\": 4, \"days_since_last\": 117, \"gear\": \"CP-/B1/TT\"}"
+        },
+        {
+          "race_key": "20270101_ST_R5",
+          "no": 4,
+          "name": "萬勝君子",
+          "brand": "M095",
+          "draw": 2,
+          "weight_lb": 128,
+          "jockey": "巴度",
+          "jockey_allowance": 0,
+          "trainer": "告東尼",
+          "rating": 52,
+          "rating_delta": 0,
+          "declared_wt": 1132,
+          "declared_wt_delta": 9,
+          "last6": "10",
+          "best_time": null,
+          "age": 3,
+          "days_since_last": 19,
+          "gear": "TT",
+          "raw_json": "{\"no\": 4, \"name\": \"萬勝君子\", \"brand\": \"M095\", \"draw\": 2, \"weight_lb\": 128, \"jockey\": \"巴度\", \"jockey_allowance\": 0, \"trainer\": \"告東尼\", \"rating\": 52, \"rating_delta\": 0, \"declared_wt\": 1132, \"declared_wt_delta\": 9, \"last6\": \"10\", \"best_time\": null, \"age\": 3, \"days_since_last\": 19, \"gear\": \"TT\"}"
+        },
+        {
+          "race_key": "20270101_ST_R5",
+          "no": 5,
+          "name": "威武星耀",
+          "brand": "M206",
+          "draw": 10,
+          "weight_lb": 128,
+          "jockey": "艾道拿",
+          "jockey_allowance": 0,
+          "trainer": "甘敏斯",
+          "rating": 52,
+          "rating_delta": null,
+          "declared_wt": 1162,
+          "declared_wt_delta": null,
+          "last6": null,
+          "best_time": null,
+          "age": 3,
+          "days_since_last": null,
+          "gear": null,
+          "raw_json": "{\"no\": 5, \"name\": \"威武星耀\", \"brand\": \"M206\", \"draw\": 10, \"weight_lb\": 128, \"jockey\": \"艾道拿\", \"jockey_allowance\": 0, \"trainer\": \"甘敏斯\", \"rating\": 52, \"rating_delta\": null, \"declared_wt\": 1162, \"declared_wt_delta\": null, \"last6\": null, \"best_time\": null, \"age\": 3, \"days_since_last\": null, \"gear\": null}"
+        },
+        {
+          "race_key": "20270101_ST_R5",
+          "no": 6,
+          "name": "嫡愛心動",
+          "brand": "L488",
+          "draw": 12,
+          "weight_lb": 128,
+          "jockey": "艾兆禮",
+          "jockey_allowance": 0,
+          "trainer": "蔡約翰",
+          "rating": 52,
+          "rating_delta": null,
+          "declared_wt": 1178,
+          "declared_wt_delta": null,
+          "last6": null,
+          "best_time": null,
+          "age": 4,
+          "days_since_last": null,
+          "gear": "B1",
+          "raw_json": "{\"no\": 6, \"name\": \"嫡愛心動\", \"brand\": \"L488\", \"draw\": 12, \"weight_lb\": 128, \"jockey\": \"艾兆禮\", \"jockey_allowance\": 0, \"trainer\": \"蔡約翰\", \"rating\": 52, \"rating_delta\": null, \"declared_wt\": 1178, \"declared_wt_delta\": null, \"last6\": null, \"best_time\": null, \"age\": 4, \"days_since_last\": null, \"gear\": \"B1\"}"
+        },
+        {
+          "race_key": "20270101_ST_R5",
+          "no": 7,
+          "name": "賽馬狂熱",
+          "brand": "M198",
+          "draw": 9,
+          "weight_lb": 128,
+          "jockey": "黃智弘",
+          "jockey_allowance": -3,
+          "trainer": "沈集成",
+          "rating": 52,
+          "rating_delta": null,
+          "declared_wt": 1071,
+          "declared_wt_delta": null,
+          "last6": null,
+          "best_time": null,
+          "age": 3,
+          "days_since_last": null,
+          "gear": "TT1",
+          "raw_json": "{\"no\": 7, \"name\": \"賽馬狂熱\", \"brand\": \"M198\", \"draw\": 9, \"weight_lb\": 128, \"jockey\": \"黃智弘\", \"jockey_allowance\": -3, \"trainer\": \"沈集成\", \"rating\": 52, \"rating_delta\": null, \"declared_wt\": 1071, \"declared_wt_delta\": null, \"last6\": null, \"best_time\": null, \"age\": 3, \"days_since_last\": null, \"gear\": \"TT1\"}"
+        },
+        {
+          "race_key": "20270101_ST_R5",
+          "no": 8,
+          "name": "日出東方",
+          "brand": "K552",
+          "draw": 8,
+          "weight_lb": 125,
+          "jockey": "梁家俊",
+          "jockey_allowance": 0,
+          "trainer": "羅富全",
+          "rating": 49,
+          "rating_delta": -2,
+          "declared_wt": 1198,
+          "declared_wt_delta": -6,
+          "last6": "9/9/12/7/11/9",
+          "best_time": "0.56.08",
+          "age": 4,
+          "days_since_last": 19,
+          "gear": "E/TT",
+          "raw_json": "{\"no\": 8, \"name\": \"日出東方\", \"brand\": \"K552\", \"draw\": 8, \"weight_lb\": 125, \"jockey\": \"梁家俊\", \"jockey_allowance\": 0, \"trainer\": \"羅富全\", \"rating\": 49, \"rating_delta\": -2, \"declared_wt\": 1198, \"declared_wt_delta\": -6, \"last6\": \"9/9/12/7/11/9\", \"best_time\": \"0.56.08\", \"age\": 4, \"days_since_last\": 19, \"gear\": \"E/TT\"}"
+        },
+        {
+          "race_key": "20270101_ST_R5",
+          "no": 9,
+          "name": "精益飛駒",
+          "brand": "L386",
+          "draw": 5,
+          "weight_lb": 123,
+          "jockey": "奧爾民",
+          "jockey_allowance": 0,
+          "trainer": "葉楚航",
+          "rating": 47,
+          "rating_delta": -2,
+          "declared_wt": 1056,
+          "declared_wt_delta": 1,
+          "last6": "12/10/10",
+          "best_time": null,
+          "age": 4,
+          "days_since_last": 72,
+          "gear": "B-/H1/TT-",
+          "raw_json": "{\"no\": 9, \"name\": \"精益飛駒\", \"brand\": \"L386\", \"draw\": 5, \"weight_lb\": 123, \"jockey\": \"奧爾民\", \"jockey_allowance\": 0, \"trainer\": \"葉楚航\", \"rating\": 47, \"rating_delta\": -2, \"declared_wt\": 1056, \"declared_wt_delta\": 1, \"last6\": \"12/10/10\", \"best_time\": null, \"age\": 4, \"days_since_last\": 72, \"gear\": \"B-/H1/TT-\"}"
+        },
+        {
+          "race_key": "20270101_ST_R5",
+          "no": 10,
+          "name": "盛世英雄",
+          "brand": "L348",
+          "draw": 14,
+          "weight_lb": 122,
+          "jockey": "金誠剛",
+          "jockey_allowance": 0,
+          "trainer": "徐雨石",
+          "rating": 46,
+          "rating_delta": -2,
+          "declared_wt": 858,
+          "declared_wt_delta": -16,
+          "last6": "12/9/5",
+          "best_time": "0.58.53",
+          "age": 3,
+          "days_since_last": 48,
+          "gear": "B1/TT1",
+          "raw_json": "{\"no\": 10, \"name\": \"盛世英雄\", \"brand\": \"L348\", \"draw\": 14, \"weight_lb\": 122, \"jockey\": \"金誠剛\", \"jockey_allowance\": 0, \"trainer\": \"徐雨石\", \"rating\": 46, \"rating_delta\": -2, \"declared_wt\": 858, \"declared_wt_delta\": -16, \"last6\": \"12/9/5\", \"best_time\": \"0.58.53\", \"age\": 3, \"days_since_last\": 48, \"gear\": \"B1/TT1\"}"
+        },
+        {
+          "race_key": "20270101_ST_R5",
+          "no": 11,
+          "name": "經典多寶",
+          "brand": "L212",
+          "draw": 1,
+          "weight_lb": 120,
+          "jockey": "蔡明紹",
+          "jockey_allowance": 0,
+          "trainer": "蘇偉賢",
+          "rating": 44,
+          "rating_delta": 5,
+          "declared_wt": 1068,
+          "declared_wt_delta": 7,
+          "last6": "1/8/7/4/7/10",
+          "best_time": "0.57.22",
+          "age": 4,
+          "days_since_last": 16,
+          "gear": "TT",
+          "raw_json": "{\"no\": 11, \"name\": \"經典多寶\", \"brand\": \"L212\", \"draw\": 1, \"weight_lb\": 120, \"jockey\": \"蔡明紹\", \"jockey_allowance\": 0, \"trainer\": \"蘇偉賢\", \"rating\": 44, \"rating_delta\": 5, \"declared_wt\": 1068, \"declared_wt_delta\": 7, \"last6\": \"1/8/7/4/7/10\", \"best_time\": \"0.57.22\", \"age\": 4, \"days_since_last\": 16, \"gear\": \"TT\"}"
+        },
+        {
+          "race_key": "20270101_ST_R5",
+          "no": 12,
+          "name": "金創福威",
+          "brand": "K002",
+          "draw": 7,
+          "weight_lb": 118,
+          "jockey": "楊明綸",
+          "jockey_allowance": 0,
+          "trainer": "黎昭昇",
+          "rating": 42,
+          "rating_delta": 0,
+          "declared_wt": 1304,
+          "declared_wt_delta": -14,
+          "last6": "2/5/12/13/5/7",
+          "best_time": "0.56.77",
+          "age": 6,
+          "days_since_last": 40,
+          "gear": "B/TT",
+          "raw_json": "{\"no\": 12, \"name\": \"金創福威\", \"brand\": \"K002\", \"draw\": 7, \"weight_lb\": 118, \"jockey\": \"楊明綸\", \"jockey_allowance\": 0, \"trainer\": \"黎昭昇\", \"rating\": 42, \"rating_delta\": 0, \"declared_wt\": 1304, \"declared_wt_delta\": -14, \"last6\": \"2/5/12/13/5/7\", \"best_time\": \"0.56.77\", \"age\": 6, \"days_since_last\": 40, \"gear\": \"B/TT\"}"
+        },
+        {
+          "race_key": "20270101_ST_R5",
+          "no": 13,
+          "name": "幸運大夫",
+          "brand": "L225",
+          "draw": 11,
+          "weight_lb": 118,
+          "jockey": "田泰安",
+          "jockey_allowance": 0,
+          "trainer": "伍鵬志",
+          "rating": 42,
+          "rating_delta": -2,
+          "declared_wt": 1220,
+          "declared_wt_delta": -14,
+          "last6": "10/9/6/11/7/8",
+          "best_time": null,
+          "age": 5,
+          "days_since_last": 51,
+          "gear": "H-/P-/XB/PC1",
+          "raw_json": "{\"no\": 13, \"name\": \"幸運大夫\", \"brand\": \"L225\", \"draw\": 11, \"weight_lb\": 118, \"jockey\": \"田泰安\", \"jockey_allowance\": 0, \"trainer\": \"伍鵬志\", \"rating\": 42, \"rating_delta\": -2, \"declared_wt\": 1220, \"declared_wt_delta\": -14, \"last6\": \"10/9/6/11/7/8\", \"best_time\": null, \"age\": 5, \"days_since_last\": 51, \"gear\": \"H-/P-/XB/PC1\"}"
+        },
+        {
+          "race_key": "20270101_ST_R5",
+          "no": 14,
+          "name": "佳佳友",
+          "brand": "L069",
+          "draw": 4,
+          "weight_lb": 117,
+          "jockey": "紀仁安",
+          "jockey_allowance": 0,
+          "trainer": "韋達",
+          "rating": 41,
+          "rating_delta": 1,
+          "declared_wt": 1152,
+          "declared_wt_delta": 2,
+          "last6": "2/2/9/11/6/8",
+          "best_time": "0.57.41",
+          "age": 5,
+          "days_since_last": 16,
+          "gear": null,
+          "raw_json": "{\"no\": 14, \"name\": \"佳佳友\", \"brand\": \"L069\", \"draw\": 4, \"weight_lb\": 117, \"jockey\": \"紀仁安\", \"jockey_allowance\": 0, \"trainer\": \"韋達\", \"rating\": 41, \"rating_delta\": 1, \"declared_wt\": 1152, \"declared_wt_delta\": 2, \"last6\": \"2/2/9/11/6/8\", \"best_time\": \"0.57.41\", \"age\": 5, \"days_since_last\": 16, \"gear\": null}"
+        }
+      ],
+      "snapshot_count": 1,
+      "odds_snapshot_count": 1,
+      "has_trend": false,
+      "flow_status": "單一快照（無走勢）",
+      "latest_captured_at": "2027-01-01T01:15:15+08:00",
+      "latest_minutes_to_post": 794.75,
+      "latest_pool_win": 667385.0,
+      "latest_pool_pla": 492166.0,
+      "flow": {
+        "snapshot_count": 1,
+        "odds_snapshot_count": 1,
+        "has_trend": false,
+        "has_frozen_data": false,
+        "status": "單一快照（無走勢）",
+        "first_captured_at": "2027-01-01T01:15:15+08:00",
+        "latest_captured_at": "2027-01-01T01:15:15+08:00",
+        "latest_minutes_to_post": 794.75,
+        "latest_pool_win": 667385.0,
+        "latest_pool_pla": 492166.0,
+        "horses": {
+          "1": {
+            "no": 1,
+            "scratched": false,
+            "first_win": 9.9,
+            "prev_win": null,
+            "latest_win": 9.9,
+            "latest_place": 3.2,
+            "market_prob_first": 0.0825,
+            "market_prob_latest": 0.0825,
+            "odds_chg_vs_first": null,
+            "odds_chg_vs_prev": null,
+            "min_win_seen": 9.9,
+            "max_drop_pct": null,
+            "delta_share_vs_first": null,
+            "delta_share_vs_prev": null,
+            "est_bet_delta_share": null,
+            "signals": [
+              "無走勢"
+            ],
+            "flow_score": null,
+            "moneyflow_notes": [
+              {
+                "captured_at": "2027-01-01T01:15:15+08:00",
+                "source": "tipsme",
+                "metric": "win_inv",
+                "value": 55900.0,
+                "text": "獨贏隔夜52.9K+4h 3.0K(55.9K)；位置隔夜38.1K+4h 2.6K(40.7K)；標記:優"
+              }
+            ]
+          },
+          "2": {
+            "no": 2,
+            "scratched": false,
+            "first_win": 5.7,
+            "prev_win": null,
+            "latest_win": 5.7,
+            "latest_place": 2.1,
+            "market_prob_first": 0.1432,
+            "market_prob_latest": 0.1432,
+            "odds_chg_vs_first": null,
+            "odds_chg_vs_prev": null,
+            "min_win_seen": 5.7,
+            "max_drop_pct": null,
+            "delta_share_vs_first": null,
+            "delta_share_vs_prev": null,
+            "est_bet_delta_share": null,
+            "signals": [
+              "無走勢"
+            ],
+            "flow_score": null,
+            "moneyflow_notes": [
+              {
+                "captured_at": "2027-01-01T01:15:15+08:00",
+                "source": "tipsme",
+                "metric": "win_inv",
+                "value": 54400.0,
+                "text": "獨贏隔夜51.0K+4h 3.4K(54.4K)；位置隔夜38.4K+4h 2.7K(41.1K)；標記:優"
+              }
+            ]
+          },
+          "3": {
+            "no": 3,
+            "scratched": false,
+            "first_win": 30.0,
+            "prev_win": null,
+            "latest_win": 30.0,
+            "latest_place": 7.7,
+            "market_prob_first": 0.0272,
+            "market_prob_latest": 0.0272,
+            "odds_chg_vs_first": null,
+            "odds_chg_vs_prev": null,
+            "min_win_seen": 30.0,
+            "max_drop_pct": null,
+            "delta_share_vs_first": null,
+            "delta_share_vs_prev": null,
+            "est_bet_delta_share": null,
+            "signals": [
+              "無走勢"
+            ],
+            "flow_score": null,
+            "moneyflow_notes": [
+              {
+                "captured_at": "2027-01-01T01:15:15+08:00",
+                "source": "tipsme",
+                "metric": "win_inv",
+                "value": 40300.0,
+                "text": "獨贏隔夜37.4K+4h 2.9K(40.3K)；位置隔夜31.8K+4h 1.1K(32.9K)；標記:優"
+              }
+            ]
+          },
+          "4": {
+            "no": 4,
+            "scratched": false,
+            "first_win": 46.0,
+            "prev_win": null,
+            "latest_win": 46.0,
+            "latest_place": 11.0,
+            "market_prob_first": 0.0177,
+            "market_prob_latest": 0.0177,
+            "odds_chg_vs_first": null,
+            "odds_chg_vs_prev": null,
+            "min_win_seen": 46.0,
+            "max_drop_pct": null,
+            "delta_share_vs_first": null,
+            "delta_share_vs_prev": null,
+            "est_bet_delta_share": null,
+            "signals": [
+              "無走勢"
+            ],
+            "flow_score": null,
+            "moneyflow_notes": [
+              {
+                "captured_at": "2027-01-01T01:15:15+08:00",
+                "source": "tipsme",
+                "metric": "win_inv",
+                "value": 29400.0,
+                "text": "獨贏隔夜28.0K+4h 1.4K(29.4K)；位置隔夜15.2K+4h 0.8K(16.0K)；標記:優"
+              }
+            ]
+          },
+          "5": {
+            "no": 5,
+            "scratched": false,
+            "first_win": 5.5,
+            "prev_win": null,
+            "latest_win": 5.5,
+            "latest_place": 2.3,
+            "market_prob_first": 0.1484,
+            "market_prob_latest": 0.1484,
+            "odds_chg_vs_first": null,
+            "odds_chg_vs_prev": null,
+            "min_win_seen": 5.5,
+            "max_drop_pct": null,
+            "delta_share_vs_first": null,
+            "delta_share_vs_prev": null,
+            "est_bet_delta_share": null,
+            "signals": [
+              "無走勢"
+            ],
+            "flow_score": null,
+            "moneyflow_notes": [
+              {
+                "captured_at": "2027-01-01T01:15:15+08:00",
+                "source": "tipsme",
+                "metric": "win_inv",
+                "value": 54900.0,
+                "text": "獨贏隔夜51.6K+4h 3.3K(54.9K)；位置隔夜41.1K+4h 2.2K(43.3K)；標記:皇"
+              }
+            ]
+          },
+          "6": {
+            "no": 6,
+            "scratched": false,
+            "first_win": 6.5,
+            "prev_win": null,
+            "latest_win": 6.5,
+            "latest_place": 2.7,
+            "market_prob_first": 0.1256,
+            "market_prob_latest": 0.1256,
+            "odds_chg_vs_first": null,
+            "odds_chg_vs_prev": null,
+            "min_win_seen": 6.5,
+            "max_drop_pct": null,
+            "delta_share_vs_first": null,
+            "delta_share_vs_prev": null,
+            "est_bet_delta_share": null,
+            "signals": [
+              "無走勢"
+            ],
+            "flow_score": null,
+            "moneyflow_notes": [
+              {
+                "captured_at": "2027-01-01T01:15:15+08:00",
+                "source": "tipsme",
+                "metric": "win_inv",
+                "value": 54300.0,
+                "text": "獨贏隔夜50.8K+4h 3.5K(54.3K)；位置隔夜35.2K+4h 4.1K(39.3K)；標記:優"
+              }
+            ]
+          },
+          "7": {
+            "no": 7,
+            "scratched": false,
+            "first_win": 11.0,
+            "prev_win": null,
+            "latest_win": 11.0,
+            "latest_place": 3.7,
+            "market_prob_first": 0.0742,
+            "market_prob_latest": 0.0742,
+            "odds_chg_vs_first": null,
+            "odds_chg_vs_prev": null,
+            "min_win_seen": 11.0,
+            "max_drop_pct": null,
+            "delta_share_vs_first": null,
+            "delta_share_vs_prev": null,
+            "est_bet_delta_share": null,
+            "signals": [
+              "無走勢"
+            ],
+            "flow_score": null,
+            "moneyflow_notes": [
+              {
+                "captured_at": "2027-01-01T01:15:15+08:00",
+                "source": "tipsme",
+                "metric": "win_inv",
+                "value": 49900.0,
+                "text": "獨贏隔夜46.9K+4h 3.0K(49.9K)；位置隔夜35.6K+4h 4.1K(39.7K)；標記:優"
+              }
+            ]
+          },
+          "8": {
+            "no": 8,
+            "scratched": false,
+            "first_win": 15.0,
+            "prev_win": null,
+            "latest_win": 15.0,
+            "latest_place": 4.3,
+            "market_prob_first": 0.0544,
+            "market_prob_latest": 0.0544,
+            "odds_chg_vs_first": null,
+            "odds_chg_vs_prev": null,
+            "min_win_seen": 15.0,
+            "max_drop_pct": null,
+            "delta_share_vs_first": null,
+            "delta_share_vs_prev": null,
+            "est_bet_delta_share": null,
+            "signals": [
+              "無走勢"
+            ],
+            "flow_score": null,
+            "moneyflow_notes": [
+              {
+                "captured_at": "2027-01-01T01:15:15+08:00",
+                "source": "tipsme",
+                "metric": "win_inv",
+                "value": 50000.0,
+                "text": "獨贏隔夜47.1K+4h 2.9K(50.0K)；位置隔夜31.7K+4h 1.7K(33.4K)；標記:優"
+              }
+            ]
+          },
+          "9": {
+            "no": 9,
+            "scratched": false,
+            "first_win": 27.0,
+            "prev_win": null,
+            "latest_win": 27.0,
+            "latest_place": 6.2,
+            "market_prob_first": 0.0302,
+            "market_prob_latest": 0.0302,
+            "odds_chg_vs_first": null,
+            "odds_chg_vs_prev": null,
+            "min_win_seen": 27.0,
+            "max_drop_pct": null,
+            "delta_share_vs_first": null,
+            "delta_share_vs_prev": null,
+            "est_bet_delta_share": null,
+            "signals": [
+              "無走勢"
+            ],
+            "flow_score": null,
+            "moneyflow_notes": [
+              {
+                "captured_at": "2027-01-01T01:15:15+08:00",
+                "source": "tipsme",
+                "metric": "win_inv",
+                "value": 42400.0,
+                "text": "獨贏隔夜39.1K+4h 3.3K(42.4K)；位置隔夜22.8K+4h 1.5K(24.3K)；標記:優"
+              }
+            ]
+          },
+          "10": {
+            "no": 10,
+            "scratched": false,
+            "first_win": 60.0,
+            "prev_win": null,
+            "latest_win": 60.0,
+            "latest_place": 11.0,
+            "market_prob_first": 0.0136,
+            "market_prob_latest": 0.0136,
+            "odds_chg_vs_first": null,
+            "odds_chg_vs_prev": null,
+            "min_win_seen": 60.0,
+            "max_drop_pct": null,
+            "delta_share_vs_first": null,
+            "delta_share_vs_prev": null,
+            "est_bet_delta_share": null,
+            "signals": [
+              "無走勢"
+            ],
+            "flow_score": null,
+            "moneyflow_notes": [
+              {
+                "captured_at": "2027-01-01T01:15:15+08:00",
+                "source": "tipsme",
+                "metric": "win_inv",
+                "value": 23000.0,
+                "text": "獨贏隔夜22.4K+4h 0.6K(23.0K)；位置隔夜19.6K+4h 0.6K(20.2K)；標記:皇"
+              }
+            ]
+          },
+          "11": {
+            "no": 11,
+            "scratched": false,
+            "first_win": 25.0,
+            "prev_win": null,
+            "latest_win": 25.0,
+            "latest_place": 7.0,
+            "market_prob_first": 0.0327,
+            "market_prob_latest": 0.0327,
+            "odds_chg_vs_first": null,
+            "odds_chg_vs_prev": null,
+            "min_win_seen": 25.0,
+            "max_drop_pct": null,
+            "delta_share_vs_first": null,
+            "delta_share_vs_prev": null,
+            "est_bet_delta_share": null,
+            "signals": [
+              "無走勢"
+            ],
+            "flow_score": null,
+            "moneyflow_notes": [
+              {
+                "captured_at": "2027-01-01T01:15:15+08:00",
+                "source": "tipsme",
+                "metric": "win_inv",
+                "value": 50400.0,
+                "text": "獨贏隔夜46.4K+4h 4.0K(50.4K)；位置隔夜37.4K+4h 1.6K(39.0K)"
+              }
+            ]
+          },
+          "12": {
+            "no": 12,
+            "scratched": false,
+            "first_win": 11.0,
+            "prev_win": null,
+            "latest_win": 11.0,
+            "latest_place": 3.4,
+            "market_prob_first": 0.0742,
+            "market_prob_latest": 0.0742,
+            "odds_chg_vs_first": null,
+            "odds_chg_vs_prev": null,
+            "min_win_seen": 11.0,
+            "max_drop_pct": null,
+            "delta_share_vs_first": null,
+            "delta_share_vs_prev": null,
+            "est_bet_delta_share": null,
+            "signals": [
+              "無走勢"
+            ],
+            "flow_score": null,
+            "moneyflow_notes": [
+              {
+                "captured_at": "2027-01-01T01:15:15+08:00",
+                "source": "tipsme",
+                "metric": "win_inv",
+                "value": 52800.0,
+                "text": "獨贏隔夜49.7K+4h 3.1K(52.8K)；位置隔夜33.3K+4h 2.6K(35.9K)；標記:優"
+              }
+            ]
+          },
+          "13": {
+            "no": 13,
+            "scratched": false,
+            "first_win": 27.0,
+            "prev_win": null,
+            "latest_win": 27.0,
+            "latest_place": 6.6,
+            "market_prob_first": 0.0302,
+            "market_prob_latest": 0.0302,
+            "odds_chg_vs_first": null,
+            "odds_chg_vs_prev": null,
+            "min_win_seen": 27.0,
+            "max_drop_pct": null,
+            "delta_share_vs_first": null,
+            "delta_share_vs_prev": null,
+            "est_bet_delta_share": null,
+            "signals": [
+              "無走勢"
+            ],
+            "flow_score": null,
+            "moneyflow_notes": [
+              {
+                "captured_at": "2027-01-01T01:15:15+08:00",
+                "source": "tipsme",
+                "metric": "win_inv",
+                "value": 42200.0,
+                "text": "獨贏隔夜39.7K+4h 2.5K(42.2K)；位置隔夜25.1K+4h 2.3K(27.4K)；標記:優"
+              }
+            ]
+          },
+          "14": {
+            "no": 14,
+            "scratched": false,
+            "first_win": 5.6,
+            "prev_win": null,
+            "latest_win": 5.6,
+            "latest_place": 1.9,
+            "market_prob_first": 0.1458,
+            "market_prob_latest": 0.1458,
+            "odds_chg_vs_first": null,
+            "odds_chg_vs_prev": null,
+            "min_win_seen": 5.6,
+            "max_drop_pct": null,
+            "delta_share_vs_first": null,
+            "delta_share_vs_prev": null,
+            "est_bet_delta_share": null,
+            "signals": [
+              "無走勢"
+            ],
+            "flow_score": null,
+            "moneyflow_notes": [
+              {
+                "captured_at": "2027-01-01T01:15:15+08:00",
+                "source": "tipsme",
+                "metric": "win_inv",
+                "value": 55400.0,
+                "text": "獨贏隔夜52.1K+4h 3.3K(55.4K)；位置隔夜37.0K+4h 2.7K(39.7K)；標記:皇"
+              }
+            ]
+          }
+        }
+      },
+      "model": null,
+      "top_pick": null,
+      "has_report": false,
+      "report_md": null,
+      "checkpoints": [
+        {
+          "label": "T-30m",
+          "time": "14:00"
+        },
+        {
+          "label": "T-15m",
+          "time": "14:15"
+        },
+        {
+          "label": "T-5m",
+          "time": "14:25"
+        }
+      ]
+    },
+    {
+      "race_key": "20270101_ST_R6",
+      "race_date": "2027-01-01",
+      "venue": "ST",
+      "venue_zh": "沙田",
+      "race_no": 6,
+      "name": "花園讓賽",
+      "post_time": "15:00",
+      "surface": "草地",
+      "course": "B+2",
+      "distance_m": 1600,
+      "going": "好地",
+      "class": "第四班",
+      "rating_band": "60-40",
+      "prize": "$1,170,000",
+      "runners": [
+        {
+          "race_key": "20270101_ST_R6",
+          "no": 1,
+          "name": "勁無限",
+          "brand": "L379",
+          "draw": 2,
+          "weight_lb": 135,
+          "jockey": "黎應揚",
+          "jockey_allowance": 0,
+          "trainer": "沈集成",
+          "rating": 60,
+          "rating_delta": -2,
+          "declared_wt": 1104,
+          "declared_wt_delta": 14,
+          "last6": "11/11/9/7/3/11",
+          "best_time": "1.36.01",
+          "age": 4,
+          "days_since_last": 33,
+          "gear": "B/TT-",
+          "raw_json": "{\"no\": 1, \"name\": \"勁無限\", \"brand\": \"L379\", \"draw\": 2, \"weight_lb\": 135, \"jockey\": \"黎應揚\", \"jockey_allowance\": 0, \"trainer\": \"沈集成\", \"rating\": 60, \"rating_delta\": -2, \"declared_wt\": 1104, \"declared_wt_delta\": 14, \"last6\": \"11/11/9/7/3/11\", \"best_time\": \"1.36.01\", \"age\": 4, \"days_since_last\": 33, \"gear\": \"B/TT-\"}"
+        },
+        {
+          "race_key": "20270101_ST_R6",
+          "no": 2,
+          "name": "絲王之王",
+          "brand": "L521",
+          "draw": 1,
+          "weight_lb": 135,
+          "jockey": "艾兆禮",
+          "jockey_allowance": 0,
+          "trainer": "蔡約翰",
+          "rating": 60,
+          "rating_delta": -2,
+          "declared_wt": 1121,
+          "declared_wt_delta": -8,
+          "last6": "4/9/7/4",
+          "best_time": null,
+          "age": 4,
+          "days_since_last": 12,
+          "gear": null,
+          "raw_json": "{\"no\": 2, \"name\": \"絲王之王\", \"brand\": \"L521\", \"draw\": 1, \"weight_lb\": 135, \"jockey\": \"艾兆禮\", \"jockey_allowance\": 0, \"trainer\": \"蔡約翰\", \"rating\": 60, \"rating_delta\": -2, \"declared_wt\": 1121, \"declared_wt_delta\": -8, \"last6\": \"4/9/7/4\", \"best_time\": null, \"age\": 4, \"days_since_last\": 12, \"gear\": null}"
+        },
+        {
+          "race_key": "20270101_ST_R6",
+          "no": 3,
+          "name": "量子力奇",
+          "brand": "L268",
+          "draw": 13,
+          "weight_lb": 134,
+          "jockey": "潘頓",
+          "jockey_allowance": 0,
+          "trainer": "廖康銘",
+          "rating": 59,
+          "rating_delta": 0,
+          "declared_wt": 1279,
+          "declared_wt_delta": -14,
+          "last6": "2/6/6/8/6/9",
+          "best_time": "1.34.13",
+          "age": 4,
+          "days_since_last": 26,
+          "gear": "CP",
+          "raw_json": "{\"no\": 3, \"name\": \"量子力奇\", \"brand\": \"L268\", \"draw\": 13, \"weight_lb\": 134, \"jockey\": \"潘頓\", \"jockey_allowance\": 0, \"trainer\": \"廖康銘\", \"rating\": 59, \"rating_delta\": 0, \"declared_wt\": 1279, \"declared_wt_delta\": -14, \"last6\": \"2/6/6/8/6/9\", \"best_time\": \"1.34.13\", \"age\": 4, \"days_since_last\": 26, \"gear\": \"CP\"}"
+        },
+        {
+          "race_key": "20270101_ST_R6",
+          "no": 4,
+          "name": "隨緣得勝",
+          "brand": "K223",
+          "draw": 3,
+          "weight_lb": 131,
+          "jockey": "周俊樂",
+          "jockey_allowance": -2,
+          "trainer": "游達榮",
+          "rating": 56,
+          "rating_delta": -1,
+          "declared_wt": 1080,
+          "declared_wt_delta": 12,
+          "last6": "10/6/3/1/5/2",
+          "best_time": "1.34.65",
+          "age": 5,
+          "days_since_last": 89,
+          "gear": "B-/CP2/TT-",
+          "raw_json": "{\"no\": 4, \"name\": \"隨緣得勝\", \"brand\": \"K223\", \"draw\": 3, \"weight_lb\": 131, \"jockey\": \"周俊樂\", \"jockey_allowance\": -2, \"trainer\": \"游達榮\", \"rating\": 56, \"rating_delta\": -1, \"declared_wt\": 1080, \"declared_wt_delta\": 12, \"last6\": \"10/6/3/1/5/2\", \"best_time\": \"1.34.65\", \"age\": 5, \"days_since_last\": 89, \"gear\": \"B-/CP2/TT-\"}"
+        },
+        {
+          "race_key": "20270101_ST_R6",
+          "no": 5,
+          "name": "不同世界",
+          "brand": "K005",
+          "draw": 6,
+          "weight_lb": 129,
+          "jockey": "何澤堯",
+          "jockey_allowance": 0,
+          "trainer": "葉楚航",
+          "rating": 54,
+          "rating_delta": 0,
+          "declared_wt": 1090,
+          "declared_wt_delta": 9,
+          "last6": "-/10/6/6/10/9",
+          "best_time": "1.34.04",
+          "age": 6,
+          "days_since_last": 26,
+          "gear": "CP-",
+          "raw_json": "{\"no\": 5, \"name\": \"不同世界\", \"brand\": \"K005\", \"draw\": 6, \"weight_lb\": 129, \"jockey\": \"何澤堯\", \"jockey_allowance\": 0, \"trainer\": \"葉楚航\", \"rating\": 54, \"rating_delta\": 0, \"declared_wt\": 1090, \"declared_wt_delta\": 9, \"last6\": \"-/10/6/6/10/9\", \"best_time\": \"1.34.04\", \"age\": 6, \"days_since_last\": 26, \"gear\": \"CP-\"}"
+        },
+        {
+          "race_key": "20270101_ST_R6",
+          "no": 6,
+          "name": "潮州高球",
+          "brand": "L216",
+          "draw": 11,
+          "weight_lb": 129,
+          "jockey": "班德禮",
+          "jockey_allowance": 0,
+          "trainer": "羅富全",
+          "rating": 54,
+          "rating_delta": 0,
+          "declared_wt": 1159,
+          "declared_wt_delta": 4,
+          "last6": "4/6/1/11/12",
+          "best_time": "1.35.22",
+          "age": 4,
+          "days_since_last": 33,
+          "gear": "TT",
+          "raw_json": "{\"no\": 6, \"name\": \"潮州高球\", \"brand\": \"L216\", \"draw\": 11, \"weight_lb\": 129, \"jockey\": \"班德禮\", \"jockey_allowance\": 0, \"trainer\": \"羅富全\", \"rating\": 54, \"rating_delta\": 0, \"declared_wt\": 1159, \"declared_wt_delta\": 4, \"last6\": \"4/6/1/11/12\", \"best_time\": \"1.35.22\", \"age\": 4, \"days_since_last\": 33, \"gear\": \"TT\"}"
+        },
+        {
+          "race_key": "20270101_ST_R6",
+          "no": 7,
+          "name": "友贏威馳",
+          "brand": "L172",
+          "draw": 8,
+          "weight_lb": 129,
+          "jockey": "袁幸堯",
+          "jockey_allowance": -7,
+          "trainer": "甘敏斯",
+          "rating": 54,
+          "rating_delta": -2,
+          "declared_wt": 1088,
+          "declared_wt_delta": 3,
+          "last6": "13/14/9/7/9/5",
+          "best_time": "1.35.69",
+          "age": 5,
+          "days_since_last": 26,
+          "gear": "B2/TT",
+          "raw_json": "{\"no\": 7, \"name\": \"友贏威馳\", \"brand\": \"L172\", \"draw\": 8, \"weight_lb\": 129, \"jockey\": \"袁幸堯\", \"jockey_allowance\": -7, \"trainer\": \"甘敏斯\", \"rating\": 54, \"rating_delta\": -2, \"declared_wt\": 1088, \"declared_wt_delta\": 3, \"last6\": \"13/14/9/7/9/5\", \"best_time\": \"1.35.69\", \"age\": 5, \"days_since_last\": 26, \"gear\": \"B2/TT\"}"
+        },
+        {
+          "race_key": "20270101_ST_R6",
+          "no": 8,
+          "name": "福盈",
+          "brand": "L422",
+          "draw": 4,
+          "weight_lb": 127,
+          "jockey": "鍾易禮",
+          "jockey_allowance": -2,
+          "trainer": "桂福特",
+          "rating": 52,
+          "rating_delta": null,
+          "declared_wt": 1233,
+          "declared_wt_delta": null,
+          "last6": null,
+          "best_time": null,
+          "age": 4,
+          "days_since_last": null,
+          "gear": "B1",
+          "raw_json": "{\"no\": 8, \"name\": \"福盈\", \"brand\": \"L422\", \"draw\": 4, \"weight_lb\": 127, \"jockey\": \"鍾易禮\", \"jockey_allowance\": -2, \"trainer\": \"桂福特\", \"rating\": 52, \"rating_delta\": null, \"declared_wt\": 1233, \"declared_wt_delta\": null, \"last6\": null, \"best_time\": null, \"age\": 4, \"days_since_last\": null, \"gear\": \"B1\"}"
+        },
+        {
+          "race_key": "20270101_ST_R6",
+          "no": 9,
+          "name": "開心滿滿",
+          "brand": "L258",
+          "draw": 9,
+          "weight_lb": 125,
+          "jockey": "蔡明紹",
+          "jockey_allowance": 0,
+          "trainer": "文家良",
+          "rating": 50,
+          "rating_delta": -2,
+          "declared_wt": 1104,
+          "declared_wt_delta": 0,
+          "last6": "14/14",
+          "best_time": "1.36.95",
+          "age": 4,
+          "days_since_last": 33,
+          "gear": null,
+          "raw_json": "{\"no\": 9, \"name\": \"開心滿滿\", \"brand\": \"L258\", \"draw\": 9, \"weight_lb\": 125, \"jockey\": \"蔡明紹\", \"jockey_allowance\": 0, \"trainer\": \"文家良\", \"rating\": 50, \"rating_delta\": -2, \"declared_wt\": 1104, \"declared_wt_delta\": 0, \"last6\": \"14/14\", \"best_time\": \"1.36.95\", \"age\": 4, \"days_since_last\": 33, \"gear\": null}"
+        },
+        {
+          "race_key": "20270101_ST_R6",
+          "no": 10,
+          "name": "天罡北斗",
+          "brand": "L064",
+          "draw": 7,
+          "weight_lb": 122,
+          "jockey": "巫顯東",
+          "jockey_allowance": -2,
+          "trainer": "徐雨石",
+          "rating": 47,
+          "rating_delta": -2,
+          "declared_wt": 1056,
+          "declared_wt_delta": 0,
+          "last6": "10/11/13",
+          "best_time": null,
+          "age": 5,
+          "days_since_last": 12,
+          "gear": "TT",
+          "raw_json": "{\"no\": 10, \"name\": \"天罡北斗\", \"brand\": \"L064\", \"draw\": 7, \"weight_lb\": 122, \"jockey\": \"巫顯東\", \"jockey_allowance\": -2, \"trainer\": \"徐雨石\", \"rating\": 47, \"rating_delta\": -2, \"declared_wt\": 1056, \"declared_wt_delta\": 0, \"last6\": \"10/11/13\", \"best_time\": null, \"age\": 5, \"days_since_last\": 12, \"gear\": \"TT\"}"
+        },
+        {
+          "race_key": "20270101_ST_R6",
+          "no": 11,
+          "name": "爆出美麗",
+          "brand": "K155",
+          "draw": 5,
+          "weight_lb": 121,
+          "jockey": "田泰安",
+          "jockey_allowance": 0,
+          "trainer": "告東尼",
+          "rating": 46,
+          "rating_delta": -2,
+          "declared_wt": 1181,
+          "declared_wt_delta": 14,
+          "last6": "12/14/11/12/7/8",
+          "best_time": "1.34.44",
+          "age": 6,
+          "days_since_last": 33,
+          "gear": "B/TT",
+          "raw_json": "{\"no\": 11, \"name\": \"爆出美麗\", \"brand\": \"K155\", \"draw\": 5, \"weight_lb\": 121, \"jockey\": \"田泰安\", \"jockey_allowance\": 0, \"trainer\": \"告東尼\", \"rating\": 46, \"rating_delta\": -2, \"declared_wt\": 1181, \"declared_wt_delta\": 14, \"last6\": \"12/14/11/12/7/8\", \"best_time\": \"1.34.44\", \"age\": 6, \"days_since_last\": 33, \"gear\": \"B/TT\"}"
+        },
+        {
+          "race_key": "20270101_ST_R6",
+          "no": 12,
+          "name": "金鑽精靈",
+          "brand": "J397",
+          "draw": 14,
+          "weight_lb": 121,
+          "jockey": "梁家俊",
+          "jockey_allowance": 0,
+          "trainer": "韋達",
+          "rating": 46,
+          "rating_delta": -2,
+          "declared_wt": 1196,
+          "declared_wt_delta": -16,
+          "last6": "8/7/4/6/1/1",
+          "best_time": "1.34.86",
+          "age": 6,
+          "days_since_last": 33,
+          "gear": null,
+          "raw_json": "{\"no\": 12, \"name\": \"金鑽精靈\", \"brand\": \"J397\", \"draw\": 14, \"weight_lb\": 121, \"jockey\": \"梁家俊\", \"jockey_allowance\": 0, \"trainer\": \"韋達\", \"rating\": 46, \"rating_delta\": -2, \"declared_wt\": 1196, \"declared_wt_delta\": -16, \"last6\": \"8/7/4/6/1/1\", \"best_time\": \"1.34.86\", \"age\": 6, \"days_since_last\": 33, \"gear\": null}"
+        },
+        {
+          "race_key": "20270101_ST_R6",
+          "no": 13,
+          "name": "你知我寶",
+          "brand": "L132",
+          "draw": 10,
+          "weight_lb": 121,
+          "jockey": "紀仁安",
+          "jockey_allowance": 0,
+          "trainer": "姚本輝",
+          "rating": 46,
+          "rating_delta": 0,
+          "declared_wt": 1142,
+          "declared_wt_delta": 1,
+          "last6": "3/2/3/6/8/3",
+          "best_time": null,
+          "age": 4,
+          "days_since_last": 26,
+          "gear": "TT",
+          "raw_json": "{\"no\": 13, \"name\": \"你知我寶\", \"brand\": \"L132\", \"draw\": 10, \"weight_lb\": 121, \"jockey\": \"紀仁安\", \"jockey_allowance\": 0, \"trainer\": \"姚本輝\", \"rating\": 46, \"rating_delta\": 0, \"declared_wt\": 1142, \"declared_wt_delta\": 1, \"last6\": \"3/2/3/6/8/3\", \"best_time\": null, \"age\": 4, \"days_since_last\": 26, \"gear\": \"TT\"}"
+        },
+        {
+          "race_key": "20270101_ST_R6",
+          "no": 14,
+          "name": "鬥志",
+          "brand": "L286",
+          "draw": 12,
+          "weight_lb": 120,
+          "jockey": "楊明綸",
+          "jockey_allowance": 0,
+          "trainer": "蘇偉賢",
+          "rating": 45,
+          "rating_delta": -2,
+          "declared_wt": 1114,
+          "declared_wt_delta": -6,
+          "last6": "11/11/8/11",
+          "best_time": "1.35.69",
+          "age": 4,
+          "days_since_last": 33,
+          "gear": "B1",
+          "raw_json": "{\"no\": 14, \"name\": \"鬥志\", \"brand\": \"L286\", \"draw\": 12, \"weight_lb\": 120, \"jockey\": \"楊明綸\", \"jockey_allowance\": 0, \"trainer\": \"蘇偉賢\", \"rating\": 45, \"rating_delta\": -2, \"declared_wt\": 1114, \"declared_wt_delta\": -6, \"last6\": \"11/11/8/11\", \"best_time\": \"1.35.69\", \"age\": 4, \"days_since_last\": 33, \"gear\": \"B1\"}"
+        }
+      ],
+      "snapshot_count": 1,
+      "odds_snapshot_count": 1,
+      "has_trend": false,
+      "flow_status": "單一快照（無走勢）",
+      "latest_captured_at": "2027-01-01T01:15:15+08:00",
+      "latest_minutes_to_post": 824.75,
+      "latest_pool_win": 605683.0,
+      "latest_pool_pla": 375259.0,
+      "flow": {
+        "snapshot_count": 1,
+        "odds_snapshot_count": 1,
+        "has_trend": false,
+        "has_frozen_data": false,
+        "status": "單一快照（無走勢）",
+        "first_captured_at": "2027-01-01T01:15:15+08:00",
+        "latest_captured_at": "2027-01-01T01:15:15+08:00",
+        "latest_minutes_to_post": 824.75,
+        "latest_pool_win": 605683.0,
+        "latest_pool_pla": 375259.0,
+        "horses": {
+          "1": {
+            "no": 1,
+            "scratched": false,
+            "first_win": 27.0,
+            "prev_win": null,
+            "latest_win": 27.0,
+            "latest_place": 6.0,
+            "market_prob_first": 0.0303,
+            "market_prob_latest": 0.0303,
+            "odds_chg_vs_first": null,
+            "odds_chg_vs_prev": null,
+            "min_win_seen": 27.0,
+            "max_drop_pct": null,
+            "delta_share_vs_first": null,
+            "delta_share_vs_prev": null,
+            "est_bet_delta_share": null,
+            "signals": [
+              "無走勢"
+            ],
+            "flow_score": null,
+            "moneyflow_notes": [
+              {
+                "captured_at": "2027-01-01T01:15:15+08:00",
+                "source": "tipsme",
+                "metric": "win_inv",
+                "value": 37700.0,
+                "text": "獨贏隔夜35.0K+4h 2.7K(37.7K)；位置隔夜20.5K+4h 1.0K(21.5K)；標記:優"
+              }
+            ]
+          },
+          "2": {
+            "no": 2,
+            "scratched": false,
+            "first_win": 4.0,
+            "prev_win": null,
+            "latest_win": 4.0,
+            "latest_place": 1.7,
+            "market_prob_first": 0.2045,
+            "market_prob_latest": 0.2045,
+            "odds_chg_vs_first": null,
+            "odds_chg_vs_prev": null,
+            "min_win_seen": 4.0,
+            "max_drop_pct": null,
+            "delta_share_vs_first": null,
+            "delta_share_vs_prev": null,
+            "est_bet_delta_share": null,
+            "signals": [
+              "無走勢"
+            ],
+            "flow_score": null,
+            "moneyflow_notes": [
+              {
+                "captured_at": "2027-01-01T01:15:15+08:00",
+                "source": "tipsme",
+                "metric": "win_inv",
+                "value": 51600.0,
+                "text": "獨贏隔夜48.3K+4h 3.3K(51.6K)；位置隔夜31.7K+4h 1.9K(33.6K)；標記:皇"
+              }
+            ]
+          },
+          "3": {
+            "no": 3,
+            "scratched": false,
+            "first_win": 7.9,
+            "prev_win": null,
+            "latest_win": 7.9,
+            "latest_place": 2.8,
+            "market_prob_first": 0.1036,
+            "market_prob_latest": 0.1036,
+            "odds_chg_vs_first": null,
+            "odds_chg_vs_prev": null,
+            "min_win_seen": 7.9,
+            "max_drop_pct": null,
+            "delta_share_vs_first": null,
+            "delta_share_vs_prev": null,
+            "est_bet_delta_share": null,
+            "signals": [
+              "無走勢"
+            ],
+            "flow_score": null,
+            "moneyflow_notes": [
+              {
+                "captured_at": "2027-01-01T01:15:15+08:00",
+                "source": "tipsme",
+                "metric": "win_inv",
+                "value": 50500.0,
+                "text": "獨贏隔夜47.2K+4h 3.3K(50.5K)；位置隔夜32.7K+4h 1.9K(34.6K)；標記:皇"
+              }
+            ]
+          },
+          "4": {
+            "no": 4,
+            "scratched": false,
+            "first_win": 16.0,
+            "prev_win": null,
+            "latest_win": 16.0,
+            "latest_place": 4.5,
+            "market_prob_first": 0.0511,
+            "market_prob_latest": 0.0511,
+            "odds_chg_vs_first": null,
+            "odds_chg_vs_prev": null,
+            "min_win_seen": 16.0,
+            "max_drop_pct": null,
+            "delta_share_vs_first": null,
+            "delta_share_vs_prev": null,
+            "est_bet_delta_share": null,
+            "signals": [
+              "無走勢"
+            ],
+            "flow_score": null,
+            "moneyflow_notes": [
+              {
+                "captured_at": "2027-01-01T01:15:15+08:00",
+                "source": "tipsme",
+                "metric": "win_inv",
+                "value": 51900.0,
+                "text": "獨贏隔夜48.7K+4h 3.2K(51.9K)；位置隔夜30.0K+4h 2.8K(32.8K)；標記:皇"
+              }
+            ]
+          },
+          "5": {
+            "no": 5,
+            "scratched": false,
+            "first_win": 9.1,
+            "prev_win": null,
+            "latest_win": 9.1,
+            "latest_place": 3.1,
+            "market_prob_first": 0.0899,
+            "market_prob_latest": 0.0899,
+            "odds_chg_vs_first": null,
+            "odds_chg_vs_prev": null,
+            "min_win_seen": 9.1,
+            "max_drop_pct": null,
+            "delta_share_vs_first": null,
+            "delta_share_vs_prev": null,
+            "est_bet_delta_share": null,
+            "signals": [
+              "無走勢"
+            ],
+            "flow_score": null,
+            "moneyflow_notes": [
+              {
+                "captured_at": "2027-01-01T01:15:15+08:00",
+                "source": "tipsme",
+                "metric": "win_inv",
+                "value": 49900.0,
+                "text": "獨贏隔夜46.8K+4h 3.1K(49.9K)；位置隔夜27.9K+4h 1.7K(29.6K)；標記:優"
+              }
+            ]
+          },
+          "6": {
+            "no": 6,
+            "scratched": false,
+            "first_win": 8.0,
+            "prev_win": null,
+            "latest_win": 8.0,
+            "latest_place": 2.6,
+            "market_prob_first": 0.1023,
+            "market_prob_latest": 0.1023,
+            "odds_chg_vs_first": null,
+            "odds_chg_vs_prev": null,
+            "min_win_seen": 8.0,
+            "max_drop_pct": null,
+            "delta_share_vs_first": null,
+            "delta_share_vs_prev": null,
+            "est_bet_delta_share": null,
+            "signals": [
+              "無走勢"
+            ],
+            "flow_score": null,
+            "moneyflow_notes": [
+              {
+                "captured_at": "2027-01-01T01:15:15+08:00",
+                "source": "tipsme",
+                "metric": "win_inv",
+                "value": 52700.0,
+                "text": "獨贏隔夜48.9K+4h 3.8K(52.7K)；位置隔夜28.9K+4h 2.3K(31.2K)；標記:皇"
+              }
+            ]
+          },
+          "7": {
+            "no": 7,
+            "scratched": false,
+            "first_win": 28.0,
+            "prev_win": null,
+            "latest_win": 28.0,
+            "latest_place": 6.1,
+            "market_prob_first": 0.0292,
+            "market_prob_latest": 0.0292,
+            "odds_chg_vs_first": null,
+            "odds_chg_vs_prev": null,
+            "min_win_seen": 28.0,
+            "max_drop_pct": null,
+            "delta_share_vs_first": null,
+            "delta_share_vs_prev": null,
+            "est_bet_delta_share": null,
+            "signals": [
+              "無走勢"
+            ],
+            "flow_score": null,
+            "moneyflow_notes": [
+              {
+                "captured_at": "2027-01-01T01:15:15+08:00",
+                "source": "tipsme",
+                "metric": "win_inv",
+                "value": 35300.0,
+                "text": "獨贏隔夜32.8K+4h 2.5K(35.3K)；位置隔夜18.8K+4h 1.2K(20.0K)；標記:優"
+              }
+            ]
+          },
+          "8": {
+            "no": 8,
+            "scratched": false,
+            "first_win": 43.0,
+            "prev_win": null,
+            "latest_win": 43.0,
+            "latest_place": 8.7,
+            "market_prob_first": 0.019,
+            "market_prob_latest": 0.019,
+            "odds_chg_vs_first": null,
+            "odds_chg_vs_prev": null,
+            "min_win_seen": 43.0,
+            "max_drop_pct": null,
+            "delta_share_vs_first": null,
+            "delta_share_vs_prev": null,
+            "est_bet_delta_share": null,
+            "signals": [
+              "無走勢"
+            ],
+            "flow_score": null,
+            "moneyflow_notes": [
+              {
+                "captured_at": "2027-01-01T01:15:15+08:00",
+                "source": "tipsme",
+                "metric": "win_inv",
+                "value": 34500.0,
+                "text": "獨贏隔夜32.2K+4h 2.3K(34.5K)；位置隔夜17.4K+4h 1.3K(18.7K)；標記:優"
+              }
+            ]
+          },
+          "9": {
+            "no": 9,
+            "scratched": false,
+            "first_win": 59.0,
+            "prev_win": null,
+            "latest_win": 59.0,
+            "latest_place": 9.8,
+            "market_prob_first": 0.0139,
+            "market_prob_latest": 0.0139,
+            "odds_chg_vs_first": null,
+            "odds_chg_vs_prev": null,
+            "min_win_seen": 59.0,
+            "max_drop_pct": null,
+            "delta_share_vs_first": null,
+            "delta_share_vs_prev": null,
+            "est_bet_delta_share": null,
+            "signals": [
+              "無走勢"
+            ],
+            "flow_score": null,
+            "moneyflow_notes": [
+              {
+                "captured_at": "2027-01-01T01:15:15+08:00",
+                "source": "tipsme",
+                "metric": "win_inv",
+                "value": 37400.0,
+                "text": "獨贏隔夜35.9K+4h 1.5K(37.4K)；位置隔夜21.1K+4h 3.0K(24.1K)；標記:優"
+              }
+            ]
+          },
+          "10": {
+            "no": 10,
+            "scratched": false,
+            "first_win": 48.0,
+            "prev_win": null,
+            "latest_win": 48.0,
+            "latest_place": 9.3,
+            "market_prob_first": 0.017,
+            "market_prob_latest": 0.017,
+            "odds_chg_vs_first": null,
+            "odds_chg_vs_prev": null,
+            "min_win_seen": 48.0,
+            "max_drop_pct": null,
+            "delta_share_vs_first": null,
+            "delta_share_vs_prev": null,
+            "est_bet_delta_share": null,
+            "signals": [
+              "無走勢"
+            ],
+            "flow_score": null,
+            "moneyflow_notes": [
+              {
+                "captured_at": "2027-01-01T01:15:15+08:00",
+                "source": "tipsme",
+                "metric": "win_inv",
+                "value": 34400.0,
+                "text": "獨贏隔夜33.0K+4h 1.4K(34.4K)；位置隔夜21.9K+4h 1.0K(22.9K)；標記:優"
+              }
+            ]
+          },
+          "11": {
+            "no": 11,
+            "scratched": false,
+            "first_win": 27.0,
+            "prev_win": null,
+            "latest_win": 27.0,
+            "latest_place": 6.3,
+            "market_prob_first": 0.0303,
+            "market_prob_latest": 0.0303,
+            "odds_chg_vs_first": null,
+            "odds_chg_vs_prev": null,
+            "min_win_seen": 27.0,
+            "max_drop_pct": null,
+            "delta_share_vs_first": null,
+            "delta_share_vs_prev": null,
+            "est_bet_delta_share": null,
+            "signals": [
+              "無走勢"
+            ],
+            "flow_score": null,
+            "moneyflow_notes": [
+              {
+                "captured_at": "2027-01-01T01:15:15+08:00",
+                "source": "tipsme",
+                "metric": "win_inv",
+                "value": 41500.0,
+                "text": "獨贏隔夜39.3K+4h 2.2K(41.5K)；位置隔夜18.4K+4h 3.0K(21.4K)；標記:優"
+              }
+            ]
+          },
+          "12": {
+            "no": 12,
+            "scratched": false,
+            "first_win": 18.0,
+            "prev_win": null,
+            "latest_win": 18.0,
+            "latest_place": 4.8,
+            "market_prob_first": 0.0455,
+            "market_prob_latest": 0.0455,
+            "odds_chg_vs_first": null,
+            "odds_chg_vs_prev": null,
+            "min_win_seen": 18.0,
+            "max_drop_pct": null,
+            "delta_share_vs_first": null,
+            "delta_share_vs_prev": null,
+            "est_bet_delta_share": null,
+            "signals": [
+              "無走勢"
+            ],
+            "flow_score": null,
+            "moneyflow_notes": [
+              {
+                "captured_at": "2027-01-01T01:15:15+08:00",
+                "source": "tipsme",
+                "metric": "win_inv",
+                "value": 45000.0,
+                "text": "獨贏隔夜41.2K+4h 3.8K(45.0K)；位置隔夜25.0K+4h 1.2K(26.2K)；標記:優"
+              }
+            ]
+          },
+          "13": {
+            "no": 13,
+            "scratched": false,
+            "first_win": 3.3,
+            "prev_win": null,
+            "latest_win": 3.3,
+            "latest_place": 1.5,
+            "market_prob_first": 0.2479,
+            "market_prob_latest": 0.2479,
+            "odds_chg_vs_first": null,
+            "odds_chg_vs_prev": null,
+            "min_win_seen": 3.3,
+            "max_drop_pct": null,
+            "delta_share_vs_first": null,
+            "delta_share_vs_prev": null,
+            "est_bet_delta_share": null,
+            "signals": [
+              "無走勢"
+            ],
+            "flow_score": null,
+            "moneyflow_notes": [
+              {
+                "captured_at": "2027-01-01T01:15:15+08:00",
+                "source": "tipsme",
+                "metric": "win_inv",
+                "value": 51600.0,
+                "text": "獨贏隔夜47.9K+4h 3.7K(51.6K)；位置隔夜31.7K+4h 1.9K(33.6K)；標記:皇"
+              }
+            ]
+          },
+          "14": {
+            "no": 14,
+            "scratched": false,
+            "first_win": 53.0,
+            "prev_win": null,
+            "latest_win": 53.0,
+            "latest_place": 9.8,
+            "market_prob_first": 0.0154,
+            "market_prob_latest": 0.0154,
+            "odds_chg_vs_first": null,
+            "odds_chg_vs_prev": null,
+            "min_win_seen": 53.0,
+            "max_drop_pct": null,
+            "delta_share_vs_first": null,
+            "delta_share_vs_prev": null,
+            "est_bet_delta_share": null,
+            "signals": [
+              "無走勢"
+            ],
+            "flow_score": null,
+            "moneyflow_notes": [
+              {
+                "captured_at": "2027-01-01T01:15:15+08:00",
+                "source": "tipsme",
+                "metric": "win_inv",
+                "value": 26800.0,
+                "text": "獨贏隔夜24.9K+4h 1.9K(26.8K)；位置隔夜21.1K+4h 1.0K(22.1K)；標記:皇"
+              }
+            ]
+          }
+        }
+      },
+      "model": null,
+      "top_pick": null,
+      "has_report": false,
+      "report_md": null,
+      "checkpoints": [
+        {
+          "label": "T-30m",
+          "time": "14:30"
+        },
+        {
+          "label": "T-15m",
+          "time": "14:45"
+        },
+        {
+          "label": "T-5m",
+          "time": "14:55"
+        }
+      ]
+    },
+    {
+      "race_key": "20270101_ST_R7",
+      "race_date": "2027-01-01",
+      "venue": "ST",
+      "venue_zh": "沙田",
+      "race_no": 7,
+      "name": "彩園讓賽",
+      "post_time": "15:35",
+      "surface": "草地",
+      "course": "B+2",
+      "distance_m": 1400,
+      "going": "好地",
+      "class": "第四班",
+      "rating_band": "60-40",
+      "prize": "$1,170,000",
+      "runners": [
+        {
+          "race_key": "20270101_ST_R7",
+          "no": 1,
+          "name": "愛馬心",
+          "brand": "L220",
+          "draw": 8,
+          "weight_lb": 134,
+          "jockey": "周俊樂",
+          "jockey_allowance": -2,
+          "trainer": "鄭俊偉",
+          "rating": 58,
+          "rating_delta": 0,
+          "declared_wt": 1039,
+          "declared_wt_delta": 8,
+          "last6": "4/12/1/3/9/10",
+          "best_time": "1.21.32",
+          "age": 4,
+          "days_since_last": 19,
+          "gear": null,
+          "raw_json": "{\"no\": 1, \"name\": \"愛馬心\", \"brand\": \"L220\", \"draw\": 8, \"weight_lb\": 134, \"jockey\": \"周俊樂\", \"jockey_allowance\": -2, \"trainer\": \"鄭俊偉\", \"rating\": 58, \"rating_delta\": 0, \"declared_wt\": 1039, \"declared_wt_delta\": 8, \"last6\": \"4/12/1/3/9/10\", \"best_time\": \"1.21.32\", \"age\": 4, \"days_since_last\": 19, \"gear\": null}"
+        },
+        {
+          "race_key": "20270101_ST_R7",
+          "no": 2,
+          "name": "超拍檔",
+          "brand": "K484",
+          "draw": 6,
+          "weight_lb": 132,
+          "jockey": "楊明綸",
+          "jockey_allowance": 0,
+          "trainer": "呂健威",
+          "rating": 56,
+          "rating_delta": 0,
+          "declared_wt": 1247,
+          "declared_wt_delta": 11,
+          "last6": "13/2/3/13/12/12",
+          "best_time": "1.21.96",
+          "age": 4,
+          "days_since_last": 48,
+          "gear": "V",
+          "raw_json": "{\"no\": 2, \"name\": \"超拍檔\", \"brand\": \"K484\", \"draw\": 6, \"weight_lb\": 132, \"jockey\": \"楊明綸\", \"jockey_allowance\": 0, \"trainer\": \"呂健威\", \"rating\": 56, \"rating_delta\": 0, \"declared_wt\": 1247, \"declared_wt_delta\": 11, \"last6\": \"13/2/3/13/12/12\", \"best_time\": \"1.21.96\", \"age\": 4, \"days_since_last\": 48, \"gear\": \"V\"}"
+        },
+        {
+          "race_key": "20270101_ST_R7",
+          "no": 3,
+          "name": "熱氣球",
+          "brand": "K144",
+          "draw": 4,
+          "weight_lb": 132,
+          "jockey": "奧爾民",
+          "jockey_allowance": 0,
+          "trainer": "韋達",
+          "rating": 56,
+          "rating_delta": 0,
+          "declared_wt": 1173,
+          "declared_wt_delta": 8,
+          "last6": "3/1/2/5/4/10",
+          "best_time": "1.21.76",
+          "age": 5,
+          "days_since_last": 19,
+          "gear": "XB",
+          "raw_json": "{\"no\": 3, \"name\": \"熱氣球\", \"brand\": \"K144\", \"draw\": 4, \"weight_lb\": 132, \"jockey\": \"奧爾民\", \"jockey_allowance\": 0, \"trainer\": \"韋達\", \"rating\": 56, \"rating_delta\": 0, \"declared_wt\": 1173, \"declared_wt_delta\": 8, \"last6\": \"3/1/2/5/4/10\", \"best_time\": \"1.21.76\", \"age\": 5, \"days_since_last\": 19, \"gear\": \"XB\"}"
+        },
+        {
+          "race_key": "20270101_ST_R7",
+          "no": 4,
+          "name": "天然數字",
+          "brand": "L166",
+          "draw": 11,
+          "weight_lb": 132,
+          "jockey": "蔡明紹",
+          "jockey_allowance": 0,
+          "trainer": "徐雨石",
+          "rating": 56,
+          "rating_delta": -2,
+          "declared_wt": 1128,
+          "declared_wt_delta": 1,
+          "last6": "6/9/10/5/6/13",
+          "best_time": "1.21.45",
+          "age": 5,
+          "days_since_last": 19,
+          "gear": "B",
+          "raw_json": "{\"no\": 4, \"name\": \"天然數字\", \"brand\": \"L166\", \"draw\": 11, \"weight_lb\": 132, \"jockey\": \"蔡明紹\", \"jockey_allowance\": 0, \"trainer\": \"徐雨石\", \"rating\": 56, \"rating_delta\": -2, \"declared_wt\": 1128, \"declared_wt_delta\": 1, \"last6\": \"6/9/10/5/6/13\", \"best_time\": \"1.21.45\", \"age\": 5, \"days_since_last\": 19, \"gear\": \"B\"}"
+        },
+        {
+          "race_key": "20270101_ST_R7",
+          "no": 5,
+          "name": "太子",
+          "brand": "K362",
+          "draw": 12,
+          "weight_lb": 132,
+          "jockey": "梁家俊",
+          "jockey_allowance": 0,
+          "trainer": "伍鵬志",
+          "rating": 56,
+          "rating_delta": 0,
+          "declared_wt": 1082,
+          "declared_wt_delta": -3,
+          "last6": "2/9/5/7/12/4",
+          "best_time": "1.22.53",
+          "age": 5,
+          "days_since_last": 19,
+          "gear": "B",
+          "raw_json": "{\"no\": 5, \"name\": \"太子\", \"brand\": \"K362\", \"draw\": 12, \"weight_lb\": 132, \"jockey\": \"梁家俊\", \"jockey_allowance\": 0, \"trainer\": \"伍鵬志\", \"rating\": 56, \"rating_delta\": 0, \"declared_wt\": 1082, \"declared_wt_delta\": -3, \"last6\": \"2/9/5/7/12/4\", \"best_time\": \"1.22.53\", \"age\": 5, \"days_since_last\": 19, \"gear\": \"B\"}"
+        },
+        {
+          "race_key": "20270101_ST_R7",
+          "no": 6,
+          "name": "同心同夢",
+          "brand": "L215",
+          "draw": 13,
+          "weight_lb": 131,
+          "jockey": "艾道拿",
+          "jockey_allowance": 0,
+          "trainer": "甘敏斯",
+          "rating": 55,
+          "rating_delta": -2,
+          "declared_wt": 1219,
+          "declared_wt_delta": 21,
+          "last6": "13/5/3/10/11/6",
+          "best_time": "1.22.21",
+          "age": 5,
+          "days_since_last": 48,
+          "gear": "B",
+          "raw_json": "{\"no\": 6, \"name\": \"同心同夢\", \"brand\": \"L215\", \"draw\": 13, \"weight_lb\": 131, \"jockey\": \"艾道拿\", \"jockey_allowance\": 0, \"trainer\": \"甘敏斯\", \"rating\": 55, \"rating_delta\": -2, \"declared_wt\": 1219, \"declared_wt_delta\": 21, \"last6\": \"13/5/3/10/11/6\", \"best_time\": \"1.22.21\", \"age\": 5, \"days_since_last\": 48, \"gear\": \"B\"}"
+        },
+        {
+          "race_key": "20270101_ST_R7",
+          "no": 7,
+          "name": "貴族精英",
+          "brand": "L453",
+          "draw": 9,
+          "weight_lb": 128,
+          "jockey": "巴度",
+          "jockey_allowance": 0,
+          "trainer": "羅富全",
+          "rating": 52,
+          "rating_delta": 0,
+          "declared_wt": 1235,
+          "declared_wt_delta": 6,
+          "last6": "7",
+          "best_time": "1.23.11",
+          "age": 4,
+          "days_since_last": 26,
+          "gear": null,
+          "raw_json": "{\"no\": 7, \"name\": \"貴族精英\", \"brand\": \"L453\", \"draw\": 9, \"weight_lb\": 128, \"jockey\": \"巴度\", \"jockey_allowance\": 0, \"trainer\": \"羅富全\", \"rating\": 52, \"rating_delta\": 0, \"declared_wt\": 1235, \"declared_wt_delta\": 6, \"last6\": \"7\", \"best_time\": \"1.23.11\", \"age\": 4, \"days_since_last\": 26, \"gear\": null}"
+        },
+        {
+          "race_key": "20270101_ST_R7",
+          "no": 8,
+          "name": "赤雲武士",
+          "brand": "L502",
+          "draw": 3,
+          "weight_lb": 127,
+          "jockey": "艾兆禮",
+          "jockey_allowance": 0,
+          "trainer": "廖康銘",
+          "rating": 51,
+          "rating_delta": -1,
+          "declared_wt": 1159,
+          "declared_wt_delta": -9,
+          "last6": "7/3",
+          "best_time": "1.23.41",
+          "age": 4,
+          "days_since_last": 19,
+          "gear": "H-",
+          "raw_json": "{\"no\": 8, \"name\": \"赤雲武士\", \"brand\": \"L502\", \"draw\": 3, \"weight_lb\": 127, \"jockey\": \"艾兆禮\", \"jockey_allowance\": 0, \"trainer\": \"廖康銘\", \"rating\": 51, \"rating_delta\": -1, \"declared_wt\": 1159, \"declared_wt_delta\": -9, \"last6\": \"7/3\", \"best_time\": \"1.23.41\", \"age\": 4, \"days_since_last\": 19, \"gear\": \"H-\"}"
+        },
+        {
+          "race_key": "20270101_ST_R7",
+          "no": 9,
+          "name": "彩虹七色",
+          "brand": "K145",
+          "draw": 10,
+          "weight_lb": 127,
+          "jockey": "班德禮",
+          "jockey_allowance": 0,
+          "trainer": "蘇偉賢",
+          "rating": 51,
+          "rating_delta": -2,
+          "declared_wt": 1073,
+          "declared_wt_delta": 15,
+          "last6": "10/10/8/-/4/2",
+          "best_time": "1.22.20",
+          "age": 5,
+          "days_since_last": 79,
+          "gear": "B/TT",
+          "raw_json": "{\"no\": 9, \"name\": \"彩虹七色\", \"brand\": \"K145\", \"draw\": 10, \"weight_lb\": 127, \"jockey\": \"班德禮\", \"jockey_allowance\": 0, \"trainer\": \"蘇偉賢\", \"rating\": 51, \"rating_delta\": -2, \"declared_wt\": 1073, \"declared_wt_delta\": 15, \"last6\": \"10/10/8/-/4/2\", \"best_time\": \"1.22.20\", \"age\": 5, \"days_since_last\": 79, \"gear\": \"B/TT\"}"
+        },
+        {
+          "race_key": "20270101_ST_R7",
+          "no": 10,
+          "name": "開心瑰寶",
+          "brand": "L027",
+          "draw": 2,
+          "weight_lb": 127,
+          "jockey": "鍾易禮",
+          "jockey_allowance": -2,
+          "trainer": "告東尼",
+          "rating": 51,
+          "rating_delta": -3,
+          "declared_wt": 1075,
+          "declared_wt_delta": 0,
+          "last6": "12/11/13/10/11/11",
+          "best_time": "1.22.53",
+          "age": 5,
+          "days_since_last": 30,
+          "gear": "CP1/TT",
+          "raw_json": "{\"no\": 10, \"name\": \"開心瑰寶\", \"brand\": \"L027\", \"draw\": 2, \"weight_lb\": 127, \"jockey\": \"鍾易禮\", \"jockey_allowance\": -2, \"trainer\": \"告東尼\", \"rating\": 51, \"rating_delta\": -3, \"declared_wt\": 1075, \"declared_wt_delta\": 0, \"last6\": \"12/11/13/10/11/11\", \"best_time\": \"1.22.53\", \"age\": 5, \"days_since_last\": 30, \"gear\": \"CP1/TT\"}"
+        },
+        {
+          "race_key": "20270101_ST_R7",
+          "no": 11,
+          "name": "潮流勇駒",
+          "brand": "L209",
+          "draw": 1,
+          "weight_lb": 124,
+          "jockey": "黎應揚",
+          "jockey_allowance": 0,
+          "trainer": "黎昭昇",
+          "rating": 48,
+          "rating_delta": 0,
+          "declared_wt": 1155,
+          "declared_wt_delta": -4,
+          "last6": "11/2/7/6/2/8",
+          "best_time": "1.21.97",
+          "age": 4,
+          "days_since_last": 26,
+          "gear": "B/XB",
+          "raw_json": "{\"no\": 11, \"name\": \"潮流勇駒\", \"brand\": \"L209\", \"draw\": 1, \"weight_lb\": 124, \"jockey\": \"黎應揚\", \"jockey_allowance\": 0, \"trainer\": \"黎昭昇\", \"rating\": 48, \"rating_delta\": 0, \"declared_wt\": 1155, \"declared_wt_delta\": -4, \"last6\": \"11/2/7/6/2/8\", \"best_time\": \"1.21.97\", \"age\": 4, \"days_since_last\": 26, \"gear\": \"B/XB\"}"
+        },
+        {
+          "race_key": "20270101_ST_R7",
+          "no": 12,
+          "name": "好運年",
+          "brand": "K443",
+          "draw": 14,
+          "weight_lb": 122,
+          "jockey": "潘頓",
+          "jockey_allowance": 0,
+          "trainer": "葉楚航",
+          "rating": 46,
+          "rating_delta": 0,
+          "declared_wt": 1095,
+          "declared_wt_delta": 11,
+          "last6": "4/2/9/6/2/4",
+          "best_time": "1.22.18",
+          "age": 5,
+          "days_since_last": 26,
+          "gear": null,
+          "raw_json": "{\"no\": 12, \"name\": \"好運年\", \"brand\": \"K443\", \"draw\": 14, \"weight_lb\": 122, \"jockey\": \"潘頓\", \"jockey_allowance\": 0, \"trainer\": \"葉楚航\", \"rating\": 46, \"rating_delta\": 0, \"declared_wt\": 1095, \"declared_wt_delta\": 11, \"last6\": \"4/2/9/6/2/4\", \"best_time\": \"1.22.18\", \"age\": 5, \"days_since_last\": 26, \"gear\": null}"
+        },
+        {
+          "race_key": "20270101_ST_R7",
+          "no": 13,
+          "name": "開心孖寶",
+          "brand": "K475",
+          "draw": 5,
+          "weight_lb": 121,
+          "jockey": "何澤堯",
+          "jockey_allowance": 0,
+          "trainer": "桂福特",
+          "rating": 45,
+          "rating_delta": -2,
+          "declared_wt": 1121,
+          "declared_wt_delta": 1,
+          "last6": "9/10/8/10/3/8",
+          "best_time": null,
+          "age": 5,
+          "days_since_last": 19,
+          "gear": "XB/B2",
+          "raw_json": "{\"no\": 13, \"name\": \"開心孖寶\", \"brand\": \"K475\", \"draw\": 5, \"weight_lb\": 121, \"jockey\": \"何澤堯\", \"jockey_allowance\": 0, \"trainer\": \"桂福特\", \"rating\": 45, \"rating_delta\": -2, \"declared_wt\": 1121, \"declared_wt_delta\": 1, \"last6\": \"9/10/8/10/3/8\", \"best_time\": null, \"age\": 5, \"days_since_last\": 19, \"gear\": \"XB/B2\"}"
+        },
+        {
+          "race_key": "20270101_ST_R7",
+          "no": 14,
+          "name": "傳承精神",
+          "brand": "L156",
+          "draw": 7,
+          "weight_lb": 120,
+          "jockey": "田泰安",
+          "jockey_allowance": 0,
+          "trainer": "姚本輝",
+          "rating": 44,
+          "rating_delta": -2,
+          "declared_wt": 1140,
+          "declared_wt_delta": -3,
+          "last6": "6/5/8/11/8",
+          "best_time": null,
+          "age": 4,
+          "days_since_last": 26,
+          "gear": "B/XB",
+          "raw_json": "{\"no\": 14, \"name\": \"傳承精神\", \"brand\": \"L156\", \"draw\": 7, \"weight_lb\": 120, \"jockey\": \"田泰安\", \"jockey_allowance\": 0, \"trainer\": \"姚本輝\", \"rating\": 44, \"rating_delta\": -2, \"declared_wt\": 1140, \"declared_wt_delta\": -3, \"last6\": \"6/5/8/11/8\", \"best_time\": null, \"age\": 4, \"days_since_last\": 26, \"gear\": \"B/XB\"}"
+        }
+      ],
+      "snapshot_count": 1,
+      "odds_snapshot_count": 1,
+      "has_trend": false,
+      "flow_status": "單一快照（無走勢）",
+      "latest_captured_at": "2027-01-01T01:15:15+08:00",
+      "latest_minutes_to_post": 859.75,
+      "latest_pool_win": 511878.0,
+      "latest_pool_pla": 355119.0,
+      "flow": {
+        "snapshot_count": 1,
+        "odds_snapshot_count": 1,
+        "has_trend": false,
+        "has_frozen_data": false,
+        "status": "單一快照（無走勢）",
+        "first_captured_at": "2027-01-01T01:15:15+08:00",
+        "latest_captured_at": "2027-01-01T01:15:15+08:00",
+        "latest_minutes_to_post": 859.75,
+        "latest_pool_win": 511878.0,
+        "latest_pool_pla": 355119.0,
+        "horses": {
+          "1": {
+            "no": 1,
+            "scratched": false,
+            "first_win": 17.0,
+            "prev_win": null,
+            "latest_win": 17.0,
+            "latest_place": 5.7,
+            "market_prob_first": 0.0478,
+            "market_prob_latest": 0.0478,
+            "odds_chg_vs_first": null,
+            "odds_chg_vs_prev": null,
+            "min_win_seen": 17.0,
+            "max_drop_pct": null,
+            "delta_share_vs_first": null,
+            "delta_share_vs_prev": null,
+            "est_bet_delta_share": null,
+            "signals": [
+              "無走勢"
+            ],
+            "flow_score": null,
+            "moneyflow_notes": [
+              {
+                "captured_at": "2027-01-01T01:15:15+08:00",
+                "source": "tipsme",
+                "metric": "win_inv",
+                "value": 36700.0,
+                "text": "獨贏隔夜33.0K+4h 3.7K(36.7K)；位置隔夜20.7K+4h 3.0K(23.7K)；標記:優"
+              }
+            ]
+          },
+          "2": {
+            "no": 2,
+            "scratched": false,
+            "first_win": 15.0,
+            "prev_win": null,
+            "latest_win": 15.0,
+            "latest_place": 4.4,
+            "market_prob_first": 0.0542,
+            "market_prob_latest": 0.0542,
+            "odds_chg_vs_first": null,
+            "odds_chg_vs_prev": null,
+            "min_win_seen": 15.0,
+            "max_drop_pct": null,
+            "delta_share_vs_first": null,
+            "delta_share_vs_prev": null,
+            "est_bet_delta_share": null,
+            "signals": [
+              "無走勢"
+            ],
+            "flow_score": null,
+            "moneyflow_notes": [
+              {
+                "captured_at": "2027-01-01T01:15:15+08:00",
+                "source": "tipsme",
+                "metric": "win_inv",
+                "value": 41700.0,
+                "text": "獨贏隔夜37.4K+4h 4.3K(41.7K)；位置隔夜23.6K+4h 3.4K(27.0K)；標記:優"
+              }
+            ]
+          },
+          "3": {
+            "no": 3,
+            "scratched": false,
+            "first_win": 4.1,
+            "prev_win": null,
+            "latest_win": 4.1,
+            "latest_place": 1.4,
+            "market_prob_first": 0.1983,
+            "market_prob_latest": 0.1983,
+            "odds_chg_vs_first": null,
+            "odds_chg_vs_prev": null,
+            "min_win_seen": 4.1,
+            "max_drop_pct": null,
+            "delta_share_vs_first": null,
+            "delta_share_vs_prev": null,
+            "est_bet_delta_share": null,
+            "signals": [
+              "無走勢"
+            ],
+            "flow_score": null,
+            "moneyflow_notes": [
+              {
+                "captured_at": "2027-01-01T01:15:15+08:00",
+                "source": "tipsme",
+                "metric": "win_inv",
+                "value": 42000.0,
+                "text": "獨贏隔夜38.7K+4h 3.3K(42.0K)；位置隔夜25.4K+4h 3.5K(28.9K)；標記:優"
+              }
+            ]
+          },
+          "4": {
+            "no": 4,
+            "scratched": false,
+            "first_win": 15.0,
+            "prev_win": null,
+            "latest_win": 15.0,
+            "latest_place": 4.9,
+            "market_prob_first": 0.0542,
+            "market_prob_latest": 0.0542,
+            "odds_chg_vs_first": null,
+            "odds_chg_vs_prev": null,
+            "min_win_seen": 15.0,
+            "max_drop_pct": null,
+            "delta_share_vs_first": null,
+            "delta_share_vs_prev": null,
+            "est_bet_delta_share": null,
+            "signals": [
+              "無走勢"
+            ],
+            "flow_score": null,
+            "moneyflow_notes": [
+              {
+                "captured_at": "2027-01-01T01:15:15+08:00",
+                "source": "tipsme",
+                "metric": "win_inv",
+                "value": 36900.0,
+                "text": "獨贏隔夜33.6K+4h 3.3K(36.9K)；位置隔夜22.7K+4h 3.6K(26.3K)；標記:優"
+              }
+            ]
+          },
+          "5": {
+            "no": 5,
+            "scratched": false,
+            "first_win": 7.2,
+            "prev_win": null,
+            "latest_win": 7.2,
+            "latest_place": 3.2,
+            "market_prob_first": 0.1129,
+            "market_prob_latest": 0.1129,
+            "odds_chg_vs_first": null,
+            "odds_chg_vs_prev": null,
+            "min_win_seen": 7.2,
+            "max_drop_pct": null,
+            "delta_share_vs_first": null,
+            "delta_share_vs_prev": null,
+            "est_bet_delta_share": null,
+            "signals": [
+              "無走勢"
+            ],
+            "flow_score": null,
+            "moneyflow_notes": [
+              {
+                "captured_at": "2027-01-01T01:15:15+08:00",
+                "source": "tipsme",
+                "metric": "win_inv",
+                "value": 42300.0,
+                "text": "獨贏隔夜39.3K+4h 3.0K(42.3K)；位置隔夜25.2K+4h 3.0K(28.2K)；標記:皇"
+              }
+            ]
+          },
+          "6": {
+            "no": 6,
+            "scratched": false,
+            "first_win": 25.0,
+            "prev_win": null,
+            "latest_win": 25.0,
+            "latest_place": 6.7,
+            "market_prob_first": 0.0325,
+            "market_prob_latest": 0.0325,
+            "odds_chg_vs_first": null,
+            "odds_chg_vs_prev": null,
+            "min_win_seen": 25.0,
+            "max_drop_pct": null,
+            "delta_share_vs_first": null,
+            "delta_share_vs_prev": null,
+            "est_bet_delta_share": null,
+            "signals": [
+              "無走勢"
+            ],
+            "flow_score": null,
+            "moneyflow_notes": [
+              {
+                "captured_at": "2027-01-01T01:15:15+08:00",
+                "source": "tipsme",
+                "metric": "win_inv",
+                "value": 32000.0,
+                "text": "獨贏隔夜29.1K+4h 2.9K(32.0K)；位置隔夜18.5K+4h 2.2K(20.7K)；標記:優"
+              }
+            ]
+          },
+          "7": {
+            "no": 7,
+            "scratched": false,
+            "first_win": 14.0,
+            "prev_win": null,
+            "latest_win": 14.0,
+            "latest_place": 4.0,
+            "market_prob_first": 0.0581,
+            "market_prob_latest": 0.0581,
+            "odds_chg_vs_first": null,
+            "odds_chg_vs_prev": null,
+            "min_win_seen": 14.0,
+            "max_drop_pct": null,
+            "delta_share_vs_first": null,
+            "delta_share_vs_prev": null,
+            "est_bet_delta_share": null,
+            "signals": [
+              "無走勢"
+            ],
+            "flow_score": null,
+            "moneyflow_notes": [
+              {
+                "captured_at": "2027-01-01T01:15:15+08:00",
+                "source": "tipsme",
+                "metric": "win_inv",
+                "value": 40800.0,
+                "text": "獨贏隔夜38.3K+4h 2.5K(40.8K)；位置隔夜25.7K+4h 4.7K(30.4K)；標記:優"
+              }
+            ]
+          },
+          "8": {
+            "no": 8,
+            "scratched": false,
+            "first_win": 15.0,
+            "prev_win": null,
+            "latest_win": 15.0,
+            "latest_place": 5.1,
+            "market_prob_first": 0.0542,
+            "market_prob_latest": 0.0542,
+            "odds_chg_vs_first": null,
+            "odds_chg_vs_prev": null,
+            "min_win_seen": 15.0,
+            "max_drop_pct": null,
+            "delta_share_vs_first": null,
+            "delta_share_vs_prev": null,
+            "est_bet_delta_share": null,
+            "signals": [
+              "無走勢"
+            ],
+            "flow_score": null,
+            "moneyflow_notes": [
+              {
+                "captured_at": "2027-01-01T01:15:15+08:00",
+                "source": "tipsme",
+                "metric": "win_inv",
+                "value": 43000.0,
+                "text": "獨贏隔夜38.7K+4h 4.3K(43.0K)；位置隔夜26.9K+4h 4.3K(31.2K)；標記:優"
+              }
+            ]
+          },
+          "9": {
+            "no": 9,
+            "scratched": false,
+            "first_win": 47.0,
+            "prev_win": null,
+            "latest_win": 47.0,
+            "latest_place": 12.0,
+            "market_prob_first": 0.0173,
+            "market_prob_latest": 0.0173,
+            "odds_chg_vs_first": null,
+            "odds_chg_vs_prev": null,
+            "min_win_seen": 47.0,
+            "max_drop_pct": null,
+            "delta_share_vs_first": null,
+            "delta_share_vs_prev": null,
+            "est_bet_delta_share": null,
+            "signals": [
+              "無走勢"
+            ],
+            "flow_score": null,
+            "moneyflow_notes": [
+              {
+                "captured_at": "2027-01-01T01:15:15+08:00",
+                "source": "tipsme",
+                "metric": "win_inv",
+                "value": 24200.0,
+                "text": "獨贏隔夜23.0K+4h 1.2K(24.2K)；位置隔夜11.3K+4h 0.6K(11.9K)；標記:優"
+              }
+            ]
+          },
+          "10": {
+            "no": 10,
+            "scratched": false,
+            "first_win": 53.0,
+            "prev_win": null,
+            "latest_win": 53.0,
+            "latest_place": 12.0,
+            "market_prob_first": 0.0153,
+            "market_prob_latest": 0.0153,
+            "odds_chg_vs_first": null,
+            "odds_chg_vs_prev": null,
+            "min_win_seen": 53.0,
+            "max_drop_pct": null,
+            "delta_share_vs_first": null,
+            "delta_share_vs_prev": null,
+            "est_bet_delta_share": null,
+            "signals": [
+              "無走勢"
+            ],
+            "flow_score": null,
+            "moneyflow_notes": [
+              {
+                "captured_at": "2027-01-01T01:15:15+08:00",
+                "source": "tipsme",
+                "metric": "win_inv",
+                "value": 21200.0,
+                "text": "獨贏隔夜20.1K+4h 1.1K(21.2K)；位置隔夜15.3K+4h 2.3K(17.6K)；標記:優"
+              }
+            ]
+          },
+          "11": {
+            "no": 11,
+            "scratched": false,
+            "first_win": 9.1,
+            "prev_win": null,
+            "latest_win": 9.1,
+            "latest_place": 3.1,
+            "market_prob_first": 0.0893,
+            "market_prob_latest": 0.0893,
+            "odds_chg_vs_first": null,
+            "odds_chg_vs_prev": null,
+            "min_win_seen": 9.1,
+            "max_drop_pct": null,
+            "delta_share_vs_first": null,
+            "delta_share_vs_prev": null,
+            "est_bet_delta_share": null,
+            "signals": [
+              "無走勢"
+            ],
+            "flow_score": null,
+            "moneyflow_notes": [
+              {
+                "captured_at": "2027-01-01T01:15:15+08:00",
+                "source": "tipsme",
+                "metric": "win_inv",
+                "value": 42700.0,
+                "text": "獨贏隔夜39.5K+4h 3.2K(42.7K)；位置隔夜25.0K+4h 3.4K(28.4K)；標記:優"
+              }
+            ]
+          },
+          "12": {
+            "no": 12,
+            "scratched": false,
+            "first_win": 4.7,
+            "prev_win": null,
+            "latest_win": 4.7,
+            "latest_place": 2.3,
+            "market_prob_first": 0.173,
+            "market_prob_latest": 0.173,
+            "odds_chg_vs_first": null,
+            "odds_chg_vs_prev": null,
+            "min_win_seen": 4.7,
+            "max_drop_pct": null,
+            "delta_share_vs_first": null,
+            "delta_share_vs_prev": null,
+            "est_bet_delta_share": null,
+            "signals": [
+              "無走勢"
+            ],
+            "flow_score": null,
+            "moneyflow_notes": [
+              {
+                "captured_at": "2027-01-01T01:15:15+08:00",
+                "source": "tipsme",
+                "metric": "win_inv",
+                "value": 41800.0,
+                "text": "獨贏隔夜38.4K+4h 3.4K(41.8K)；位置隔夜25.4K+4h 3.5K(28.9K)；標記:皇"
+              }
+            ]
+          },
+          "13": {
+            "no": 13,
+            "scratched": false,
+            "first_win": 43.0,
+            "prev_win": null,
+            "latest_win": 43.0,
+            "latest_place": 8.5,
+            "market_prob_first": 0.0189,
+            "market_prob_latest": 0.0189,
+            "odds_chg_vs_first": null,
+            "odds_chg_vs_prev": null,
+            "min_win_seen": 43.0,
+            "max_drop_pct": null,
+            "delta_share_vs_first": null,
+            "delta_share_vs_prev": null,
+            "est_bet_delta_share": null,
+            "signals": [
+              "無走勢"
+            ],
+            "flow_score": null,
+            "moneyflow_notes": [
+              {
+                "captured_at": "2027-01-01T01:15:15+08:00",
+                "source": "tipsme",
+                "metric": "win_inv",
+                "value": 22000.0,
+                "text": "獨贏隔夜20.7K+4h 1.3K(22.0K)；位置隔夜12.6K+4h 3.3K(15.9K)；標記:優"
+              }
+            ]
+          },
+          "14": {
+            "no": 14,
+            "scratched": false,
+            "first_win": 11.0,
+            "prev_win": null,
+            "latest_win": 11.0,
+            "latest_place": 2.6,
+            "market_prob_first": 0.0739,
+            "market_prob_latest": 0.0739,
+            "odds_chg_vs_first": null,
+            "odds_chg_vs_prev": null,
+            "min_win_seen": 11.0,
+            "max_drop_pct": null,
+            "delta_share_vs_first": null,
+            "delta_share_vs_prev": null,
+            "est_bet_delta_share": null,
+            "signals": [
+              "無走勢"
+            ],
+            "flow_score": null,
+            "moneyflow_notes": [
+              {
+                "captured_at": "2027-01-01T01:15:15+08:00",
+                "source": "tipsme",
+                "metric": "win_inv",
+                "value": 40100.0,
+                "text": "獨贏隔夜36.7K+4h 3.4K(40.1K)；位置隔夜26.2K+4h 4.5K(30.7K)；標記:優"
+              }
+            ]
+          }
+        }
+      },
+      "model": null,
+      "top_pick": null,
+      "has_report": false,
+      "report_md": null,
+      "checkpoints": [
+        {
+          "label": "T-30m",
+          "time": "15:05"
+        },
+        {
+          "label": "T-15m",
+          "time": "15:20"
+        },
+        {
+          "label": "T-5m",
+          "time": "15:30"
+        }
+      ]
+    },
+    {
+      "race_key": "20270101_ST_R8",
+      "race_date": "2027-01-01",
+      "venue": "ST",
+      "venue_zh": "沙田",
+      "race_no": 8,
+      "name": "華商會挑戰盃（讓賽）",
+      "post_time": "16:05",
+      "surface": "草地",
+      "course": "B+2",
+      "distance_m": 1400,
+      "going": "好地",
+      "class": "三級賽",
+      "rating_band": null,
+      "prize": "$4,200,000",
+      "runners": [
+        {
+          "race_key": "20270101_ST_R8",
+          "no": 1,
+          "name": "翠紅",
+          "brand": "K173",
+          "draw": 7,
+          "weight_lb": 135,
+          "jockey": "艾兆禮",
+          "jockey_allowance": 0,
+          "trainer": "廖康銘",
+          "rating": 110,
+          "rating_delta": 3,
+          "declared_wt": 1087,
+          "declared_wt_delta": -9,
+          "last6": "3/3/3/5/1/6",
+          "best_time": "1.20.94",
+          "age": 5,
+          "days_since_last": 19,
+          "gear": "B",
+          "raw_json": "{\"no\": 1, \"name\": \"翠紅\", \"brand\": \"K173\", \"draw\": 7, \"weight_lb\": 135, \"jockey\": \"艾兆禮\", \"jockey_allowance\": 0, \"trainer\": \"廖康銘\", \"rating\": 110, \"rating_delta\": 3, \"declared_wt\": 1087, \"declared_wt_delta\": -9, \"last6\": \"3/3/3/5/1/6\", \"best_time\": \"1.20.94\", \"age\": 5, \"days_since_last\": 19, \"gear\": \"B\"}"
+        },
+        {
+          "race_key": "20270101_ST_R8",
+          "no": 2,
+          "name": "手機錶霸",
+          "brand": "H485",
+          "draw": 3,
+          "weight_lb": 134,
+          "jockey": "黎應揚",
+          "jockey_allowance": 0,
+          "trainer": "呂健威",
+          "rating": 109,
+          "rating_delta": 0,
+          "declared_wt": 1225,
+          "declared_wt_delta": -6,
+          "last6": "7/2/7/10/10/5",
+          "best_time": "1.20.69",
+          "age": 7,
+          "days_since_last": 40,
+          "gear": "XB",
+          "raw_json": "{\"no\": 2, \"name\": \"手機錶霸\", \"brand\": \"H485\", \"draw\": 3, \"weight_lb\": 134, \"jockey\": \"黎應揚\", \"jockey_allowance\": 0, \"trainer\": \"呂健威\", \"rating\": 109, \"rating_delta\": 0, \"declared_wt\": 1225, \"declared_wt_delta\": -6, \"last6\": \"7/2/7/10/10/5\", \"best_time\": \"1.20.69\", \"age\": 7, \"days_since_last\": 40, \"gear\": \"XB\"}"
+        },
+        {
+          "race_key": "20270101_ST_R8",
+          "no": 3,
+          "name": "首飾天空",
+          "brand": "K032",
+          "draw": 2,
+          "weight_lb": 128,
+          "jockey": "奧爾民",
+          "jockey_allowance": 0,
+          "trainer": "蔡約翰",
+          "rating": 103,
+          "rating_delta": 0,
+          "declared_wt": 1153,
+          "declared_wt_delta": 16,
+          "last6": "11/4/1/4/1/1",
+          "best_time": "1.20.60",
+          "age": 5,
+          "days_since_last": 54,
+          "gear": null,
+          "raw_json": "{\"no\": 3, \"name\": \"首飾天空\", \"brand\": \"K032\", \"draw\": 2, \"weight_lb\": 128, \"jockey\": \"奧爾民\", \"jockey_allowance\": 0, \"trainer\": \"蔡約翰\", \"rating\": 103, \"rating_delta\": 0, \"declared_wt\": 1153, \"declared_wt_delta\": 16, \"last6\": \"11/4/1/4/1/1\", \"best_time\": \"1.20.60\", \"age\": 5, \"days_since_last\": 54, \"gear\": null}"
+        },
+        {
+          "race_key": "20270101_ST_R8",
+          "no": 4,
+          "name": "好友心得",
+          "brand": "H303",
+          "draw": 6,
+          "weight_lb": 123,
+          "jockey": "田泰安",
+          "jockey_allowance": 0,
+          "trainer": "大衛希斯",
+          "rating": 98,
+          "rating_delta": 2,
+          "declared_wt": 1218,
+          "declared_wt_delta": 7,
+          "last6": "2/11/8/7/4/7",
+          "best_time": "1.20.72",
+          "age": 8,
+          "days_since_last": 19,
+          "gear": "H/TT",
+          "raw_json": "{\"no\": 4, \"name\": \"好友心得\", \"brand\": \"H303\", \"draw\": 6, \"weight_lb\": 123, \"jockey\": \"田泰安\", \"jockey_allowance\": 0, \"trainer\": \"大衛希斯\", \"rating\": 98, \"rating_delta\": 2, \"declared_wt\": 1218, \"declared_wt_delta\": 7, \"last6\": \"2/11/8/7/4/7\", \"best_time\": \"1.20.72\", \"age\": 8, \"days_since_last\": 19, \"gear\": \"H/TT\"}"
+        },
+        {
+          "race_key": "20270101_ST_R8",
+          "no": 5,
+          "name": "美麗星晨",
+          "brand": "K491",
+          "draw": 5,
+          "weight_lb": 117,
+          "jockey": "班德禮",
+          "jockey_allowance": 0,
+          "trainer": "告東尼",
+          "rating": 92,
+          "rating_delta": 0,
+          "declared_wt": 1163,
+          "declared_wt_delta": 6,
+          "last6": "4/1/5/9/2/9",
+          "best_time": "1.21.03",
+          "age": 5,
+          "days_since_last": 19,
+          "gear": "TT",
+          "raw_json": "{\"no\": 5, \"name\": \"美麗星晨\", \"brand\": \"K491\", \"draw\": 5, \"weight_lb\": 117, \"jockey\": \"班德禮\", \"jockey_allowance\": 0, \"trainer\": \"告東尼\", \"rating\": 92, \"rating_delta\": 0, \"declared_wt\": 1163, \"declared_wt_delta\": 6, \"last6\": \"4/1/5/9/2/9\", \"best_time\": \"1.21.03\", \"age\": 5, \"days_since_last\": 19, \"gear\": \"TT\"}"
+        },
+        {
+          "race_key": "20270101_ST_R8",
+          "no": 6,
+          "name": "玩笑",
+          "brand": "K014",
+          "draw": 4,
+          "weight_lb": 116,
+          "jockey": "紀仁安",
+          "jockey_allowance": 0,
+          "trainer": "伍鵬志",
+          "rating": 91,
+          "rating_delta": 0,
+          "declared_wt": 1201,
+          "declared_wt_delta": -1,
+          "last6": "3/3/1/8/6/10",
+          "best_time": "1.21.08",
+          "age": 6,
+          "days_since_last": 12,
+          "gear": "TT",
+          "raw_json": "{\"no\": 6, \"name\": \"玩笑\", \"brand\": \"K014\", \"draw\": 4, \"weight_lb\": 116, \"jockey\": \"紀仁安\", \"jockey_allowance\": 0, \"trainer\": \"伍鵬志\", \"rating\": 91, \"rating_delta\": 0, \"declared_wt\": 1201, \"declared_wt_delta\": -1, \"last6\": \"3/3/1/8/6/10\", \"best_time\": \"1.21.08\", \"age\": 6, \"days_since_last\": 12, \"gear\": \"TT\"}"
+        },
+        {
+          "race_key": "20270101_ST_R8",
+          "no": 7,
+          "name": "實力股",
+          "brand": "L411",
+          "draw": 1,
+          "weight_lb": 115,
+          "jockey": "巴度",
+          "jockey_allowance": 0,
+          "trainer": "羅富全",
+          "rating": 87,
+          "rating_delta": 6,
+          "declared_wt": 1204,
+          "declared_wt_delta": 6,
+          "last6": "1/3/2/2/1",
+          "best_time": "1.20.91",
+          "age": 4,
+          "days_since_last": 19,
+          "gear": "TT",
+          "raw_json": "{\"no\": 7, \"name\": \"實力股\", \"brand\": \"L411\", \"draw\": 1, \"weight_lb\": 115, \"jockey\": \"巴度\", \"jockey_allowance\": 0, \"trainer\": \"羅富全\", \"rating\": 87, \"rating_delta\": 6, \"declared_wt\": 1204, \"declared_wt_delta\": 6, \"last6\": \"1/3/2/2/1\", \"best_time\": \"1.20.91\", \"age\": 4, \"days_since_last\": 19, \"gear\": \"TT\"}"
+        },
+        {
+          "race_key": "20270101_ST_R8",
+          "no": 8,
+          "name": "友瑩亮",
+          "brand": "K400",
+          "draw": 8,
+          "weight_lb": 115,
+          "jockey": "蔡明紹",
+          "jockey_allowance": 0,
+          "trainer": "伍鵬志",
+          "rating": 81,
+          "rating_delta": 0,
+          "declared_wt": 1149,
+          "declared_wt_delta": -2,
+          "last6": "5/2/2/1/2/10",
+          "best_time": "1.20.56",
+          "age": 5,
+          "days_since_last": 12,
+          "gear": "CP",
+          "raw_json": "{\"no\": 8, \"name\": \"友瑩亮\", \"brand\": \"K400\", \"draw\": 8, \"weight_lb\": 115, \"jockey\": \"蔡明紹\", \"jockey_allowance\": 0, \"trainer\": \"伍鵬志\", \"rating\": 81, \"rating_delta\": 0, \"declared_wt\": 1149, \"declared_wt_delta\": -2, \"last6\": \"5/2/2/1/2/10\", \"best_time\": \"1.20.56\", \"age\": 5, \"days_since_last\": 12, \"gear\": \"CP\"}"
+        }
+      ],
+      "snapshot_count": 1,
+      "odds_snapshot_count": 1,
+      "has_trend": false,
+      "flow_status": "單一快照（無走勢）",
+      "latest_captured_at": "2027-01-01T01:15:15+08:00",
+      "latest_minutes_to_post": 889.75,
+      "latest_pool_win": 308313.0,
+      "latest_pool_pla": 176855.0,
+      "flow": {
+        "snapshot_count": 1,
+        "odds_snapshot_count": 1,
+        "has_trend": false,
+        "has_frozen_data": false,
+        "status": "單一快照（無走勢）",
+        "first_captured_at": "2027-01-01T01:15:15+08:00",
+        "latest_captured_at": "2027-01-01T01:15:15+08:00",
+        "latest_minutes_to_post": 889.75,
+        "latest_pool_win": 308313.0,
+        "latest_pool_pla": 176855.0,
+        "horses": {
+          "1": {
+            "no": 1,
+            "scratched": false,
+            "first_win": 6.1,
+            "prev_win": null,
+            "latest_win": 6.1,
+            "latest_place": 2.4,
+            "market_prob_first": 0.1337,
+            "market_prob_latest": 0.1337,
+            "odds_chg_vs_first": null,
+            "odds_chg_vs_prev": null,
+            "min_win_seen": 6.1,
+            "max_drop_pct": null,
+            "delta_share_vs_first": null,
+            "delta_share_vs_prev": null,
+            "est_bet_delta_share": null,
+            "signals": [
+              "無走勢"
+            ],
+            "flow_score": null,
+            "moneyflow_notes": [
+              {
+                "captured_at": "2027-01-01T01:15:15+08:00",
+                "source": "tipsme",
+                "metric": "win_inv",
+                "value": 44600.0,
+                "text": "獨贏隔夜43.0K+4h 1.6K(44.6K)；位置隔夜11.0K+4h 1.7K(12.7K)"
+              }
+            ]
+          },
+          "2": {
+            "no": 2,
+            "scratched": false,
+            "first_win": 10.0,
+            "prev_win": null,
+            "latest_win": 10.0,
+            "latest_place": 2.5,
+            "market_prob_first": 0.0816,
+            "market_prob_latest": 0.0816,
+            "odds_chg_vs_first": null,
+            "odds_chg_vs_prev": null,
+            "min_win_seen": 10.0,
+            "max_drop_pct": null,
+            "delta_share_vs_first": null,
+            "delta_share_vs_prev": null,
+            "est_bet_delta_share": null,
+            "signals": [
+              "無走勢"
+            ],
+            "flow_score": null,
+            "moneyflow_notes": [
+              {
+                "captured_at": "2027-01-01T01:15:15+08:00",
+                "source": "tipsme",
+                "metric": "win_inv",
+                "value": 38600.0,
+                "text": "獨贏隔夜36.0K+4h 2.6K(38.6K)；位置隔夜17.6K+4h 1.9K(19.5K)"
+              }
+            ]
+          },
+          "3": {
+            "no": 3,
+            "scratched": false,
+            "first_win": 3.7,
+            "prev_win": null,
+            "latest_win": 3.7,
+            "latest_place": 1.7,
+            "market_prob_first": 0.2204,
+            "market_prob_latest": 0.2204,
+            "odds_chg_vs_first": null,
+            "odds_chg_vs_prev": null,
+            "min_win_seen": 3.7,
+            "max_drop_pct": null,
+            "delta_share_vs_first": null,
+            "delta_share_vs_prev": null,
+            "est_bet_delta_share": null,
+            "signals": [
+              "無走勢"
+            ],
+            "flow_score": null,
+            "moneyflow_notes": [
+              {
+                "captured_at": "2027-01-01T01:15:15+08:00",
+                "source": "tipsme",
+                "metric": "win_inv",
+                "value": 53000.0,
+                "text": "獨贏隔夜48.6K+4h 4.4K(53.0K)；位置隔夜27.8K+4h 0.6K(28.4K)"
+              }
+            ]
+          },
+          "4": {
+            "no": 4,
+            "scratched": false,
+            "first_win": 10.0,
+            "prev_win": null,
+            "latest_win": 10.0,
+            "latest_place": 2.2,
+            "market_prob_first": 0.0816,
+            "market_prob_latest": 0.0816,
+            "odds_chg_vs_first": null,
+            "odds_chg_vs_prev": null,
+            "min_win_seen": 10.0,
+            "max_drop_pct": null,
+            "delta_share_vs_first": null,
+            "delta_share_vs_prev": null,
+            "est_bet_delta_share": null,
+            "signals": [
+              "無走勢"
+            ],
+            "flow_score": null,
+            "moneyflow_notes": [
+              {
+                "captured_at": "2027-01-01T01:15:15+08:00",
+                "source": "tipsme",
+                "metric": "win_inv",
+                "value": 27400.0,
+                "text": "獨贏隔夜25.5K+4h 1.9K(27.4K)；位置隔夜26.4K+4h 2.0K(28.4K)"
+              }
+            ]
+          },
+          "5": {
+            "no": 5,
+            "scratched": false,
+            "first_win": 7.7,
+            "prev_win": null,
+            "latest_win": 7.7,
+            "latest_place": 2.3,
+            "market_prob_first": 0.1059,
+            "market_prob_latest": 0.1059,
+            "odds_chg_vs_first": null,
+            "odds_chg_vs_prev": null,
+            "min_win_seen": 7.7,
+            "max_drop_pct": null,
+            "delta_share_vs_first": null,
+            "delta_share_vs_prev": null,
+            "est_bet_delta_share": null,
+            "signals": [
+              "無走勢"
+            ],
+            "flow_score": null,
+            "moneyflow_notes": [
+              {
+                "captured_at": "2027-01-01T01:15:15+08:00",
+                "source": "tipsme",
+                "metric": "win_inv",
+                "value": 36700.0,
+                "text": "獨贏隔夜33.7K+4h 3.0K(36.7K)；位置隔夜20.7K+4h 1.8K(22.5K)"
+              }
+            ]
+          },
+          "6": {
+            "no": 6,
+            "scratched": false,
+            "first_win": 11.0,
+            "prev_win": null,
+            "latest_win": 11.0,
+            "latest_place": 2.9,
+            "market_prob_first": 0.0741,
+            "market_prob_latest": 0.0741,
+            "odds_chg_vs_first": null,
+            "odds_chg_vs_prev": null,
+            "min_win_seen": 11.0,
+            "max_drop_pct": null,
+            "delta_share_vs_first": null,
+            "delta_share_vs_prev": null,
+            "est_bet_delta_share": null,
+            "signals": [
+              "無走勢"
+            ],
+            "flow_score": null,
+            "moneyflow_notes": [
+              {
+                "captured_at": "2027-01-01T01:15:15+08:00",
+                "source": "tipsme",
+                "metric": "win_inv",
+                "value": 21200.0,
+                "text": "獨贏隔夜18.7K+4h 2.5K(21.2K)；位置隔夜13.9K+4h 2.3K(16.2K)"
+              }
+            ]
+          },
+          "7": {
+            "no": 7,
+            "scratched": false,
+            "first_win": 3.4,
+            "prev_win": null,
+            "latest_win": 3.4,
+            "latest_place": 1.4,
+            "market_prob_first": 0.2399,
+            "market_prob_latest": 0.2399,
+            "odds_chg_vs_first": null,
+            "odds_chg_vs_prev": null,
+            "min_win_seen": 3.4,
+            "max_drop_pct": null,
+            "delta_share_vs_first": null,
+            "delta_share_vs_prev": null,
+            "est_bet_delta_share": null,
+            "signals": [
+              "無走勢"
+            ],
+            "flow_score": null,
+            "moneyflow_notes": [
+              {
+                "captured_at": "2027-01-01T01:15:15+08:00",
+                "source": "tipsme",
+                "metric": "win_inv",
+                "value": 53000.0,
+                "text": "獨贏隔夜49.2K+4h 3.8K(53.0K)；位置隔夜26.3K+4h 3.0K(29.3K)"
+              }
+            ]
+          },
+          "8": {
+            "no": 8,
+            "scratched": false,
+            "first_win": 13.0,
+            "prev_win": null,
+            "latest_win": 13.0,
+            "latest_place": 2.9,
+            "market_prob_first": 0.0627,
+            "market_prob_latest": 0.0627,
+            "odds_chg_vs_first": null,
+            "odds_chg_vs_prev": null,
+            "min_win_seen": 13.0,
+            "max_drop_pct": null,
+            "delta_share_vs_first": null,
+            "delta_share_vs_prev": null,
+            "est_bet_delta_share": null,
+            "signals": [
+              "無走勢"
+            ],
+            "flow_score": null,
+            "moneyflow_notes": [
+              {
+                "captured_at": "2027-01-01T01:15:15+08:00",
+                "source": "tipsme",
+                "metric": "win_inv",
+                "value": 31600.0,
+                "text": "獨贏隔夜31.3K+4h 0.3K(31.6K)；位置隔夜17.3K+4h 1.7K(19.0K)"
+              }
+            ]
+          }
+        }
+      },
+      "model": null,
+      "top_pick": null,
+      "has_report": false,
+      "report_md": null,
+      "checkpoints": [
+        {
+          "label": "T-30m",
+          "time": "15:35"
+        },
+        {
+          "label": "T-15m",
+          "time": "15:50"
+        },
+        {
+          "label": "T-5m",
+          "time": "16:00"
+        }
+      ]
+    },
+    {
+      "race_key": "20270101_ST_R9",
+      "race_date": "2027-01-01",
+      "venue": "ST",
+      "venue_zh": "沙田",
+      "race_no": 9,
+      "name": "翠榕讓賽",
+      "post_time": "16:40",
+      "surface": "草地",
+      "course": "B+2",
+      "distance_m": 1200,
+      "going": "好地",
+      "class": "第三班",
+      "rating_band": "80-60",
+      "prize": "$1,860,000",
+      "runners": [
+        {
+          "race_key": "20270101_ST_R9",
+          "no": 1,
+          "name": "伯樂之星",
+          "brand": "M135",
+          "draw": 14,
+          "weight_lb": 134,
+          "jockey": "奧爾民",
+          "jockey_allowance": 0,
+          "trainer": "甘敏斯",
+          "rating": 78,
+          "rating_delta": 3,
+          "declared_wt": 1036,
+          "declared_wt_delta": 7,
+          "last6": "2",
+          "best_time": "1.08.94",
+          "age": 4,
+          "days_since_last": 19,
+          "gear": null,
+          "raw_json": "{\"no\": 1, \"name\": \"伯樂之星\", \"brand\": \"M135\", \"draw\": 14, \"weight_lb\": 134, \"jockey\": \"奧爾民\", \"jockey_allowance\": 0, \"trainer\": \"甘敏斯\", \"rating\": 78, \"rating_delta\": 3, \"declared_wt\": 1036, \"declared_wt_delta\": 7, \"last6\": \"2\", \"best_time\": \"1.08.94\", \"age\": 4, \"days_since_last\": 19, \"gear\": null}"
+        },
+        {
+          "race_key": "20270101_ST_R9",
+          "no": 2,
+          "name": "超和平",
+          "brand": "L226",
+          "draw": 10,
+          "weight_lb": 132,
+          "jockey": "梁家俊",
+          "jockey_allowance": 0,
+          "trainer": "巫偉傑",
+          "rating": 76,
+          "rating_delta": 0,
+          "declared_wt": 1096,
+          "declared_wt_delta": 13,
+          "last6": "4/2/1/1/8/1",
+          "best_time": "1.08.46",
+          "age": 4,
+          "days_since_last": 33,
+          "gear": "TT",
+          "raw_json": "{\"no\": 2, \"name\": \"超和平\", \"brand\": \"L226\", \"draw\": 10, \"weight_lb\": 132, \"jockey\": \"梁家俊\", \"jockey_allowance\": 0, \"trainer\": \"巫偉傑\", \"rating\": 76, \"rating_delta\": 0, \"declared_wt\": 1096, \"declared_wt_delta\": 13, \"last6\": \"4/2/1/1/8/1\", \"best_time\": \"1.08.46\", \"age\": 4, \"days_since_last\": 33, \"gear\": \"TT\"}"
+        },
+        {
+          "race_key": "20270101_ST_R9",
+          "no": 3,
+          "name": "綫路滿貫",
+          "brand": "K201",
+          "draw": 12,
+          "weight_lb": 132,
+          "jockey": "周俊樂",
+          "jockey_allowance": -2,
+          "trainer": "文家良",
+          "rating": 76,
+          "rating_delta": -2,
+          "declared_wt": 1190,
+          "declared_wt_delta": -5,
+          "last6": "8/5/9/12/7/10",
+          "best_time": "1.09.29",
+          "age": 5,
+          "days_since_last": 19,
+          "gear": "TT",
+          "raw_json": "{\"no\": 3, \"name\": \"綫路滿貫\", \"brand\": \"K201\", \"draw\": 12, \"weight_lb\": 132, \"jockey\": \"周俊樂\", \"jockey_allowance\": -2, \"trainer\": \"文家良\", \"rating\": 76, \"rating_delta\": -2, \"declared_wt\": 1190, \"declared_wt_delta\": -5, \"last6\": \"8/5/9/12/7/10\", \"best_time\": \"1.09.29\", \"age\": 5, \"days_since_last\": 19, \"gear\": \"TT\"}"
+        },
+        {
+          "race_key": "20270101_ST_R9",
+          "no": 4,
+          "name": "智搏",
+          "brand": "M193",
+          "draw": 13,
+          "weight_lb": 131,
+          "jockey": "艾道拿",
+          "jockey_allowance": 0,
+          "trainer": "賀賢",
+          "rating": 75,
+          "rating_delta": null,
+          "declared_wt": 1167,
+          "declared_wt_delta": null,
+          "last6": null,
+          "best_time": null,
+          "age": 4,
+          "days_since_last": null,
+          "gear": "SR-",
+          "raw_json": "{\"no\": 4, \"name\": \"智搏\", \"brand\": \"M193\", \"draw\": 13, \"weight_lb\": 131, \"jockey\": \"艾道拿\", \"jockey_allowance\": 0, \"trainer\": \"賀賢\", \"rating\": 75, \"rating_delta\": null, \"declared_wt\": 1167, \"declared_wt_delta\": null, \"last6\": null, \"best_time\": null, \"age\": 4, \"days_since_last\": null, \"gear\": \"SR-\"}"
+        },
+        {
+          "race_key": "20270101_ST_R9",
+          "no": 5,
+          "name": "手機錶勁",
+          "brand": "L099",
+          "draw": 1,
+          "weight_lb": 127,
+          "jockey": "紀仁安",
+          "jockey_allowance": 0,
+          "trainer": "蘇偉賢",
+          "rating": 71,
+          "rating_delta": -2,
+          "declared_wt": 1125,
+          "declared_wt_delta": -7,
+          "last6": "5/10/9/7/3/1",
+          "best_time": "1.08.50",
+          "age": 4,
+          "days_since_last": 26,
+          "gear": "B2",
+          "raw_json": "{\"no\": 5, \"name\": \"手機錶勁\", \"brand\": \"L099\", \"draw\": 1, \"weight_lb\": 127, \"jockey\": \"紀仁安\", \"jockey_allowance\": 0, \"trainer\": \"蘇偉賢\", \"rating\": 71, \"rating_delta\": -2, \"declared_wt\": 1125, \"declared_wt_delta\": -7, \"last6\": \"5/10/9/7/3/1\", \"best_time\": \"1.08.50\", \"age\": 4, \"days_since_last\": 26, \"gear\": \"B2\"}"
+        },
+        {
+          "race_key": "20270101_ST_R9",
+          "no": 6,
+          "name": "綫路新星",
+          "brand": "M142",
+          "draw": 2,
+          "weight_lb": 126,
+          "jockey": "何澤堯",
+          "jockey_allowance": 0,
+          "trainer": "呂健威",
+          "rating": 70,
+          "rating_delta": null,
+          "declared_wt": 1178,
+          "declared_wt_delta": null,
+          "last6": null,
+          "best_time": null,
+          "age": 4,
+          "days_since_last": null,
+          "gear": null,
+          "raw_json": "{\"no\": 6, \"name\": \"綫路新星\", \"brand\": \"M142\", \"draw\": 2, \"weight_lb\": 126, \"jockey\": \"何澤堯\", \"jockey_allowance\": 0, \"trainer\": \"呂健威\", \"rating\": 70, \"rating_delta\": null, \"declared_wt\": 1178, \"declared_wt_delta\": null, \"last6\": null, \"best_time\": null, \"age\": 4, \"days_since_last\": null, \"gear\": null}"
+        },
+        {
+          "race_key": "20270101_ST_R9",
+          "no": 7,
+          "name": "會長之寶",
+          "brand": "J295",
+          "draw": 9,
+          "weight_lb": 126,
+          "jockey": "袁幸堯",
+          "jockey_allowance": -7,
+          "trainer": "韋達",
+          "rating": 70,
+          "rating_delta": -2,
+          "declared_wt": 1067,
+          "declared_wt_delta": -3,
+          "last6": "11/5/6/10/3/9",
+          "best_time": "1.11.28",
+          "age": 6,
+          "days_since_last": 26,
+          "gear": "CP",
+          "raw_json": "{\"no\": 7, \"name\": \"會長之寶\", \"brand\": \"J295\", \"draw\": 9, \"weight_lb\": 126, \"jockey\": \"袁幸堯\", \"jockey_allowance\": -7, \"trainer\": \"韋達\", \"rating\": 70, \"rating_delta\": -2, \"declared_wt\": 1067, \"declared_wt_delta\": -3, \"last6\": \"11/5/6/10/3/9\", \"best_time\": \"1.11.28\", \"age\": 6, \"days_since_last\": 26, \"gear\": \"CP\"}"
+        },
+        {
+          "race_key": "20270101_ST_R9",
+          "no": 8,
+          "name": "多利勝駒",
+          "brand": "M063",
+          "draw": 11,
+          "weight_lb": 126,
+          "jockey": "黎應揚",
+          "jockey_allowance": 0,
+          "trainer": "黎昭昇",
+          "rating": 70,
+          "rating_delta": 0,
+          "declared_wt": 1070,
+          "declared_wt_delta": 0,
+          "last6": "11",
+          "best_time": null,
+          "age": 4,
+          "days_since_last": 44,
+          "gear": "TT2",
+          "raw_json": "{\"no\": 8, \"name\": \"多利勝駒\", \"brand\": \"M063\", \"draw\": 11, \"weight_lb\": 126, \"jockey\": \"黎應揚\", \"jockey_allowance\": 0, \"trainer\": \"黎昭昇\", \"rating\": 70, \"rating_delta\": 0, \"declared_wt\": 1070, \"declared_wt_delta\": 0, \"last6\": \"11\", \"best_time\": null, \"age\": 4, \"days_since_last\": 44, \"gear\": \"TT2\"}"
+        },
+        {
+          "race_key": "20270101_ST_R9",
+          "no": 9,
+          "name": "幸運星球",
+          "brand": "H235",
+          "draw": 4,
+          "weight_lb": 124,
+          "jockey": "巫顯東",
+          "jockey_allowance": -2,
+          "trainer": "丁冠豪",
+          "rating": 68,
+          "rating_delta": -2,
+          "declared_wt": 1103,
+          "declared_wt_delta": 16,
+          "last6": "12/12/8/12/7/12",
+          "best_time": "1.08.63",
+          "age": 7,
+          "days_since_last": 19,
+          "gear": "B/TT",
+          "raw_json": "{\"no\": 9, \"name\": \"幸運星球\", \"brand\": \"H235\", \"draw\": 4, \"weight_lb\": 124, \"jockey\": \"巫顯東\", \"jockey_allowance\": -2, \"trainer\": \"丁冠豪\", \"rating\": 68, \"rating_delta\": -2, \"declared_wt\": 1103, \"declared_wt_delta\": 16, \"last6\": \"12/12/8/12/7/12\", \"best_time\": \"1.08.63\", \"age\": 7, \"days_since_last\": 19, \"gear\": \"B/TT\"}"
+        },
+        {
+          "race_key": "20270101_ST_R9",
+          "no": 10,
+          "name": "官金騏",
+          "brand": "K485",
+          "draw": 8,
+          "weight_lb": 122,
+          "jockey": "蔡明紹",
+          "jockey_allowance": 0,
+          "trainer": "廖康銘",
+          "rating": 66,
+          "rating_delta": 0,
+          "declared_wt": 1147,
+          "declared_wt_delta": 5,
+          "last6": "9/11/1/7/5/4",
+          "best_time": "1.09.35",
+          "age": 5,
+          "days_since_last": 26,
+          "gear": "XB",
+          "raw_json": "{\"no\": 10, \"name\": \"官金騏\", \"brand\": \"K485\", \"draw\": 8, \"weight_lb\": 122, \"jockey\": \"蔡明紹\", \"jockey_allowance\": 0, \"trainer\": \"廖康銘\", \"rating\": 66, \"rating_delta\": 0, \"declared_wt\": 1147, \"declared_wt_delta\": 5, \"last6\": \"9/11/1/7/5/4\", \"best_time\": \"1.09.35\", \"age\": 5, \"days_since_last\": 26, \"gear\": \"XB\"}"
+        },
+        {
+          "race_key": "20270101_ST_R9",
+          "no": 11,
+          "name": "綫路遠征",
+          "brand": "L549",
+          "draw": 3,
+          "weight_lb": 121,
+          "jockey": "潘頓",
+          "jockey_allowance": 0,
+          "trainer": "羅富全",
+          "rating": 65,
+          "rating_delta": 0,
+          "declared_wt": 1169,
+          "declared_wt_delta": 24,
+          "last6": "7",
+          "best_time": null,
+          "age": 4,
+          "days_since_last": 26,
+          "gear": null,
+          "raw_json": "{\"no\": 11, \"name\": \"綫路遠征\", \"brand\": \"L549\", \"draw\": 3, \"weight_lb\": 121, \"jockey\": \"潘頓\", \"jockey_allowance\": 0, \"trainer\": \"羅富全\", \"rating\": 65, \"rating_delta\": 0, \"declared_wt\": 1169, \"declared_wt_delta\": 24, \"last6\": \"7\", \"best_time\": null, \"age\": 4, \"days_since_last\": 26, \"gear\": null}"
+        },
+        {
+          "race_key": "20270101_ST_R9",
+          "no": 12,
+          "name": "皇家雅士",
+          "brand": "M241",
+          "draw": 6,
+          "weight_lb": 121,
+          "jockey": "楊明綸",
+          "jockey_allowance": 0,
+          "trainer": "大衛希斯",
+          "rating": 65,
+          "rating_delta": null,
+          "declared_wt": 1088,
+          "declared_wt_delta": null,
+          "last6": null,
+          "best_time": null,
+          "age": 4,
+          "days_since_last": null,
+          "gear": "TT-",
+          "raw_json": "{\"no\": 12, \"name\": \"皇家雅士\", \"brand\": \"M241\", \"draw\": 6, \"weight_lb\": 121, \"jockey\": \"楊明綸\", \"jockey_allowance\": 0, \"trainer\": \"大衛希斯\", \"rating\": 65, \"rating_delta\": null, \"declared_wt\": 1088, \"declared_wt_delta\": null, \"last6\": null, \"best_time\": null, \"age\": 4, \"days_since_last\": null, \"gear\": \"TT-\"}"
+        },
+        {
+          "race_key": "20270101_ST_R9",
+          "no": 13,
+          "name": "威力心得",
+          "brand": "L476",
+          "draw": 7,
+          "weight_lb": 121,
+          "jockey": "田泰安",
+          "jockey_allowance": 0,
+          "trainer": "桂福特",
+          "rating": 65,
+          "rating_delta": 0,
+          "declared_wt": 1173,
+          "declared_wt_delta": 5,
+          "last6": "13",
+          "best_time": null,
+          "age": 4,
+          "days_since_last": 26,
+          "gear": "TT",
+          "raw_json": "{\"no\": 13, \"name\": \"威力心得\", \"brand\": \"L476\", \"draw\": 7, \"weight_lb\": 121, \"jockey\": \"田泰安\", \"jockey_allowance\": 0, \"trainer\": \"桂福特\", \"rating\": 65, \"rating_delta\": 0, \"declared_wt\": 1173, \"declared_wt_delta\": 5, \"last6\": \"13\", \"best_time\": null, \"age\": 4, \"days_since_last\": 26, \"gear\": \"TT\"}"
+        },
+        {
+          "race_key": "20270101_ST_R9",
+          "no": 14,
+          "name": "嘉應領將",
+          "brand": "M162",
+          "draw": 5,
+          "weight_lb": 120,
+          "jockey": "巴度",
+          "jockey_allowance": 0,
+          "trainer": "方嘉柏",
+          "rating": 64,
+          "rating_delta": null,
+          "declared_wt": 1147,
+          "declared_wt_delta": null,
+          "last6": null,
+          "best_time": null,
+          "age": 4,
+          "days_since_last": null,
+          "gear": "BK-/TT",
+          "raw_json": "{\"no\": 14, \"name\": \"嘉應領將\", \"brand\": \"M162\", \"draw\": 5, \"weight_lb\": 120, \"jockey\": \"巴度\", \"jockey_allowance\": 0, \"trainer\": \"方嘉柏\", \"rating\": 64, \"rating_delta\": null, \"declared_wt\": 1147, \"declared_wt_delta\": null, \"last6\": null, \"best_time\": null, \"age\": 4, \"days_since_last\": null, \"gear\": \"BK-/TT\"}"
+        }
+      ],
+      "snapshot_count": 1,
+      "odds_snapshot_count": 1,
+      "has_trend": false,
+      "flow_status": "單一快照（無走勢）",
+      "latest_captured_at": "2027-01-01T01:15:15+08:00",
+      "latest_minutes_to_post": 924.75,
+      "latest_pool_win": 332828.0,
+      "latest_pool_pla": 235567.0,
+      "flow": {
+        "snapshot_count": 1,
+        "odds_snapshot_count": 1,
+        "has_trend": false,
+        "has_frozen_data": false,
+        "status": "單一快照（無走勢）",
+        "first_captured_at": "2027-01-01T01:15:15+08:00",
+        "latest_captured_at": "2027-01-01T01:15:15+08:00",
+        "latest_minutes_to_post": 924.75,
+        "latest_pool_win": 332828.0,
+        "latest_pool_pla": 235567.0,
+        "horses": {
+          "1": {
+            "no": 1,
+            "scratched": false,
+            "first_win": 3.6,
+            "prev_win": null,
+            "latest_win": 3.6,
+            "latest_place": 1.6,
+            "market_prob_first": 0.2249,
+            "market_prob_latest": 0.2249,
+            "odds_chg_vs_first": null,
+            "odds_chg_vs_prev": null,
+            "min_win_seen": 3.6,
+            "max_drop_pct": null,
+            "delta_share_vs_first": null,
+            "delta_share_vs_prev": null,
+            "est_bet_delta_share": null,
+            "signals": [
+              "無走勢"
+            ],
+            "flow_score": null,
+            "moneyflow_notes": [
+              {
+                "captured_at": "2027-01-01T01:15:15+08:00",
+                "source": "tipsme",
+                "metric": "win_inv",
+                "value": 26700.0,
+                "text": "獨贏隔夜25.3K+4h 1.4K(26.7K)；位置隔夜18.6K+4h 0.9K(19.5K)；標記:皇"
+              }
+            ]
+          },
+          "2": {
+            "no": 2,
+            "scratched": false,
+            "first_win": 6.6,
+            "prev_win": null,
+            "latest_win": 6.6,
+            "latest_place": 2.3,
+            "market_prob_first": 0.1227,
+            "market_prob_latest": 0.1227,
+            "odds_chg_vs_first": null,
+            "odds_chg_vs_prev": null,
+            "min_win_seen": 6.6,
+            "max_drop_pct": null,
+            "delta_share_vs_first": null,
+            "delta_share_vs_prev": null,
+            "est_bet_delta_share": null,
+            "signals": [
+              "無走勢"
+            ],
+            "flow_score": null,
+            "moneyflow_notes": [
+              {
+                "captured_at": "2027-01-01T01:15:15+08:00",
+                "source": "tipsme",
+                "metric": "win_inv",
+                "value": 26800.0,
+                "text": "獨贏隔夜25.2K+4h 1.6K(26.8K)；位置隔夜17.9K+4h 0.9K(18.8K)；標記:皇"
+              }
+            ]
+          },
+          "3": {
+            "no": 3,
+            "scratched": false,
+            "first_win": 7.8,
+            "prev_win": null,
+            "latest_win": 7.8,
+            "latest_place": 2.6,
+            "market_prob_first": 0.1038,
+            "market_prob_latest": 0.1038,
+            "odds_chg_vs_first": null,
+            "odds_chg_vs_prev": null,
+            "min_win_seen": 7.8,
+            "max_drop_pct": null,
+            "delta_share_vs_first": null,
+            "delta_share_vs_prev": null,
+            "est_bet_delta_share": null,
+            "signals": [
+              "無走勢"
+            ],
+            "flow_score": null,
+            "moneyflow_notes": [
+              {
+                "captured_at": "2027-01-01T01:15:15+08:00",
+                "source": "tipsme",
+                "metric": "win_inv",
+                "value": 27300.0,
+                "text": "獨贏隔夜25.5K+4h 1.8K(27.3K)；位置隔夜19.0K+4h 0.8K(19.8K)；標記:皇"
+              }
+            ]
+          },
+          "4": {
+            "no": 4,
+            "scratched": false,
+            "first_win": 34.0,
+            "prev_win": null,
+            "latest_win": 34.0,
+            "latest_place": 8.7,
+            "market_prob_first": 0.0238,
+            "market_prob_latest": 0.0238,
+            "odds_chg_vs_first": null,
+            "odds_chg_vs_prev": null,
+            "min_win_seen": 34.0,
+            "max_drop_pct": null,
+            "delta_share_vs_first": null,
+            "delta_share_vs_prev": null,
+            "est_bet_delta_share": null,
+            "signals": [
+              "無走勢"
+            ],
+            "flow_score": null,
+            "moneyflow_notes": [
+              {
+                "captured_at": "2027-01-01T01:15:15+08:00",
+                "source": "tipsme",
+                "metric": "win_inv",
+                "value": 20800.0,
+                "text": "獨贏隔夜20.3K+4h 0.5K(20.8K)；位置隔夜11.7K+4h 1.4K(13.1K)；標記:皇"
+              }
+            ]
+          },
+          "5": {
+            "no": 5,
+            "scratched": false,
+            "first_win": 9.5,
+            "prev_win": null,
+            "latest_win": 9.5,
+            "latest_place": 3.2,
+            "market_prob_first": 0.0852,
+            "market_prob_latest": 0.0852,
+            "odds_chg_vs_first": null,
+            "odds_chg_vs_prev": null,
+            "min_win_seen": 9.5,
+            "max_drop_pct": null,
+            "delta_share_vs_first": null,
+            "delta_share_vs_prev": null,
+            "est_bet_delta_share": null,
+            "signals": [
+              "無走勢"
+            ],
+            "flow_score": null,
+            "moneyflow_notes": [
+              {
+                "captured_at": "2027-01-01T01:15:15+08:00",
+                "source": "tipsme",
+                "metric": "win_inv",
+                "value": 28700.0,
+                "text": "獨贏隔夜26.5K+4h 2.2K(28.7K)；位置隔夜20.2K+4h 0.9K(21.1K)；標記:皇"
+              }
+            ]
+          },
+          "6": {
+            "no": 6,
+            "scratched": false,
+            "first_win": 9.6,
+            "prev_win": null,
+            "latest_win": 9.6,
+            "latest_place": 3.1,
+            "market_prob_first": 0.0843,
+            "market_prob_latest": 0.0843,
+            "odds_chg_vs_first": null,
+            "odds_chg_vs_prev": null,
+            "min_win_seen": 9.6,
+            "max_drop_pct": null,
+            "delta_share_vs_first": null,
+            "delta_share_vs_prev": null,
+            "est_bet_delta_share": null,
+            "signals": [
+              "無走勢"
+            ],
+            "flow_score": null,
+            "moneyflow_notes": [
+              {
+                "captured_at": "2027-01-01T01:15:15+08:00",
+                "source": "tipsme",
+                "metric": "win_inv",
+                "value": 27300.0,
+                "text": "獨贏隔夜25.7K+4h 1.6K(27.3K)；位置隔夜20.3K+4h 0.7K(21.0K)；標記:優"
+              }
+            ]
+          },
+          "7": {
+            "no": 7,
+            "scratched": false,
+            "first_win": 32.0,
+            "prev_win": null,
+            "latest_win": 32.0,
+            "latest_place": 7.7,
+            "market_prob_first": 0.0253,
+            "market_prob_latest": 0.0253,
+            "odds_chg_vs_first": null,
+            "odds_chg_vs_prev": null,
+            "min_win_seen": 32.0,
+            "max_drop_pct": null,
+            "delta_share_vs_first": null,
+            "delta_share_vs_prev": null,
+            "est_bet_delta_share": null,
+            "signals": [
+              "無走勢"
+            ],
+            "flow_score": null,
+            "moneyflow_notes": [
+              {
+                "captured_at": "2027-01-01T01:15:15+08:00",
+                "source": "tipsme",
+                "metric": "win_inv",
+                "value": 20200.0,
+                "text": "獨贏隔夜19.6K+4h 0.6K(20.2K)；位置隔夜11.2K+4h 0.4K(11.6K)；標記:優"
+              }
+            ]
+          },
+          "8": {
+            "no": 8,
+            "scratched": false,
+            "first_win": 60.0,
+            "prev_win": null,
+            "latest_win": 60.0,
+            "latest_place": 12.0,
+            "market_prob_first": 0.0135,
+            "market_prob_latest": 0.0135,
+            "odds_chg_vs_first": null,
+            "odds_chg_vs_prev": null,
+            "min_win_seen": 60.0,
+            "max_drop_pct": null,
+            "delta_share_vs_first": null,
+            "delta_share_vs_prev": null,
+            "est_bet_delta_share": null,
+            "signals": [
+              "無走勢"
+            ],
+            "flow_score": null,
+            "moneyflow_notes": [
+              {
+                "captured_at": "2027-01-01T01:15:15+08:00",
+                "source": "tipsme",
+                "metric": "win_inv",
+                "value": 10300.0,
+                "text": "獨贏隔夜9.9K+4h 0.4K(10.3K)；位置隔夜6.6K+4h 0.2K(6.8K)；標記:優"
+              }
+            ]
+          },
+          "9": {
+            "no": 9,
+            "scratched": false,
+            "first_win": 19.0,
+            "prev_win": null,
+            "latest_win": 19.0,
+            "latest_place": 4.7,
+            "market_prob_first": 0.0426,
+            "market_prob_latest": 0.0426,
+            "odds_chg_vs_first": null,
+            "odds_chg_vs_prev": null,
+            "min_win_seen": 19.0,
+            "max_drop_pct": null,
+            "delta_share_vs_first": null,
+            "delta_share_vs_prev": null,
+            "est_bet_delta_share": null,
+            "signals": [
+              "無走勢"
+            ],
+            "flow_score": null,
+            "moneyflow_notes": [
+              {
+                "captured_at": "2027-01-01T01:15:15+08:00",
+                "source": "tipsme",
+                "metric": "win_inv",
+                "value": 25100.0,
+                "text": "獨贏隔夜23.9K+4h 1.2K(25.1K)；位置隔夜16.5K+4h 0.4K(16.9K)；標記:皇"
+              }
+            ]
+          },
+          "10": {
+            "no": 10,
+            "scratched": false,
+            "first_win": 28.0,
+            "prev_win": null,
+            "latest_win": 28.0,
+            "latest_place": 7.4,
+            "market_prob_first": 0.0289,
+            "market_prob_latest": 0.0289,
+            "odds_chg_vs_first": null,
+            "odds_chg_vs_prev": null,
+            "min_win_seen": 28.0,
+            "max_drop_pct": null,
+            "delta_share_vs_first": null,
+            "delta_share_vs_prev": null,
+            "est_bet_delta_share": null,
+            "signals": [
+              "無走勢"
+            ],
+            "flow_score": null,
+            "moneyflow_notes": [
+              {
+                "captured_at": "2027-01-01T01:15:15+08:00",
+                "source": "tipsme",
+                "metric": "win_inv",
+                "value": 20100.0,
+                "text": "獨贏隔夜19.5K+4h 0.6K(20.1K)；位置隔夜12.1K+4h 0.6K(12.7K)；標記:皇"
+              }
+            ]
+          },
+          "11": {
+            "no": 11,
+            "scratched": false,
+            "first_win": 11.0,
+            "prev_win": null,
+            "latest_win": 11.0,
+            "latest_place": 4.0,
+            "market_prob_first": 0.0736,
+            "market_prob_latest": 0.0736,
+            "odds_chg_vs_first": null,
+            "odds_chg_vs_prev": null,
+            "min_win_seen": 11.0,
+            "max_drop_pct": null,
+            "delta_share_vs_first": null,
+            "delta_share_vs_prev": null,
+            "est_bet_delta_share": null,
+            "signals": [
+              "無走勢"
+            ],
+            "flow_score": null,
+            "moneyflow_notes": [
+              {
+                "captured_at": "2027-01-01T01:15:15+08:00",
+                "source": "tipsme",
+                "metric": "win_inv",
+                "value": 27300.0,
+                "text": "獨贏隔夜25.5K+4h 1.8K(27.3K)；位置隔夜19.2K+4h 1.3K(20.5K)；標記:皇"
+              }
+            ]
+          },
+          "12": {
+            "no": 12,
+            "scratched": false,
+            "first_win": 10.0,
+            "prev_win": null,
+            "latest_win": 10.0,
+            "latest_place": 2.9,
+            "market_prob_first": 0.081,
+            "market_prob_latest": 0.081,
+            "odds_chg_vs_first": null,
+            "odds_chg_vs_prev": null,
+            "min_win_seen": 10.0,
+            "max_drop_pct": null,
+            "delta_share_vs_first": null,
+            "delta_share_vs_prev": null,
+            "est_bet_delta_share": null,
+            "signals": [
+              "無走勢"
+            ],
+            "flow_score": null,
+            "moneyflow_notes": [
+              {
+                "captured_at": "2027-01-01T01:15:15+08:00",
+                "source": "tipsme",
+                "metric": "win_inv",
+                "value": 26600.0,
+                "text": "獨贏隔夜24.8K+4h 1.8K(26.6K)；位置隔夜19.2K+4h 0.8K(20.0K)；標記:優"
+              }
+            ]
+          },
+          "13": {
+            "no": 13,
+            "scratched": false,
+            "first_win": 48.0,
+            "prev_win": null,
+            "latest_win": 48.0,
+            "latest_place": 10.0,
+            "market_prob_first": 0.0169,
+            "market_prob_latest": 0.0169,
+            "odds_chg_vs_first": null,
+            "odds_chg_vs_prev": null,
+            "min_win_seen": 48.0,
+            "max_drop_pct": null,
+            "delta_share_vs_first": null,
+            "delta_share_vs_prev": null,
+            "est_bet_delta_share": null,
+            "signals": [
+              "無走勢"
+            ],
+            "flow_score": null,
+            "moneyflow_notes": [
+              {
+                "captured_at": "2027-01-01T01:15:15+08:00",
+                "source": "tipsme",
+                "metric": "win_inv",
+                "value": 14500.0,
+                "text": "獨贏隔夜13.7K+4h 0.8K(14.5K)；位置隔夜10.5K+4h 0.2K(10.7K)；標記:優"
+              }
+            ]
+          },
+          "14": {
+            "no": 14,
+            "scratched": false,
+            "first_win": 11.0,
+            "prev_win": null,
+            "latest_win": 11.0,
+            "latest_place": 4.2,
+            "market_prob_first": 0.0736,
+            "market_prob_latest": 0.0736,
+            "odds_chg_vs_first": null,
+            "odds_chg_vs_prev": null,
+            "min_win_seen": 11.0,
+            "max_drop_pct": null,
+            "delta_share_vs_first": null,
+            "delta_share_vs_prev": null,
+            "est_bet_delta_share": null,
+            "signals": [
+              "無走勢"
+            ],
+            "flow_score": null,
+            "moneyflow_notes": [
+              {
+                "captured_at": "2027-01-01T01:15:15+08:00",
+                "source": "tipsme",
+                "metric": "win_inv",
+                "value": 26800.0,
+                "text": "獨贏隔夜25.5K+4h 1.3K(26.8K)；位置隔夜17.6K+4h 0.7K(18.3K)；標記:皇"
+              }
+            ]
+          }
+        }
+      },
+      "model": null,
+      "top_pick": null,
+      "has_report": false,
+      "report_md": null,
+      "checkpoints": [
+        {
+          "label": "T-30m",
+          "time": "16:10"
+        },
+        {
+          "label": "T-15m",
+          "time": "16:25"
+        },
+        {
+          "label": "T-5m",
+          "time": "16:35"
+        }
+      ]
+    },
+    {
+      "race_key": "20270101_ST_R10",
+      "race_date": "2027-01-01",
+      "venue": "ST",
+      "venue_zh": "沙田",
+      "race_no": 10,
+      "name": "櫻桃讓賽",
+      "post_time": "17:15",
+      "surface": "草地",
+      "course": "B+2",
+      "distance_m": 1600,
+      "going": "好地",
+      "class": "第三班",
+      "rating_band": "80-60",
+      "prize": "$2,050,000",
+      "runners": [
+        {
+          "race_key": "20270101_ST_R10",
+          "no": 1,
+          "name": "綠至尊",
+          "brand": "M066",
+          "draw": 5,
+          "weight_lb": 135,
+          "jockey": "潘頓",
+          "jockey_allowance": 0,
+          "trainer": "蔡約翰",
+          "rating": 80,
+          "rating_delta": 0,
+          "declared_wt": 1143,
+          "declared_wt_delta": 18,
+          "last6": "9",
+          "best_time": "1.35.69",
+          "age": 4,
+          "days_since_last": 48,
+          "gear": "B",
+          "raw_json": "{\"no\": 1, \"name\": \"綠至尊\", \"brand\": \"M066\", \"draw\": 5, \"weight_lb\": 135, \"jockey\": \"潘頓\", \"jockey_allowance\": 0, \"trainer\": \"蔡約翰\", \"rating\": 80, \"rating_delta\": 0, \"declared_wt\": 1143, \"declared_wt_delta\": 18, \"last6\": \"9\", \"best_time\": \"1.35.69\", \"age\": 4, \"days_since_last\": 48, \"gear\": \"B\"}"
+        },
+        {
+          "race_key": "20270101_ST_R10",
+          "no": 2,
+          "name": "泰力",
+          "brand": "L171",
+          "draw": 4,
+          "weight_lb": 133,
+          "jockey": "奧爾民",
+          "jockey_allowance": 0,
+          "trainer": "賀賢",
+          "rating": 78,
+          "rating_delta": 7,
+          "declared_wt": 1102,
+          "declared_wt_delta": -4,
+          "last6": "1/2/5/7/4/2",
+          "best_time": "1.34.35",
+          "age": 5,
+          "days_since_last": 23,
+          "gear": "B",
+          "raw_json": "{\"no\": 2, \"name\": \"泰力\", \"brand\": \"L171\", \"draw\": 4, \"weight_lb\": 133, \"jockey\": \"奧爾民\", \"jockey_allowance\": 0, \"trainer\": \"賀賢\", \"rating\": 78, \"rating_delta\": 7, \"declared_wt\": 1102, \"declared_wt_delta\": -4, \"last6\": \"1/2/5/7/4/2\", \"best_time\": \"1.34.35\", \"age\": 5, \"days_since_last\": 23, \"gear\": \"B\"}"
+        },
+        {
+          "race_key": "20270101_ST_R10",
+          "no": 3,
+          "name": "日光明照",
+          "brand": "M109",
+          "draw": 12,
+          "weight_lb": 126,
+          "jockey": "梁家俊",
+          "jockey_allowance": 0,
+          "trainer": "甘敏斯",
+          "rating": 71,
+          "rating_delta": 0,
+          "declared_wt": 1004,
+          "declared_wt_delta": 5,
+          "last6": "11",
+          "best_time": null,
+          "age": 4,
+          "days_since_last": 26,
+          "gear": null,
+          "raw_json": "{\"no\": 3, \"name\": \"日光明照\", \"brand\": \"M109\", \"draw\": 12, \"weight_lb\": 126, \"jockey\": \"梁家俊\", \"jockey_allowance\": 0, \"trainer\": \"甘敏斯\", \"rating\": 71, \"rating_delta\": 0, \"declared_wt\": 1004, \"declared_wt_delta\": 5, \"last6\": \"11\", \"best_time\": null, \"age\": 4, \"days_since_last\": 26, \"gear\": null}"
+        },
+        {
+          "race_key": "20270101_ST_R10",
+          "no": 4,
+          "name": "至尊高速",
+          "brand": "M217",
+          "draw": 2,
+          "weight_lb": 125,
+          "jockey": "楊明綸",
+          "jockey_allowance": 0,
+          "trainer": "大衛希斯",
+          "rating": 70,
+          "rating_delta": null,
+          "declared_wt": 1144,
+          "declared_wt_delta": null,
+          "last6": null,
+          "best_time": null,
+          "age": 4,
+          "days_since_last": null,
+          "gear": "CP-",
+          "raw_json": "{\"no\": 4, \"name\": \"至尊高速\", \"brand\": \"M217\", \"draw\": 2, \"weight_lb\": 125, \"jockey\": \"楊明綸\", \"jockey_allowance\": 0, \"trainer\": \"大衛希斯\", \"rating\": 70, \"rating_delta\": null, \"declared_wt\": 1144, \"declared_wt_delta\": null, \"last6\": null, \"best_time\": null, \"age\": 4, \"days_since_last\": null, \"gear\": \"CP-\"}"
+        },
+        {
+          "race_key": "20270101_ST_R10",
+          "no": 5,
+          "name": "膨才",
+          "brand": "K076",
+          "draw": 9,
+          "weight_lb": 125,
+          "jockey": "黎應揚",
+          "jockey_allowance": 0,
+          "trainer": "蘇偉賢",
+          "rating": 70,
+          "rating_delta": 0,
+          "declared_wt": 1125,
+          "declared_wt_delta": -8,
+          "last6": "8/9/1/5/14/8",
+          "best_time": "1.34.29",
+          "age": 6,
+          "days_since_last": 16,
+          "gear": "CP",
+          "raw_json": "{\"no\": 5, \"name\": \"膨才\", \"brand\": \"K076\", \"draw\": 9, \"weight_lb\": 125, \"jockey\": \"黎應揚\", \"jockey_allowance\": 0, \"trainer\": \"蘇偉賢\", \"rating\": 70, \"rating_delta\": 0, \"declared_wt\": 1125, \"declared_wt_delta\": -8, \"last6\": \"8/9/1/5/14/8\", \"best_time\": \"1.34.29\", \"age\": 6, \"days_since_last\": 16, \"gear\": \"CP\"}"
+        },
+        {
+          "race_key": "20270101_ST_R10",
+          "no": 6,
+          "name": "共享富裕",
+          "brand": "J390",
+          "draw": 10,
+          "weight_lb": 124,
+          "jockey": "巴度",
+          "jockey_allowance": 0,
+          "trainer": "方嘉柏",
+          "rating": 69,
+          "rating_delta": -2,
+          "declared_wt": 1042,
+          "declared_wt_delta": 8,
+          "last6": "9/8/8/9/1/8",
+          "best_time": "1.33.70",
+          "age": 6,
+          "days_since_last": 40,
+          "gear": "B-/TT",
+          "raw_json": "{\"no\": 6, \"name\": \"共享富裕\", \"brand\": \"J390\", \"draw\": 10, \"weight_lb\": 124, \"jockey\": \"巴度\", \"jockey_allowance\": 0, \"trainer\": \"方嘉柏\", \"rating\": 69, \"rating_delta\": -2, \"declared_wt\": 1042, \"declared_wt_delta\": 8, \"last6\": \"9/8/8/9/1/8\", \"best_time\": \"1.33.70\", \"age\": 6, \"days_since_last\": 40, \"gear\": \"B-/TT\"}"
+        },
+        {
+          "race_key": "20270101_ST_R10",
+          "no": 7,
+          "name": "步風影",
+          "brand": "L179",
+          "draw": 6,
+          "weight_lb": 124,
+          "jockey": "袁幸堯",
+          "jockey_allowance": -7,
+          "trainer": "伍鵬志",
+          "rating": 69,
+          "rating_delta": 0,
+          "declared_wt": 1199,
+          "declared_wt_delta": 14,
+          "last6": "12/7/1/1/11/2",
+          "best_time": null,
+          "age": 4,
+          "days_since_last": 33,
+          "gear": "PC1",
+          "raw_json": "{\"no\": 7, \"name\": \"步風影\", \"brand\": \"L179\", \"draw\": 6, \"weight_lb\": 124, \"jockey\": \"袁幸堯\", \"jockey_allowance\": -7, \"trainer\": \"伍鵬志\", \"rating\": 69, \"rating_delta\": 0, \"declared_wt\": 1199, \"declared_wt_delta\": 14, \"last6\": \"12/7/1/1/11/2\", \"best_time\": null, \"age\": 4, \"days_since_last\": 33, \"gear\": \"PC1\"}"
+        },
+        {
+          "race_key": "20270101_ST_R10",
+          "no": 8,
+          "name": "浪漫鬥士",
+          "brand": "L240",
+          "draw": 13,
+          "weight_lb": 123,
+          "jockey": "艾道拿",
+          "jockey_allowance": 0,
+          "trainer": "沈集成",
+          "rating": 68,
+          "rating_delta": -2,
+          "declared_wt": 1014,
+          "declared_wt_delta": 2,
+          "last6": "8/9/11/9/2/1",
+          "best_time": null,
+          "age": 4,
+          "days_since_last": 19,
+          "gear": "TT",
+          "raw_json": "{\"no\": 8, \"name\": \"浪漫鬥士\", \"brand\": \"L240\", \"draw\": 13, \"weight_lb\": 123, \"jockey\": \"艾道拿\", \"jockey_allowance\": 0, \"trainer\": \"沈集成\", \"rating\": 68, \"rating_delta\": -2, \"declared_wt\": 1014, \"declared_wt_delta\": 2, \"last6\": \"8/9/11/9/2/1\", \"best_time\": null, \"age\": 4, \"days_since_last\": 19, \"gear\": \"TT\"}"
+        },
+        {
+          "race_key": "20270101_ST_R10",
+          "no": 9,
+          "name": "自然動力",
+          "brand": "K256",
+          "draw": 11,
+          "weight_lb": 121,
+          "jockey": "紀仁安",
+          "jockey_allowance": 0,
+          "trainer": "姚本輝",
+          "rating": 66,
+          "rating_delta": 0,
+          "declared_wt": 1179,
+          "declared_wt_delta": 19,
+          "last6": "7/1/14/7/14/12",
+          "best_time": "1.34.95",
+          "age": 6,
+          "days_since_last": 33,
+          "gear": "B/TT",
+          "raw_json": "{\"no\": 9, \"name\": \"自然動力\", \"brand\": \"K256\", \"draw\": 11, \"weight_lb\": 121, \"jockey\": \"紀仁安\", \"jockey_allowance\": 0, \"trainer\": \"姚本輝\", \"rating\": 66, \"rating_delta\": 0, \"declared_wt\": 1179, \"declared_wt_delta\": 19, \"last6\": \"7/1/14/7/14/12\", \"best_time\": \"1.34.95\", \"age\": 6, \"days_since_last\": 33, \"gear\": \"B/TT\"}"
+        },
+        {
+          "race_key": "20270101_ST_R10",
+          "no": 10,
+          "name": "建測羣英",
+          "brand": "H070",
+          "draw": 1,
+          "weight_lb": 120,
+          "jockey": "艾兆禮",
+          "jockey_allowance": 0,
+          "trainer": "黎昭昇",
+          "rating": 65,
+          "rating_delta": 0,
+          "declared_wt": 1218,
+          "declared_wt_delta": -8,
+          "last6": "9/1/9/7/5/12",
+          "best_time": null,
+          "age": 8,
+          "days_since_last": 12,
+          "gear": "B/TT",
+          "raw_json": "{\"no\": 10, \"name\": \"建測羣英\", \"brand\": \"H070\", \"draw\": 1, \"weight_lb\": 120, \"jockey\": \"艾兆禮\", \"jockey_allowance\": 0, \"trainer\": \"黎昭昇\", \"rating\": 65, \"rating_delta\": 0, \"declared_wt\": 1218, \"declared_wt_delta\": -8, \"last6\": \"9/1/9/7/5/12\", \"best_time\": null, \"age\": 8, \"days_since_last\": 12, \"gear\": \"B/TT\"}"
+        },
+        {
+          "race_key": "20270101_ST_R10",
+          "no": 11,
+          "name": "炎龍",
+          "brand": "L563",
+          "draw": 3,
+          "weight_lb": 119,
+          "jockey": "鍾易禮",
+          "jockey_allowance": -2,
+          "trainer": "告東尼",
+          "rating": 64,
+          "rating_delta": -2,
+          "declared_wt": 1130,
+          "declared_wt_delta": 7,
+          "last6": "11/14",
+          "best_time": null,
+          "age": 4,
+          "days_since_last": 12,
+          "gear": "B/TT",
+          "raw_json": "{\"no\": 11, \"name\": \"炎龍\", \"brand\": \"L563\", \"draw\": 3, \"weight_lb\": 119, \"jockey\": \"鍾易禮\", \"jockey_allowance\": -2, \"trainer\": \"告東尼\", \"rating\": 64, \"rating_delta\": -2, \"declared_wt\": 1130, \"declared_wt_delta\": 7, \"last6\": \"11/14\", \"best_time\": null, \"age\": 4, \"days_since_last\": 12, \"gear\": \"B/TT\"}"
+        },
+        {
+          "race_key": "20270101_ST_R10",
+          "no": 12,
+          "name": "健康波",
+          "brand": "L431",
+          "draw": 8,
+          "weight_lb": 119,
+          "jockey": "蔡明紹",
+          "jockey_allowance": 0,
+          "trainer": "巫偉傑",
+          "rating": 64,
+          "rating_delta": 1,
+          "declared_wt": 1158,
+          "declared_wt_delta": 4,
+          "last6": "3/7/12",
+          "best_time": null,
+          "age": 4,
+          "days_since_last": 16,
+          "gear": "TT",
+          "raw_json": "{\"no\": 12, \"name\": \"健康波\", \"brand\": \"L431\", \"draw\": 8, \"weight_lb\": 119, \"jockey\": \"蔡明紹\", \"jockey_allowance\": 0, \"trainer\": \"巫偉傑\", \"rating\": 64, \"rating_delta\": 1, \"declared_wt\": 1158, \"declared_wt_delta\": 4, \"last6\": \"3/7/12\", \"best_time\": null, \"age\": 4, \"days_since_last\": 16, \"gear\": \"TT\"}"
+        },
+        {
+          "race_key": "20270101_ST_R10",
+          "no": 13,
+          "name": "錶之勁勝",
+          "brand": "M085",
+          "draw": 14,
+          "weight_lb": 119,
+          "jockey": "何澤堯",
+          "jockey_allowance": 0,
+          "trainer": "呂健威",
+          "rating": 64,
+          "rating_delta": null,
+          "declared_wt": 1180,
+          "declared_wt_delta": null,
+          "last6": null,
+          "best_time": null,
+          "age": 4,
+          "days_since_last": null,
+          "gear": null,
+          "raw_json": "{\"no\": 13, \"name\": \"錶之勁勝\", \"brand\": \"M085\", \"draw\": 14, \"weight_lb\": 119, \"jockey\": \"何澤堯\", \"jockey_allowance\": 0, \"trainer\": \"呂健威\", \"rating\": 64, \"rating_delta\": null, \"declared_wt\": 1180, \"declared_wt_delta\": null, \"last6\": null, \"best_time\": null, \"age\": 4, \"days_since_last\": null, \"gear\": null}"
+        },
+        {
+          "race_key": "20270101_ST_R10",
+          "no": 14,
+          "name": "手到快來",
+          "brand": "L299",
+          "draw": 7,
+          "weight_lb": 115,
+          "jockey": "田泰安",
+          "jockey_allowance": 0,
+          "trainer": "桂福特",
+          "rating": 60,
+          "rating_delta": -2,
+          "declared_wt": 1167,
+          "declared_wt_delta": 8,
+          "last6": "10/6/11",
+          "best_time": null,
+          "age": 4,
+          "days_since_last": 26,
+          "gear": "TT",
+          "raw_json": "{\"no\": 14, \"name\": \"手到快來\", \"brand\": \"L299\", \"draw\": 7, \"weight_lb\": 115, \"jockey\": \"田泰安\", \"jockey_allowance\": 0, \"trainer\": \"桂福特\", \"rating\": 60, \"rating_delta\": -2, \"declared_wt\": 1167, \"declared_wt_delta\": 8, \"last6\": \"10/6/11\", \"best_time\": null, \"age\": 4, \"days_since_last\": 26, \"gear\": \"TT\"}"
+        }
+      ],
+      "snapshot_count": 1,
+      "odds_snapshot_count": 1,
+      "has_trend": false,
+      "flow_status": "單一快照（無走勢）",
+      "latest_captured_at": "2027-01-01T01:15:15+08:00",
+      "latest_minutes_to_post": 959.75,
+      "latest_pool_win": 260866.0,
+      "latest_pool_pla": 161458.0,
+      "flow": {
+        "snapshot_count": 1,
+        "odds_snapshot_count": 1,
+        "has_trend": false,
+        "has_frozen_data": false,
+        "status": "單一快照（無走勢）",
+        "first_captured_at": "2027-01-01T01:15:15+08:00",
+        "latest_captured_at": "2027-01-01T01:15:15+08:00",
+        "latest_minutes_to_post": 959.75,
+        "latest_pool_win": 260866.0,
+        "latest_pool_pla": 161458.0,
+        "horses": {
+          "1": {
+            "no": 1,
+            "scratched": false,
+            "first_win": 4.2,
+            "prev_win": null,
+            "latest_win": 4.2,
+            "latest_place": 3.3,
+            "market_prob_first": 0.1949,
+            "market_prob_latest": 0.1949,
+            "odds_chg_vs_first": null,
+            "odds_chg_vs_prev": null,
+            "min_win_seen": 4.2,
+            "max_drop_pct": null,
+            "delta_share_vs_first": null,
+            "delta_share_vs_prev": null,
+            "est_bet_delta_share": null,
+            "signals": [
+              "無走勢"
+            ],
+            "flow_score": null,
+            "moneyflow_notes": [
+              {
+                "captured_at": "2027-01-01T01:15:15+08:00",
+                "source": "tipsme",
+                "metric": "win_inv",
+                "value": 22000.0,
+                "text": "獨贏隔夜20.5K+4h 1.5K(22.0K)；位置隔夜12.7K+4h 0.9K(13.6K)；標記:皇"
+              }
+            ]
+          },
+          "2": {
+            "no": 2,
+            "scratched": false,
+            "first_win": 5.6,
+            "prev_win": null,
+            "latest_win": 5.6,
+            "latest_place": 2.0,
+            "market_prob_first": 0.1461,
+            "market_prob_latest": 0.1461,
+            "odds_chg_vs_first": null,
+            "odds_chg_vs_prev": null,
+            "min_win_seen": 5.6,
+            "max_drop_pct": null,
+            "delta_share_vs_first": null,
+            "delta_share_vs_prev": null,
+            "est_bet_delta_share": null,
+            "signals": [
+              "無走勢"
+            ],
+            "flow_score": null,
+            "moneyflow_notes": [
+              {
+                "captured_at": "2027-01-01T01:15:15+08:00",
+                "source": "tipsme",
+                "metric": "win_inv",
+                "value": 22900.0,
+                "text": "獨贏隔夜21.4K+4h 1.5K(22.9K)；位置隔夜12.6K+4h 0.9K(13.5K)"
+              }
+            ]
+          },
+          "3": {
+            "no": 3,
+            "scratched": false,
+            "first_win": 40.0,
+            "prev_win": null,
+            "latest_win": 40.0,
+            "latest_place": 9.2,
+            "market_prob_first": 0.0205,
+            "market_prob_latest": 0.0205,
+            "odds_chg_vs_first": null,
+            "odds_chg_vs_prev": null,
+            "min_win_seen": 40.0,
+            "max_drop_pct": null,
+            "delta_share_vs_first": null,
+            "delta_share_vs_prev": null,
+            "est_bet_delta_share": null,
+            "signals": [
+              "無走勢"
+            ],
+            "flow_score": null,
+            "moneyflow_notes": [
+              {
+                "captured_at": "2027-01-01T01:15:15+08:00",
+                "source": "tipsme",
+                "metric": "win_inv",
+                "value": 9100.0,
+                "text": "獨贏隔夜8.7K+4h 0.4K(9.1K)；位置隔夜6.1K+4h 0.6K(6.7K)；標記:優"
+              }
+            ]
+          },
+          "4": {
+            "no": 4,
+            "scratched": false,
+            "first_win": 15.0,
+            "prev_win": null,
+            "latest_win": 15.0,
+            "latest_place": 3.4,
+            "market_prob_first": 0.0546,
+            "market_prob_latest": 0.0546,
+            "odds_chg_vs_first": null,
+            "odds_chg_vs_prev": null,
+            "min_win_seen": 15.0,
+            "max_drop_pct": null,
+            "delta_share_vs_first": null,
+            "delta_share_vs_prev": null,
+            "est_bet_delta_share": null,
+            "signals": [
+              "無走勢"
+            ],
+            "flow_score": null,
+            "moneyflow_notes": [
+              {
+                "captured_at": "2027-01-01T01:15:15+08:00",
+                "source": "tipsme",
+                "metric": "win_inv",
+                "value": 19000.0,
+                "text": "獨贏隔夜16.9K+4h 2.1K(19.0K)；位置隔夜11.3K+4h 1.2K(12.5K)"
+              }
+            ]
+          },
+          "5": {
+            "no": 5,
+            "scratched": false,
+            "first_win": 22.0,
+            "prev_win": null,
+            "latest_win": 22.0,
+            "latest_place": 5.2,
+            "market_prob_first": 0.0372,
+            "market_prob_latest": 0.0372,
+            "odds_chg_vs_first": null,
+            "odds_chg_vs_prev": null,
+            "min_win_seen": 22.0,
+            "max_drop_pct": null,
+            "delta_share_vs_first": null,
+            "delta_share_vs_prev": null,
+            "est_bet_delta_share": null,
+            "signals": [
+              "無走勢"
+            ],
+            "flow_score": null,
+            "moneyflow_notes": [
+              {
+                "captured_at": "2027-01-01T01:15:15+08:00",
+                "source": "tipsme",
+                "metric": "win_inv",
+                "value": 18400.0,
+                "text": "獨贏隔夜17.0K+4h 1.4K(18.4K)；位置隔夜9.3K+4h 1.0K(10.3K)；標記:優"
+              }
+            ]
+          },
+          "6": {
+            "no": 6,
+            "scratched": false,
+            "first_win": 13.0,
+            "prev_win": null,
+            "latest_win": 13.0,
+            "latest_place": 3.6,
+            "market_prob_first": 0.063,
+            "market_prob_latest": 0.063,
+            "odds_chg_vs_first": null,
+            "odds_chg_vs_prev": null,
+            "min_win_seen": 13.0,
+            "max_drop_pct": null,
+            "delta_share_vs_first": null,
+            "delta_share_vs_prev": null,
+            "est_bet_delta_share": null,
+            "signals": [
+              "無走勢"
+            ],
+            "flow_score": null,
+            "moneyflow_notes": [
+              {
+                "captured_at": "2027-01-01T01:15:15+08:00",
+                "source": "tipsme",
+                "metric": "win_inv",
+                "value": 23600.0,
+                "text": "獨贏隔夜21.8K+4h 1.8K(23.6K)；位置隔夜11.4K+4h 0.9K(12.3K)；標記:優"
+              }
+            ]
+          },
+          "7": {
+            "no": 7,
+            "scratched": false,
+            "first_win": 8.2,
+            "prev_win": null,
+            "latest_win": 8.2,
+            "latest_place": 2.9,
+            "market_prob_first": 0.0998,
+            "market_prob_latest": 0.0998,
+            "odds_chg_vs_first": null,
+            "odds_chg_vs_prev": null,
+            "min_win_seen": 8.2,
+            "max_drop_pct": null,
+            "delta_share_vs_first": null,
+            "delta_share_vs_prev": null,
+            "est_bet_delta_share": null,
+            "signals": [
+              "無走勢"
+            ],
+            "flow_score": null,
+            "moneyflow_notes": [
+              {
+                "captured_at": "2027-01-01T01:15:15+08:00",
+                "source": "tipsme",
+                "metric": "win_inv",
+                "value": 22300.0,
+                "text": "獨贏隔夜20.8K+4h 1.5K(22.3K)；位置隔夜12.7K+4h 0.9K(13.6K)"
+              }
+            ]
+          },
+          "8": {
+            "no": 8,
+            "scratched": false,
+            "first_win": 32.0,
+            "prev_win": null,
+            "latest_win": 32.0,
+            "latest_place": 7.0,
+            "market_prob_first": 0.0256,
+            "market_prob_latest": 0.0256,
+            "odds_chg_vs_first": null,
+            "odds_chg_vs_prev": null,
+            "min_win_seen": 32.0,
+            "max_drop_pct": null,
+            "delta_share_vs_first": null,
+            "delta_share_vs_prev": null,
+            "est_bet_delta_share": null,
+            "signals": [
+              "無走勢"
+            ],
+            "flow_score": null,
+            "moneyflow_notes": [
+              {
+                "captured_at": "2027-01-01T01:15:15+08:00",
+                "source": "tipsme",
+                "metric": "win_inv",
+                "value": 16000.0,
+                "text": "獨贏隔夜15.3K+4h 0.7K(16.0K)；位置隔夜8.0K+4h 0.8K(8.8K)"
+              }
+            ]
+          },
+          "9": {
+            "no": 9,
+            "scratched": false,
+            "first_win": 14.0,
+            "prev_win": null,
+            "latest_win": 14.0,
+            "latest_place": 4.0,
+            "market_prob_first": 0.0585,
+            "market_prob_latest": 0.0585,
+            "odds_chg_vs_first": null,
+            "odds_chg_vs_prev": null,
+            "min_win_seen": 14.0,
+            "max_drop_pct": null,
+            "delta_share_vs_first": null,
+            "delta_share_vs_prev": null,
+            "est_bet_delta_share": null,
+            "signals": [
+              "無走勢"
+            ],
+            "flow_score": null,
+            "moneyflow_notes": [
+              {
+                "captured_at": "2027-01-01T01:15:15+08:00",
+                "source": "tipsme",
+                "metric": "win_inv",
+                "value": 22500.0,
+                "text": "獨贏隔夜21.1K+4h 1.4K(22.5K)；位置隔夜13.4K+4h 0.5K(13.9K)；標記:優"
+              }
+            ]
+          },
+          "10": {
+            "no": 10,
+            "scratched": false,
+            "first_win": 22.0,
+            "prev_win": null,
+            "latest_win": 22.0,
+            "latest_place": 5.1,
+            "market_prob_first": 0.0372,
+            "market_prob_latest": 0.0372,
+            "odds_chg_vs_first": null,
+            "odds_chg_vs_prev": null,
+            "min_win_seen": 22.0,
+            "max_drop_pct": null,
+            "delta_share_vs_first": null,
+            "delta_share_vs_prev": null,
+            "est_bet_delta_share": null,
+            "signals": [
+              "無走勢"
+            ],
+            "flow_score": null,
+            "moneyflow_notes": [
+              {
+                "captured_at": "2027-01-01T01:15:15+08:00",
+                "source": "tipsme",
+                "metric": "win_inv",
+                "value": 16400.0,
+                "text": "獨贏隔夜15.2K+4h 1.2K(16.4K)；位置隔夜10.7K+4h 0.7K(11.4K)"
+              }
+            ]
+          },
+          "11": {
+            "no": 11,
+            "scratched": false,
+            "first_win": 35.0,
+            "prev_win": null,
+            "latest_win": 35.0,
+            "latest_place": 9.0,
+            "market_prob_first": 0.0234,
+            "market_prob_latest": 0.0234,
+            "odds_chg_vs_first": null,
+            "odds_chg_vs_prev": null,
+            "min_win_seen": 35.0,
+            "max_drop_pct": null,
+            "delta_share_vs_first": null,
+            "delta_share_vs_prev": null,
+            "est_bet_delta_share": null,
+            "signals": [
+              "無走勢"
+            ],
+            "flow_score": null,
+            "moneyflow_notes": [
+              {
+                "captured_at": "2027-01-01T01:15:15+08:00",
+                "source": "tipsme",
+                "metric": "win_inv",
+                "value": 12100.0,
+                "text": "獨贏隔夜11.3K+4h 0.8K(12.1K)；位置隔夜7.6K+4h 0.7K(8.3K)"
+              }
+            ]
+          },
+          "12": {
+            "no": 12,
+            "scratched": false,
+            "first_win": 4.9,
+            "prev_win": null,
+            "latest_win": 4.9,
+            "latest_place": 1.7,
+            "market_prob_first": 0.167,
+            "market_prob_latest": 0.167,
+            "odds_chg_vs_first": null,
+            "odds_chg_vs_prev": null,
+            "min_win_seen": 4.9,
+            "max_drop_pct": null,
+            "delta_share_vs_first": null,
+            "delta_share_vs_prev": null,
+            "est_bet_delta_share": null,
+            "signals": [
+              "無走勢"
+            ],
+            "flow_score": null,
+            "moneyflow_notes": [
+              {
+                "captured_at": "2027-01-01T01:15:15+08:00",
+                "source": "tipsme",
+                "metric": "win_inv",
+                "value": 22100.0,
+                "text": "獨贏隔夜20.4K+4h 1.7K(22.1K)；位置隔夜12.2K+4h 1.0K(13.2K)"
+              }
+            ]
+          },
+          "13": {
+            "no": 13,
+            "scratched": false,
+            "first_win": 20.0,
+            "prev_win": null,
+            "latest_win": 20.0,
+            "latest_place": 5.5,
+            "market_prob_first": 0.0409,
+            "market_prob_latest": 0.0409,
+            "odds_chg_vs_first": null,
+            "odds_chg_vs_prev": null,
+            "min_win_seen": 20.0,
+            "max_drop_pct": null,
+            "delta_share_vs_first": null,
+            "delta_share_vs_prev": null,
+            "est_bet_delta_share": null,
+            "signals": [
+              "無走勢"
+            ],
+            "flow_score": null,
+            "moneyflow_notes": [
+              {
+                "captured_at": "2027-01-01T01:15:15+08:00",
+                "source": "tipsme",
+                "metric": "win_inv",
+                "value": 16800.0,
+                "text": "獨贏隔夜15.7K+4h 1.1K(16.8K)；位置隔夜8.9K+4h 0.9K(9.8K)；標記:皇"
+              }
+            ]
+          },
+          "14": {
+            "no": 14,
+            "scratched": false,
+            "first_win": 26.0,
+            "prev_win": null,
+            "latest_win": 26.0,
+            "latest_place": 6.1,
+            "market_prob_first": 0.0315,
+            "market_prob_latest": 0.0315,
+            "odds_chg_vs_first": null,
+            "odds_chg_vs_prev": null,
+            "min_win_seen": 26.0,
+            "max_drop_pct": null,
+            "delta_share_vs_first": null,
+            "delta_share_vs_prev": null,
+            "est_bet_delta_share": null,
+            "signals": [
+              "無走勢"
+            ],
+            "flow_score": null,
+            "moneyflow_notes": [
+              {
+                "captured_at": "2027-01-01T01:15:15+08:00",
+                "source": "tipsme",
+                "metric": "win_inv",
+                "value": 15600.0,
+                "text": "獨贏隔夜14.5K+4h 1.1K(15.6K)；位置隔夜11.9K+4h 0.7K(12.6K)；標記:皇"
+              }
+            ]
+          }
+        }
+      },
+      "model": null,
+      "top_pick": null,
+      "has_report": false,
+      "report_md": null,
+      "checkpoints": [
+        {
+          "label": "T-30m",
+          "time": "16:45"
+        },
+        {
+          "label": "T-15m",
+          "time": "17:00"
+        },
+        {
+          "label": "T-5m",
+          "time": "17:10"
+        }
+      ]
+    },
+    {
+      "race_key": "20270101_ST_R11",
+      "race_date": "2027-01-01",
+      "venue": "ST",
+      "venue_zh": "沙田",
+      "race_no": 11,
+      "name": "山林讓賽",
+      "post_time": "17:50",
+      "surface": "草地",
+      "course": "B+2",
+      "distance_m": 1400,
+      "going": "好地",
+      "class": "第三班",
+      "rating_band": "80-60",
+      "prize": "$1,860,000",
+      "runners": [
+        {
+          "race_key": "20270101_ST_R11",
+          "no": 1,
+          "name": "綠野飛馳",
+          "brand": "K245",
+          "draw": 10,
+          "weight_lb": 133,
+          "jockey": "奧爾民",
+          "jockey_allowance": 0,
+          "trainer": "蔡約翰",
+          "rating": 78,
+          "rating_delta": 0,
+          "declared_wt": 1133,
+          "declared_wt_delta": 20,
+          "last6": "5/2/6/2/2/2",
+          "best_time": "1.20.87",
+          "age": 5,
+          "days_since_last": 173,
+          "gear": "P/TT",
+          "raw_json": "{\"no\": 1, \"name\": \"綠野飛馳\", \"brand\": \"K245\", \"draw\": 10, \"weight_lb\": 133, \"jockey\": \"奧爾民\", \"jockey_allowance\": 0, \"trainer\": \"蔡約翰\", \"rating\": 78, \"rating_delta\": 0, \"declared_wt\": 1133, \"declared_wt_delta\": 20, \"last6\": \"5/2/6/2/2/2\", \"best_time\": \"1.20.87\", \"age\": 5, \"days_since_last\": 173, \"gear\": \"P/TT\"}"
+        },
+        {
+          "race_key": "20270101_ST_R11",
+          "no": 2,
+          "name": "君子愛才",
+          "brand": "M037",
+          "draw": 4,
+          "weight_lb": 128,
+          "jockey": "何澤堯",
+          "jockey_allowance": 0,
+          "trainer": "葉楚航",
+          "rating": 73,
+          "rating_delta": 0,
+          "declared_wt": 1097,
+          "declared_wt_delta": -7,
+          "last6": "9",
+          "best_time": "1.22.73",
+          "age": 4,
+          "days_since_last": 19,
+          "gear": "B-/TT1",
+          "raw_json": "{\"no\": 2, \"name\": \"君子愛才\", \"brand\": \"M037\", \"draw\": 4, \"weight_lb\": 128, \"jockey\": \"何澤堯\", \"jockey_allowance\": 0, \"trainer\": \"葉楚航\", \"rating\": 73, \"rating_delta\": 0, \"declared_wt\": 1097, \"declared_wt_delta\": -7, \"last6\": \"9\", \"best_time\": \"1.22.73\", \"age\": 4, \"days_since_last\": 19, \"gear\": \"B-/TT1\"}"
+        },
+        {
+          "race_key": "20270101_ST_R11",
+          "no": 3,
+          "name": "包裝明將",
+          "brand": "L013",
+          "draw": 6,
+          "weight_lb": 127,
+          "jockey": "紀仁安",
+          "jockey_allowance": 0,
+          "trainer": "姚本輝",
+          "rating": 72,
+          "rating_delta": 0,
+          "declared_wt": 1119,
+          "declared_wt_delta": -11,
+          "last6": "5/8/1/5/1/2",
+          "best_time": "1.20.51",
+          "age": 5,
+          "days_since_last": 26,
+          "gear": "B",
+          "raw_json": "{\"no\": 3, \"name\": \"包裝明將\", \"brand\": \"L013\", \"draw\": 6, \"weight_lb\": 127, \"jockey\": \"紀仁安\", \"jockey_allowance\": 0, \"trainer\": \"姚本輝\", \"rating\": 72, \"rating_delta\": 0, \"declared_wt\": 1119, \"declared_wt_delta\": -11, \"last6\": \"5/8/1/5/1/2\", \"best_time\": \"1.20.51\", \"age\": 5, \"days_since_last\": 26, \"gear\": \"B\"}"
+        },
+        {
+          "race_key": "20270101_ST_R11",
+          "no": 4,
+          "name": "超勁赤兔",
+          "brand": "K312",
+          "draw": 3,
+          "weight_lb": 127,
+          "jockey": "黎應揚",
+          "jockey_allowance": 0,
+          "trainer": "羅富全",
+          "rating": 72,
+          "rating_delta": -2,
+          "declared_wt": 1157,
+          "declared_wt_delta": 0,
+          "last6": "4/10/7/6/7/3",
+          "best_time": "1.21.03",
+          "age": 5,
+          "days_since_last": 19,
+          "gear": "H/TT",
+          "raw_json": "{\"no\": 4, \"name\": \"超勁赤兔\", \"brand\": \"K312\", \"draw\": 3, \"weight_lb\": 127, \"jockey\": \"黎應揚\", \"jockey_allowance\": 0, \"trainer\": \"羅富全\", \"rating\": 72, \"rating_delta\": -2, \"declared_wt\": 1157, \"declared_wt_delta\": 0, \"last6\": \"4/10/7/6/7/3\", \"best_time\": \"1.21.03\", \"age\": 5, \"days_since_last\": 19, \"gear\": \"H/TT\"}"
+        },
+        {
+          "race_key": "20270101_ST_R11",
+          "no": 5,
+          "name": "做好自己",
+          "brand": "J444",
+          "draw": 12,
+          "weight_lb": 126,
+          "jockey": "周俊樂",
+          "jockey_allowance": -2,
+          "trainer": "呂健威",
+          "rating": 71,
+          "rating_delta": 0,
+          "declared_wt": 1057,
+          "declared_wt_delta": 2,
+          "last6": "6/1/7/6/4/3",
+          "best_time": "1.21.14",
+          "age": 6,
+          "days_since_last": 23,
+          "gear": "XB/TT",
+          "raw_json": "{\"no\": 5, \"name\": \"做好自己\", \"brand\": \"J444\", \"draw\": 12, \"weight_lb\": 126, \"jockey\": \"周俊樂\", \"jockey_allowance\": -2, \"trainer\": \"呂健威\", \"rating\": 71, \"rating_delta\": 0, \"declared_wt\": 1057, \"declared_wt_delta\": 2, \"last6\": \"6/1/7/6/4/3\", \"best_time\": \"1.21.14\", \"age\": 6, \"days_since_last\": 23, \"gear\": \"XB/TT\"}"
+        },
+        {
+          "race_key": "20270101_ST_R11",
+          "no": 6,
+          "name": "大眾福星",
+          "brand": "K172",
+          "draw": 11,
+          "weight_lb": 124,
+          "jockey": "艾道拿",
+          "jockey_allowance": 0,
+          "trainer": "羅富全",
+          "rating": 69,
+          "rating_delta": -1,
+          "declared_wt": 1119,
+          "declared_wt_delta": 18,
+          "last6": "4/4/13/8/2/7",
+          "best_time": "1.21.04",
+          "age": 6,
+          "days_since_last": 26,
+          "gear": null,
+          "raw_json": "{\"no\": 6, \"name\": \"大眾福星\", \"brand\": \"K172\", \"draw\": 11, \"weight_lb\": 124, \"jockey\": \"艾道拿\", \"jockey_allowance\": 0, \"trainer\": \"羅富全\", \"rating\": 69, \"rating_delta\": -1, \"declared_wt\": 1119, \"declared_wt_delta\": 18, \"last6\": \"4/4/13/8/2/7\", \"best_time\": \"1.21.04\", \"age\": 6, \"days_since_last\": 26, \"gear\": null}"
+        },
+        {
+          "race_key": "20270101_ST_R11",
+          "no": 7,
+          "name": "運來煌星",
+          "brand": "L383",
+          "draw": 13,
+          "weight_lb": 120,
+          "jockey": "鍾易禮",
+          "jockey_allowance": -2,
+          "trainer": "巫偉傑",
+          "rating": 65,
+          "rating_delta": 0,
+          "declared_wt": 1090,
+          "declared_wt_delta": -8,
+          "last6": "7",
+          "best_time": null,
+          "age": 4,
+          "days_since_last": 19,
+          "gear": "TT",
+          "raw_json": "{\"no\": 7, \"name\": \"運來煌星\", \"brand\": \"L383\", \"draw\": 13, \"weight_lb\": 120, \"jockey\": \"鍾易禮\", \"jockey_allowance\": -2, \"trainer\": \"巫偉傑\", \"rating\": 65, \"rating_delta\": 0, \"declared_wt\": 1090, \"declared_wt_delta\": -8, \"last6\": \"7\", \"best_time\": null, \"age\": 4, \"days_since_last\": 19, \"gear\": \"TT\"}"
+        },
+        {
+          "race_key": "20270101_ST_R11",
+          "no": 8,
+          "name": "仁仁有餘",
+          "brand": "J421",
+          "draw": 1,
+          "weight_lb": 120,
+          "jockey": "黃智弘",
+          "jockey_allowance": -3,
+          "trainer": "方嘉柏",
+          "rating": 65,
+          "rating_delta": 0,
+          "declared_wt": 1117,
+          "declared_wt_delta": -2,
+          "last6": "2/2/12/4/5/1",
+          "best_time": "1.21.45",
+          "age": 6,
+          "days_since_last": 19,
+          "gear": "TT",
+          "raw_json": "{\"no\": 8, \"name\": \"仁仁有餘\", \"brand\": \"J421\", \"draw\": 1, \"weight_lb\": 120, \"jockey\": \"黃智弘\", \"jockey_allowance\": -3, \"trainer\": \"方嘉柏\", \"rating\": 65, \"rating_delta\": 0, \"declared_wt\": 1117, \"declared_wt_delta\": -2, \"last6\": \"2/2/12/4/5/1\", \"best_time\": \"1.21.45\", \"age\": 6, \"days_since_last\": 19, \"gear\": \"TT\"}"
+        },
+        {
+          "race_key": "20270101_ST_R11",
+          "no": 9,
+          "name": "金滙千帥",
+          "brand": "J498",
+          "draw": 7,
+          "weight_lb": 120,
+          "jockey": "蔡明紹",
+          "jockey_allowance": 0,
+          "trainer": "賀賢",
+          "rating": 65,
+          "rating_delta": -1,
+          "declared_wt": 1087,
+          "declared_wt_delta": 21,
+          "last6": "8/8/2/13/1/7",
+          "best_time": "1.21.39",
+          "age": 5,
+          "days_since_last": 51,
+          "gear": "V",
+          "raw_json": "{\"no\": 9, \"name\": \"金滙千帥\", \"brand\": \"J498\", \"draw\": 7, \"weight_lb\": 120, \"jockey\": \"蔡明紹\", \"jockey_allowance\": 0, \"trainer\": \"賀賢\", \"rating\": 65, \"rating_delta\": -1, \"declared_wt\": 1087, \"declared_wt_delta\": 21, \"last6\": \"8/8/2/13/1/7\", \"best_time\": \"1.21.39\", \"age\": 5, \"days_since_last\": 51, \"gear\": \"V\"}"
+        },
+        {
+          "race_key": "20270101_ST_R11",
+          "no": 10,
+          "name": "美麗力量",
+          "brand": "M055",
+          "draw": 5,
+          "weight_lb": 119,
+          "jockey": "巴度",
+          "jockey_allowance": 0,
+          "trainer": "告東尼",
+          "rating": 64,
+          "rating_delta": -1,
+          "declared_wt": 1106,
+          "declared_wt_delta": 2,
+          "last6": "14/6",
+          "best_time": "1.22.93",
+          "age": 4,
+          "days_since_last": 26,
+          "gear": "TT",
+          "raw_json": "{\"no\": 10, \"name\": \"美麗力量\", \"brand\": \"M055\", \"draw\": 5, \"weight_lb\": 119, \"jockey\": \"巴度\", \"jockey_allowance\": 0, \"trainer\": \"告東尼\", \"rating\": 64, \"rating_delta\": -1, \"declared_wt\": 1106, \"declared_wt_delta\": 2, \"last6\": \"14/6\", \"best_time\": \"1.22.93\", \"age\": 4, \"days_since_last\": 26, \"gear\": \"TT\"}"
+        },
+        {
+          "race_key": "20270101_ST_R11",
+          "no": 11,
+          "name": "動力王",
+          "brand": "M026",
+          "draw": 8,
+          "weight_lb": 119,
+          "jockey": "田泰安",
+          "jockey_allowance": 0,
+          "trainer": "桂福特",
+          "rating": 64,
+          "rating_delta": 0,
+          "declared_wt": 1134,
+          "declared_wt_delta": 6,
+          "last6": "12",
+          "best_time": null,
+          "age": 4,
+          "days_since_last": 30,
+          "gear": "TT",
+          "raw_json": "{\"no\": 11, \"name\": \"動力王\", \"brand\": \"M026\", \"draw\": 8, \"weight_lb\": 119, \"jockey\": \"田泰安\", \"jockey_allowance\": 0, \"trainer\": \"桂福特\", \"rating\": 64, \"rating_delta\": 0, \"declared_wt\": 1134, \"declared_wt_delta\": 6, \"last6\": \"12\", \"best_time\": null, \"age\": 4, \"days_since_last\": 30, \"gear\": \"TT\"}"
+        },
+        {
+          "race_key": "20270101_ST_R11",
+          "no": 12,
+          "name": "包裝醒目",
+          "brand": "L536",
+          "draw": 9,
+          "weight_lb": 118,
+          "jockey": "班德禮",
+          "jockey_allowance": 0,
+          "trainer": "大衛希斯",
+          "rating": 63,
+          "rating_delta": 0,
+          "declared_wt": 1275,
+          "declared_wt_delta": -13,
+          "last6": "10/1/2",
+          "best_time": null,
+          "age": 4,
+          "days_since_last": 19,
+          "gear": "H-/XB/P1",
+          "raw_json": "{\"no\": 12, \"name\": \"包裝醒目\", \"brand\": \"L536\", \"draw\": 9, \"weight_lb\": 118, \"jockey\": \"班德禮\", \"jockey_allowance\": 0, \"trainer\": \"大衛希斯\", \"rating\": 63, \"rating_delta\": 0, \"declared_wt\": 1275, \"declared_wt_delta\": -13, \"last6\": \"10/1/2\", \"best_time\": null, \"age\": 4, \"days_since_last\": 19, \"gear\": \"H-/XB/P1\"}"
+        },
+        {
+          "race_key": "20270101_ST_R11",
+          "no": 13,
+          "name": "長勝猛將",
+          "brand": "L242",
+          "draw": 14,
+          "weight_lb": 117,
+          "jockey": "袁幸堯",
+          "jockey_allowance": -7,
+          "trainer": "伍鵬志",
+          "rating": 62,
+          "rating_delta": -2,
+          "declared_wt": 1092,
+          "declared_wt_delta": 11,
+          "last6": "11/12",
+          "best_time": null,
+          "age": 4,
+          "days_since_last": 16,
+          "gear": "TT",
+          "raw_json": "{\"no\": 13, \"name\": \"長勝猛將\", \"brand\": \"L242\", \"draw\": 14, \"weight_lb\": 117, \"jockey\": \"袁幸堯\", \"jockey_allowance\": -7, \"trainer\": \"伍鵬志\", \"rating\": 62, \"rating_delta\": -2, \"declared_wt\": 1092, \"declared_wt_delta\": 11, \"last6\": \"11/12\", \"best_time\": null, \"age\": 4, \"days_since_last\": 16, \"gear\": \"TT\"}"
+        },
+        {
+          "race_key": "20270101_ST_R11",
+          "no": 14,
+          "name": "閃電奇駿",
+          "brand": "L362",
+          "draw": 2,
+          "weight_lb": 115,
+          "jockey": "艾兆禮",
+          "jockey_allowance": 0,
+          "trainer": "甘敏斯",
+          "rating": 60,
+          "rating_delta": 1,
+          "declared_wt": 1068,
+          "declared_wt_delta": 6,
+          "last6": "2/1/4/1/3/7",
+          "best_time": null,
+          "age": 4,
+          "days_since_last": 16,
+          "gear": "TT",
+          "raw_json": "{\"no\": 14, \"name\": \"閃電奇駿\", \"brand\": \"L362\", \"draw\": 2, \"weight_lb\": 115, \"jockey\": \"艾兆禮\", \"jockey_allowance\": 0, \"trainer\": \"甘敏斯\", \"rating\": 60, \"rating_delta\": 1, \"declared_wt\": 1068, \"declared_wt_delta\": 6, \"last6\": \"2/1/4/1/3/7\", \"best_time\": null, \"age\": 4, \"days_since_last\": 16, \"gear\": \"TT\"}"
+        }
+      ],
+      "snapshot_count": 1,
+      "odds_snapshot_count": 1,
+      "has_trend": false,
+      "flow_status": "單一快照（無走勢）",
+      "latest_captured_at": "2027-01-01T01:15:15+08:00",
+      "latest_minutes_to_post": 994.75,
+      "latest_pool_win": 230947.0,
+      "latest_pool_pla": 162346.0,
+      "flow": {
+        "snapshot_count": 1,
+        "odds_snapshot_count": 1,
+        "has_trend": false,
+        "has_frozen_data": false,
+        "status": "單一快照（無走勢）",
+        "first_captured_at": "2027-01-01T01:15:15+08:00",
+        "latest_captured_at": "2027-01-01T01:15:15+08:00",
+        "latest_minutes_to_post": 994.75,
+        "latest_pool_win": 230947.0,
+        "latest_pool_pla": 162346.0,
+        "horses": {
+          "1": {
+            "no": 1,
+            "scratched": false,
+            "first_win": 4.4,
+            "prev_win": null,
+            "latest_win": 4.4,
+            "latest_place": 2.5,
+            "market_prob_first": 0.1852,
+            "market_prob_latest": 0.1852,
+            "odds_chg_vs_first": null,
+            "odds_chg_vs_prev": null,
+            "min_win_seen": 4.4,
+            "max_drop_pct": null,
+            "delta_share_vs_first": null,
+            "delta_share_vs_prev": null,
+            "est_bet_delta_share": null,
+            "signals": [
+              "無走勢"
+            ],
+            "flow_score": null,
+            "moneyflow_notes": [
+              {
+                "captured_at": "2027-01-01T01:15:15+08:00",
+                "source": "tipsme",
+                "metric": "win_inv",
+                "value": 19700.0,
+                "text": "獨贏隔夜18.6K+4h 1.1K(19.7K)；位置隔夜12.9K+4h 0.6K(13.5K)"
+              }
+            ]
+          },
+          "2": {
+            "no": 2,
+            "scratched": false,
+            "first_win": 13.0,
+            "prev_win": null,
+            "latest_win": 13.0,
+            "latest_place": 4.2,
+            "market_prob_first": 0.0627,
+            "market_prob_latest": 0.0627,
+            "odds_chg_vs_first": null,
+            "odds_chg_vs_prev": null,
+            "min_win_seen": 13.0,
+            "max_drop_pct": null,
+            "delta_share_vs_first": null,
+            "delta_share_vs_prev": null,
+            "est_bet_delta_share": null,
+            "signals": [
+              "無走勢"
+            ],
+            "flow_score": null,
+            "moneyflow_notes": [
+              {
+                "captured_at": "2027-01-01T01:15:15+08:00",
+                "source": "tipsme",
+                "metric": "win_inv",
+                "value": 18700.0,
+                "text": "獨贏隔夜18.0K+4h 0.7K(18.7K)；位置隔夜11.9K+4h 0.6K(12.5K)"
+              }
+            ]
+          },
+          "3": {
+            "no": 3,
+            "scratched": false,
+            "first_win": 6.9,
+            "prev_win": null,
+            "latest_win": 6.9,
+            "latest_place": 2.7,
+            "market_prob_first": 0.1181,
+            "market_prob_latest": 0.1181,
+            "odds_chg_vs_first": null,
+            "odds_chg_vs_prev": null,
+            "min_win_seen": 6.9,
+            "max_drop_pct": null,
+            "delta_share_vs_first": null,
+            "delta_share_vs_prev": null,
+            "est_bet_delta_share": null,
+            "signals": [
+              "無走勢"
+            ],
+            "flow_score": null,
+            "moneyflow_notes": [
+              {
+                "captured_at": "2027-01-01T01:15:15+08:00",
+                "source": "tipsme",
+                "metric": "win_inv",
+                "value": 19900.0,
+                "text": "獨贏隔夜18.9K+4h 1.0K(19.9K)；位置隔夜13.0K+4h 0.6K(13.6K)；標記:優"
+              }
+            ]
+          },
+          "4": {
+            "no": 4,
+            "scratched": false,
+            "first_win": 14.0,
+            "prev_win": null,
+            "latest_win": 14.0,
+            "latest_place": 4.3,
+            "market_prob_first": 0.0582,
+            "market_prob_latest": 0.0582,
+            "odds_chg_vs_first": null,
+            "odds_chg_vs_prev": null,
+            "min_win_seen": 14.0,
+            "max_drop_pct": null,
+            "delta_share_vs_first": null,
+            "delta_share_vs_prev": null,
+            "est_bet_delta_share": null,
+            "signals": [
+              "無走勢"
+            ],
+            "flow_score": null,
+            "moneyflow_notes": [
+              {
+                "captured_at": "2027-01-01T01:15:15+08:00",
+                "source": "tipsme",
+                "metric": "win_inv",
+                "value": 17300.0,
+                "text": "獨贏隔夜16.3K+4h 1.0K(17.3K)；位置隔夜9.5K+4h 0.6K(10.1K)"
+              }
+            ]
+          },
+          "5": {
+            "no": 5,
+            "scratched": false,
+            "first_win": 18.0,
+            "prev_win": null,
+            "latest_win": 18.0,
+            "latest_place": 4.8,
+            "market_prob_first": 0.0453,
+            "market_prob_latest": 0.0453,
+            "odds_chg_vs_first": null,
+            "odds_chg_vs_prev": null,
+            "min_win_seen": 18.0,
+            "max_drop_pct": null,
+            "delta_share_vs_first": null,
+            "delta_share_vs_prev": null,
+            "est_bet_delta_share": null,
+            "signals": [
+              "無走勢"
+            ],
+            "flow_score": null,
+            "moneyflow_notes": [
+              {
+                "captured_at": "2027-01-01T01:15:15+08:00",
+                "source": "tipsme",
+                "metric": "win_inv",
+                "value": 16500.0,
+                "text": "獨贏隔夜15.7K+4h 0.8K(16.5K)；位置隔夜10.5K+4h 0.6K(11.1K)；標記:皇"
+              }
+            ]
+          },
+          "6": {
+            "no": 6,
+            "scratched": false,
+            "first_win": 9.2,
+            "prev_win": null,
+            "latest_win": 9.2,
+            "latest_place": 2.9,
+            "market_prob_first": 0.0886,
+            "market_prob_latest": 0.0886,
+            "odds_chg_vs_first": null,
+            "odds_chg_vs_prev": null,
+            "min_win_seen": 9.2,
+            "max_drop_pct": null,
+            "delta_share_vs_first": null,
+            "delta_share_vs_prev": null,
+            "est_bet_delta_share": null,
+            "signals": [
+              "無走勢"
+            ],
+            "flow_score": null,
+            "moneyflow_notes": [
+              {
+                "captured_at": "2027-01-01T01:15:15+08:00",
+                "source": "tipsme",
+                "metric": "win_inv",
+                "value": 18800.0,
+                "text": "獨贏隔夜17.8K+4h 1.0K(18.8K)；位置隔夜18.4K+4h 0.6K(19.0K)"
+              }
+            ]
+          },
+          "7": {
+            "no": 7,
+            "scratched": false,
+            "first_win": 39.0,
+            "prev_win": null,
+            "latest_win": 39.0,
+            "latest_place": 8.5,
+            "market_prob_first": 0.0209,
+            "market_prob_latest": 0.0209,
+            "odds_chg_vs_first": null,
+            "odds_chg_vs_prev": null,
+            "min_win_seen": 39.0,
+            "max_drop_pct": null,
+            "delta_share_vs_first": null,
+            "delta_share_vs_prev": null,
+            "est_bet_delta_share": null,
+            "signals": [
+              "無走勢"
+            ],
+            "flow_score": null,
+            "moneyflow_notes": [
+              {
+                "captured_at": "2027-01-01T01:15:15+08:00",
+                "source": "tipsme",
+                "metric": "win_inv",
+                "value": 12200.0,
+                "text": "獨贏隔夜11.3K+4h 0.9K(12.2K)；位置隔夜5.4K+4h 0.5K(5.9K)"
+              }
+            ]
+          },
+          "8": {
+            "no": 8,
+            "scratched": false,
+            "first_win": 11.0,
+            "prev_win": null,
+            "latest_win": 11.0,
+            "latest_place": 3.1,
+            "market_prob_first": 0.0741,
+            "market_prob_latest": 0.0741,
+            "odds_chg_vs_first": null,
+            "odds_chg_vs_prev": null,
+            "min_win_seen": 11.0,
+            "max_drop_pct": null,
+            "delta_share_vs_first": null,
+            "delta_share_vs_prev": null,
+            "est_bet_delta_share": null,
+            "signals": [
+              "無走勢"
+            ],
+            "flow_score": null,
+            "moneyflow_notes": [
+              {
+                "captured_at": "2027-01-01T01:15:15+08:00",
+                "source": "tipsme",
+                "metric": "win_inv",
+                "value": 19600.0,
+                "text": "獨贏隔夜18.6K+4h 1.0K(19.6K)；位置隔夜13.0K+4h 0.3K(13.3K)"
+              }
+            ]
+          },
+          "9": {
+            "no": 9,
+            "scratched": false,
+            "first_win": 18.0,
+            "prev_win": null,
+            "latest_win": 18.0,
+            "latest_place": 4.8,
+            "market_prob_first": 0.0453,
+            "market_prob_latest": 0.0453,
+            "odds_chg_vs_first": null,
+            "odds_chg_vs_prev": null,
+            "min_win_seen": 18.0,
+            "max_drop_pct": null,
+            "delta_share_vs_first": null,
+            "delta_share_vs_prev": null,
+            "est_bet_delta_share": null,
+            "signals": [
+              "無走勢"
+            ],
+            "flow_score": null,
+            "moneyflow_notes": [
+              {
+                "captured_at": "2027-01-01T01:15:15+08:00",
+                "source": "tipsme",
+                "metric": "win_inv",
+                "value": 16700.0,
+                "text": "獨贏隔夜16.1K+4h 0.6K(16.7K)；位置隔夜10.5K+4h 0.2K(10.7K)"
+              }
+            ]
+          },
+          "10": {
+            "no": 10,
+            "scratched": false,
+            "first_win": 30.0,
+            "prev_win": null,
+            "latest_win": 30.0,
+            "latest_place": 8.5,
+            "market_prob_first": 0.0272,
+            "market_prob_latest": 0.0272,
+            "odds_chg_vs_first": null,
+            "odds_chg_vs_prev": null,
+            "min_win_seen": 30.0,
+            "max_drop_pct": null,
+            "delta_share_vs_first": null,
+            "delta_share_vs_prev": null,
+            "est_bet_delta_share": null,
+            "signals": [
+              "無走勢"
+            ],
+            "flow_score": null,
+            "moneyflow_notes": [
+              {
+                "captured_at": "2027-01-01T01:15:15+08:00",
+                "source": "tipsme",
+                "metric": "win_inv",
+                "value": 14100.0,
+                "text": "獨贏隔夜13.7K+4h 0.4K(14.1K)；位置隔夜10.4K+4h 0.6K(11.0K)"
+              }
+            ]
+          },
+          "11": {
+            "no": 11,
+            "scratched": false,
+            "first_win": 35.0,
+            "prev_win": null,
+            "latest_win": 35.0,
+            "latest_place": 9.2,
+            "market_prob_first": 0.0233,
+            "market_prob_latest": 0.0233,
+            "odds_chg_vs_first": null,
+            "odds_chg_vs_prev": null,
+            "min_win_seen": 35.0,
+            "max_drop_pct": null,
+            "delta_share_vs_first": null,
+            "delta_share_vs_prev": null,
+            "est_bet_delta_share": null,
+            "signals": [
+              "無走勢"
+            ],
+            "flow_score": null,
+            "moneyflow_notes": [
+              {
+                "captured_at": "2027-01-01T01:15:15+08:00",
+                "source": "tipsme",
+                "metric": "win_inv",
+                "value": 12400.0,
+                "text": "獨贏隔夜11.9K+4h 0.5K(12.4K)；位置隔夜8.2K+4h 0.2K(8.4K)；標記:優"
+              }
+            ]
+          },
+          "12": {
+            "no": 12,
+            "scratched": false,
+            "first_win": 14.0,
+            "prev_win": null,
+            "latest_win": 14.0,
+            "latest_place": 4.5,
+            "market_prob_first": 0.0582,
+            "market_prob_latest": 0.0582,
+            "odds_chg_vs_first": null,
+            "odds_chg_vs_prev": null,
+            "min_win_seen": 14.0,
+            "max_drop_pct": null,
+            "delta_share_vs_first": null,
+            "delta_share_vs_prev": null,
+            "est_bet_delta_share": null,
+            "signals": [
+              "無走勢"
+            ],
+            "flow_score": null,
+            "moneyflow_notes": [
+              {
+                "captured_at": "2027-01-01T01:15:15+08:00",
+                "source": "tipsme",
+                "metric": "win_inv",
+                "value": 18300.0,
+                "text": "獨贏隔夜17.4K+4h 0.9K(18.3K)；位置隔夜9.8K+4h 0.6K(10.4K)；標記:皇"
+              }
+            ]
+          },
+          "13": {
+            "no": 13,
+            "scratched": false,
+            "first_win": 52.0,
+            "prev_win": null,
+            "latest_win": 52.0,
+            "latest_place": 12.0,
+            "market_prob_first": 0.0157,
+            "market_prob_latest": 0.0157,
+            "odds_chg_vs_first": null,
+            "odds_chg_vs_prev": null,
+            "min_win_seen": 52.0,
+            "max_drop_pct": null,
+            "delta_share_vs_first": null,
+            "delta_share_vs_prev": null,
+            "est_bet_delta_share": null,
+            "signals": [
+              "無走勢"
+            ],
+            "flow_score": null,
+            "moneyflow_notes": [
+              {
+                "captured_at": "2027-01-01T01:15:15+08:00",
+                "source": "tipsme",
+                "metric": "win_inv",
+                "value": 6500.0,
+                "text": "獨贏隔夜5.9K+4h 0.6K(6.5K)；位置隔夜7.9K+4h 0.7K(8.6K)"
+              }
+            ]
+          },
+          "14": {
+            "no": 14,
+            "scratched": false,
+            "first_win": 4.6,
+            "prev_win": null,
+            "latest_win": 4.6,
+            "latest_place": 1.4,
+            "market_prob_first": 0.1772,
+            "market_prob_latest": 0.1772,
+            "odds_chg_vs_first": null,
+            "odds_chg_vs_prev": null,
+            "min_win_seen": 4.6,
+            "max_drop_pct": null,
+            "delta_share_vs_first": null,
+            "delta_share_vs_prev": null,
+            "est_bet_delta_share": null,
+            "signals": [
+              "無走勢"
+            ],
+            "flow_score": null,
+            "moneyflow_notes": [
+              {
+                "captured_at": "2027-01-01T01:15:15+08:00",
+                "source": "tipsme",
+                "metric": "win_inv",
+                "value": 18500.0,
+                "text": "獨贏隔夜17.6K+4h 0.9K(18.5K)；位置隔夜12.6K+4h 0.5K(13.1K)"
+              }
+            ]
+          }
+        }
+      },
+      "model": null,
+      "top_pick": null,
+      "has_report": false,
+      "report_md": null,
+      "checkpoints": [
+        {
+          "label": "T-30m",
+          "time": "17:20"
+        },
+        {
+          "label": "T-15m",
+          "time": "17:35"
+        },
+        {
+          "label": "T-5m",
+          "time": "17:45"
+        }
+      ]
+    },
     {
       "race_key": "20261229_HV_R1",
       "race_date": "2026-12-29",
@@ -19589,6 +27418,160 @@ window.RACEFLOW_DATA = {
   ],
   "timeline": [
     {
+      "race_key": "20270101_ST_R1",
+      "race_date": "2027-01-01",
+      "race_no": 1,
+      "race_name": "白樺讓賽",
+      "post_time": "12:30",
+      "captured_at": "2027-01-01T01:15:15+08:00",
+      "source": "tipsme",
+      "minutes_to_post": 674.75,
+      "pool_win": 1434299.0,
+      "pool_pla": 1207613.0,
+      "odds_count": 14,
+      "moneyflow_count": 14
+    },
+    {
+      "race_key": "20270101_ST_R2",
+      "race_date": "2027-01-01",
+      "race_no": 2,
+      "race_name": "開源讓賽",
+      "post_time": "13:00",
+      "captured_at": "2027-01-01T01:15:15+08:00",
+      "source": "tipsme",
+      "minutes_to_post": 704.75,
+      "pool_win": 937747.0,
+      "pool_pla": 721248.0,
+      "odds_count": 14,
+      "moneyflow_count": 14
+    },
+    {
+      "race_key": "20270101_ST_R3",
+      "race_date": "2027-01-01",
+      "race_no": 3,
+      "race_name": "水泉澳讓賽",
+      "post_time": "13:30",
+      "captured_at": "2027-01-01T01:15:15+08:00",
+      "source": "tipsme",
+      "minutes_to_post": 734.75,
+      "pool_win": 476846.0,
+      "pool_pla": 265588.0,
+      "odds_count": 7,
+      "moneyflow_count": 7
+    },
+    {
+      "race_key": "20270101_ST_R4",
+      "race_date": "2027-01-01",
+      "race_no": 4,
+      "race_name": "種植讓賽",
+      "post_time": "14:00",
+      "captured_at": "2027-01-01T01:15:15+08:00",
+      "source": "tipsme",
+      "minutes_to_post": 764.75,
+      "pool_win": 699614.0,
+      "pool_pla": 534590.0,
+      "odds_count": 14,
+      "moneyflow_count": 14
+    },
+    {
+      "race_key": "20270101_ST_R5",
+      "race_date": "2027-01-01",
+      "race_no": 5,
+      "race_name": "花圃讓賽",
+      "post_time": "14:30",
+      "captured_at": "2027-01-01T01:15:15+08:00",
+      "source": "tipsme",
+      "minutes_to_post": 794.75,
+      "pool_win": 667385.0,
+      "pool_pla": 492166.0,
+      "odds_count": 14,
+      "moneyflow_count": 14
+    },
+    {
+      "race_key": "20270101_ST_R6",
+      "race_date": "2027-01-01",
+      "race_no": 6,
+      "race_name": "花園讓賽",
+      "post_time": "15:00",
+      "captured_at": "2027-01-01T01:15:15+08:00",
+      "source": "tipsme",
+      "minutes_to_post": 824.75,
+      "pool_win": 605683.0,
+      "pool_pla": 375259.0,
+      "odds_count": 14,
+      "moneyflow_count": 14
+    },
+    {
+      "race_key": "20270101_ST_R7",
+      "race_date": "2027-01-01",
+      "race_no": 7,
+      "race_name": "彩園讓賽",
+      "post_time": "15:35",
+      "captured_at": "2027-01-01T01:15:15+08:00",
+      "source": "tipsme",
+      "minutes_to_post": 859.75,
+      "pool_win": 511878.0,
+      "pool_pla": 355119.0,
+      "odds_count": 14,
+      "moneyflow_count": 14
+    },
+    {
+      "race_key": "20270101_ST_R8",
+      "race_date": "2027-01-01",
+      "race_no": 8,
+      "race_name": "華商會挑戰盃（讓賽）",
+      "post_time": "16:05",
+      "captured_at": "2027-01-01T01:15:15+08:00",
+      "source": "tipsme",
+      "minutes_to_post": 889.75,
+      "pool_win": 308313.0,
+      "pool_pla": 176855.0,
+      "odds_count": 8,
+      "moneyflow_count": 8
+    },
+    {
+      "race_key": "20270101_ST_R9",
+      "race_date": "2027-01-01",
+      "race_no": 9,
+      "race_name": "翠榕讓賽",
+      "post_time": "16:40",
+      "captured_at": "2027-01-01T01:15:15+08:00",
+      "source": "tipsme",
+      "minutes_to_post": 924.75,
+      "pool_win": 332828.0,
+      "pool_pla": 235567.0,
+      "odds_count": 14,
+      "moneyflow_count": 14
+    },
+    {
+      "race_key": "20270101_ST_R10",
+      "race_date": "2027-01-01",
+      "race_no": 10,
+      "race_name": "櫻桃讓賽",
+      "post_time": "17:15",
+      "captured_at": "2027-01-01T01:15:15+08:00",
+      "source": "tipsme",
+      "minutes_to_post": 959.75,
+      "pool_win": 260866.0,
+      "pool_pla": 161458.0,
+      "odds_count": 14,
+      "moneyflow_count": 14
+    },
+    {
+      "race_key": "20270101_ST_R11",
+      "race_date": "2027-01-01",
+      "race_no": 11,
+      "race_name": "山林讓賽",
+      "post_time": "17:50",
+      "captured_at": "2027-01-01T01:15:15+08:00",
+      "source": "tipsme",
+      "minutes_to_post": 994.75,
+      "pool_win": 230947.0,
+      "pool_pla": 162346.0,
+      "odds_count": 14,
+      "moneyflow_count": 14
+    },
+    {
       "race_key": "20261229_HV_R9",
       "race_date": "2026-12-29",
       "race_no": 9,
@@ -20247,118 +28230,8 @@ window.RACEFLOW_DATA = {
       "moneyflow_count": 0
     }
   ],
-  "calendar_updated_at": "2026-12-29 23:35:03",
+  "calendar_updated_at": "2027-01-01 00:30:36",
   "upcoming_fixtures": [
-    {
-      "date": "2026-12-02",
-      "weekday": "三",
-      "venue": "HV",
-      "venue_zh": "跑馬地",
-      "time_of_day": "N",
-      "meeting_type": "夜賽",
-      "surface": "草地",
-      "race_count": 9,
-      "group_races": [],
-      "note": "夜賽 · 草地 · 9 場"
-    },
-    {
-      "date": "2026-12-06",
-      "weekday": "日",
-      "venue": "ST",
-      "venue_zh": "沙田",
-      "time_of_day": "D",
-      "meeting_type": "日賽",
-      "surface": "草泥混合",
-      "race_count": 11,
-      "group_races": [],
-      "note": "日賽 · 草泥混合 · 11 場"
-    },
-    {
-      "date": "2026-12-09",
-      "weekday": "三",
-      "venue": "HV",
-      "venue_zh": "跑馬地",
-      "time_of_day": "N",
-      "meeting_type": "夜賽",
-      "surface": "草地",
-      "race_count": 9,
-      "group_races": [],
-      "note": "夜賽 · 草地 · 9 場"
-    },
-    {
-      "date": "2026-12-13",
-      "weekday": "日",
-      "venue": "ST",
-      "venue_zh": "沙田",
-      "time_of_day": "D",
-      "meeting_type": "日賽",
-      "surface": "草地",
-      "race_count": 10,
-      "group_races": [
-        "G1"
-      ],
-      "note": "日賽 · 草地 · 10 場 · G1"
-    },
-    {
-      "date": "2026-12-16",
-      "weekday": "三",
-      "venue": "HV",
-      "venue_zh": "跑馬地",
-      "time_of_day": "N",
-      "meeting_type": "夜賽",
-      "surface": "草地",
-      "race_count": 9,
-      "group_races": [],
-      "note": "夜賽 · 草地 · 9 場"
-    },
-    {
-      "date": "2026-12-20",
-      "weekday": "日",
-      "venue": "ST",
-      "venue_zh": "沙田",
-      "time_of_day": "D",
-      "meeting_type": "日賽",
-      "surface": "草泥混合",
-      "race_count": 11,
-      "group_races": [],
-      "note": "日賽 · 草泥混合 · 11 場"
-    },
-    {
-      "date": "2026-12-23",
-      "weekday": "三",
-      "venue": "HV",
-      "venue_zh": "跑馬地",
-      "time_of_day": "N",
-      "meeting_type": "夜賽",
-      "surface": "草地",
-      "race_count": 9,
-      "group_races": [],
-      "note": "夜賽 · 草地 · 9 場"
-    },
-    {
-      "date": "2026-12-26",
-      "weekday": "六",
-      "venue": "ST",
-      "venue_zh": "沙田",
-      "time_of_day": "D",
-      "meeting_type": "日賽",
-      "surface": "草泥混合",
-      "race_count": 11,
-      "group_races": [],
-      "note": "日賽 · 草泥混合 · 11 場"
-    },
-    {
-      "date": "2026-12-29",
-      "weekday": "二",
-      "venue": "HV",
-      "venue_zh": "跑馬地",
-      "time_of_day": "N",
-      "meeting_type": "夜賽",
-      "surface": "草地",
-      "race_count": 9,
-      "group_races": [],
-      "note": "夜賽 · 草地 · 9 場"
-    },
     {
       "date": "2027-01-01",
       "weekday": "五",
