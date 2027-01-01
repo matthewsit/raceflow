@@ -1,5 +1,5 @@
 window.RACEFLOW_DATA = {
-  "generated_at": "2027-01-01 13:19:49",
+  "generated_at": "2027-01-01 13:25:57",
   "timezone": "Asia/Hong_Kong",
   "races": [
     {
@@ -2862,44 +2862,44 @@ window.RACEFLOW_DATA = {
           "raw_json": "{\"no\": 7, \"name\": \"千帆駒\", \"brand\": \"L153\", \"draw\": 6, \"weight_lb\": 117, \"jockey\": \"巴度\", \"jockey_allowance\": 0, \"trainer\": \"蘇偉賢\", \"rating\": 80, \"rating_delta\": -2, \"declared_wt\": 1172, \"declared_wt_delta\": 23, \"last6\": \"4/3/5/6/8/3\", \"best_time\": \"1.33.89\", \"age\": 5, \"days_since_last\": 12, \"gear\": \"CP/XB/TT\"}"
         }
       ],
-      "snapshot_count": 5,
-      "odds_snapshot_count": 4,
+      "snapshot_count": 6,
+      "odds_snapshot_count": 5,
       "has_trend": true,
       "flow_status": "OK",
-      "latest_captured_at": "2027-01-01T13:19:05+08:00",
-      "latest_minutes_to_post": 10.92,
-      "latest_pool_win": 4398076.0,
-      "latest_pool_pla": 2772281.0,
+      "latest_captured_at": "2027-01-01T13:25:18+08:00",
+      "latest_minutes_to_post": 4.7,
+      "latest_pool_win": 5240965.0,
+      "latest_pool_pla": 3857602.0,
       "flow": {
-        "snapshot_count": 5,
-        "odds_snapshot_count": 4,
+        "snapshot_count": 6,
+        "odds_snapshot_count": 5,
         "has_trend": true,
         "has_frozen_data": false,
         "status": "OK",
         "first_captured_at": "2027-01-01T01:15:15+08:00",
-        "latest_captured_at": "2027-01-01T13:19:05+08:00",
-        "latest_minutes_to_post": 10.92,
-        "latest_pool_win": 4398076.0,
-        "latest_pool_pla": 2772281.0,
+        "latest_captured_at": "2027-01-01T13:25:18+08:00",
+        "latest_minutes_to_post": 4.7,
+        "latest_pool_win": 5240965.0,
+        "latest_pool_pla": 3857602.0,
         "horses": {
           "1": {
             "no": 1,
             "scratched": false,
             "first_win": 1.4,
-            "prev_win": 1.2,
-            "latest_win": 1.1,
-            "latest_place": 1.0,
+            "prev_win": 1.1,
+            "latest_win": 1.2,
+            "latest_place": 1.1,
             "market_prob_first": 0.5706,
-            "market_prob_latest": 0.7155,
-            "odds_chg_vs_first": -0.2143,
-            "odds_chg_vs_prev": -0.0833,
+            "market_prob_latest": 0.6823,
+            "odds_chg_vs_first": -0.1429,
+            "odds_chg_vs_prev": 0.0909,
             "min_win_seen": 1.1,
             "max_drop_pct": -0.2143,
-            "delta_share_vs_first": 0.145,
-            "delta_share_vs_prev": 0.049,
-            "est_bet_delta_share": 0.8136,
+            "delta_share_vs_first": 0.1117,
+            "delta_share_vs_prev": -0.0332,
+            "est_bet_delta_share": 0.3614,
             "signals": [
-              "STEAM"
+              "PEAK_STEAM"
             ],
             "flow_score": 100.0,
             "moneyflow_notes": [
@@ -2930,6 +2930,13 @@ window.RACEFLOW_DATA = {
                 "metric": "win_inv",
                 "value": 574000.0,
                 "text": "獨贏總574K(15m 105K)；位置總217K(15m 60.1K)"
+              },
+              {
+                "captured_at": "2027-01-01T13:25:18+08:00",
+                "source": "tipsme",
+                "metric": "win_inv",
+                "value": 574000.0,
+                "text": "獨贏總574K(15m 105K)；位置總907K(5m急湧689.6K)"
               }
             ]
           },
@@ -2937,22 +2944,23 @@ window.RACEFLOW_DATA = {
             "no": 2,
             "scratched": false,
             "first_win": 11.0,
-            "prev_win": 25.0,
-            "latest_win": 29.0,
-            "latest_place": 6.5,
+            "prev_win": 29.0,
+            "latest_win": 27.0,
+            "latest_place": 5.7,
             "market_prob_first": 0.0726,
-            "market_prob_latest": 0.0271,
-            "odds_chg_vs_first": 1.6364,
-            "odds_chg_vs_prev": 0.16,
+            "market_prob_latest": 0.0303,
+            "odds_chg_vs_first": 1.4545,
+            "odds_chg_vs_prev": -0.069,
             "min_win_seen": 11.0,
             "max_drop_pct": 0.0,
-            "delta_share_vs_first": -0.0455,
-            "delta_share_vs_prev": -0.0049,
-            "est_bet_delta_share": 0.0238,
+            "delta_share_vs_first": -0.0423,
+            "delta_share_vs_prev": 0.0032,
+            "est_bet_delta_share": 0.0416,
             "signals": [
+              "超額落飛",
               "DRIFT"
             ],
-            "flow_score": 26.8,
+            "flow_score": 33.1,
             "moneyflow_notes": [
               {
                 "captured_at": "2027-01-01T01:15:15+08:00",
@@ -2981,6 +2989,13 @@ window.RACEFLOW_DATA = {
                 "metric": "win_inv",
                 "value": 91000.0,
                 "text": "獨贏總91K(15m 7.1K)；位置總66K(15m 4.9K)"
+              },
+              {
+                "captured_at": "2027-01-01T13:25:18+08:00",
+                "source": "tipsme",
+                "metric": "win_inv",
+                "value": 91000.0,
+                "text": "獨贏總91K(15m 7.1K)；位置總363K(5m急湧296.5K)"
               }
             ]
           },
@@ -2988,22 +3003,23 @@ window.RACEFLOW_DATA = {
             "no": 3,
             "scratched": false,
             "first_win": 7.9,
-            "prev_win": 10.0,
-            "latest_win": 12.0,
-            "latest_place": 2.1,
+            "prev_win": 12.0,
+            "latest_win": 11.0,
+            "latest_place": 1.9,
             "market_prob_first": 0.1011,
-            "market_prob_latest": 0.0656,
-            "odds_chg_vs_first": 0.519,
-            "odds_chg_vs_prev": 0.2,
+            "market_prob_latest": 0.0744,
+            "odds_chg_vs_first": 0.3924,
+            "odds_chg_vs_prev": -0.0833,
             "min_win_seen": 7.9,
             "max_drop_pct": 0.0,
-            "delta_share_vs_first": -0.0355,
-            "delta_share_vs_prev": -0.0144,
-            "est_bet_delta_share": 0.0548,
+            "delta_share_vs_first": -0.0267,
+            "delta_share_vs_prev": 0.0088,
+            "est_bet_delta_share": 0.1076,
             "signals": [
+              "超額落飛",
               "DRIFT"
             ],
-            "flow_score": 30.8,
+            "flow_score": 39.3,
             "moneyflow_notes": [
               {
                 "captured_at": "2027-01-01T01:15:15+08:00",
@@ -3032,6 +3048,13 @@ window.RACEFLOW_DATA = {
                 "metric": "win_inv",
                 "value": 422000.0,
                 "text": "獨贏總422K(15m 62.3K)；位置總176K(15m 54.3K)"
+              },
+              {
+                "captured_at": "2027-01-01T13:25:18+08:00",
+                "source": "tipsme",
+                "metric": "win_inv",
+                "value": 422000.0,
+                "text": "獨贏總422K(15m 62.3K)；位置總342K(5m 165.5K)"
               }
             ]
           },
@@ -3039,23 +3062,23 @@ window.RACEFLOW_DATA = {
             "no": 4,
             "scratched": false,
             "first_win": 15.0,
-            "prev_win": 15.0,
-            "latest_win": 20.0,
-            "latest_place": 3.2,
+            "prev_win": 20.0,
+            "latest_win": 19.0,
+            "latest_place": 2.9,
             "market_prob_first": 0.0533,
-            "market_prob_latest": 0.0394,
-            "odds_chg_vs_first": 0.3333,
-            "odds_chg_vs_prev": 0.3333,
+            "market_prob_latest": 0.0431,
+            "odds_chg_vs_first": 0.2667,
+            "odds_chg_vs_prev": -0.05,
             "min_win_seen": 15.0,
             "max_drop_pct": 0.0,
-            "delta_share_vs_first": -0.0139,
-            "delta_share_vs_prev": -0.014,
-            "est_bet_delta_share": 0.0273,
+            "delta_share_vs_first": -0.0102,
+            "delta_share_vs_prev": 0.0037,
+            "est_bet_delta_share": 0.0547,
             "signals": [
               "DRIFT",
               "PLA_DIVERGE"
             ],
-            "flow_score": 39.4,
+            "flow_score": 40.9,
             "moneyflow_notes": [
               {
                 "captured_at": "2027-01-01T01:15:15+08:00",
@@ -3084,6 +3107,13 @@ window.RACEFLOW_DATA = {
                 "metric": "win_inv",
                 "value": 346000.0,
                 "text": "獨贏總346K(15m 30.6K)；位置總200K(15m 51.8K)"
+              },
+              {
+                "captured_at": "2027-01-01T13:25:18+08:00",
+                "source": "tipsme",
+                "metric": "win_inv",
+                "value": 346000.0,
+                "text": "獨贏總346K(15m 30.6K)；位置總235K(5m 34.5K)"
               }
             ]
           },
@@ -3091,22 +3121,24 @@ window.RACEFLOW_DATA = {
             "no": 5,
             "scratched": false,
             "first_win": 11.0,
-            "prev_win": 14.0,
-            "latest_win": 15.0,
-            "latest_place": 2.8,
+            "prev_win": 15.0,
+            "latest_win": 14.0,
+            "latest_place": 2.4,
             "market_prob_first": 0.0726,
-            "market_prob_latest": 0.0525,
-            "odds_chg_vs_first": 0.3636,
-            "odds_chg_vs_prev": 0.0714,
+            "market_prob_latest": 0.0585,
+            "odds_chg_vs_first": 0.2727,
+            "odds_chg_vs_prev": -0.0667,
             "min_win_seen": 11.0,
             "max_drop_pct": 0.0,
-            "delta_share_vs_first": -0.0201,
-            "delta_share_vs_prev": -0.0047,
-            "est_bet_delta_share": 0.051,
+            "delta_share_vs_first": -0.0141,
+            "delta_share_vs_prev": 0.006,
+            "est_bet_delta_share": 0.0794,
             "signals": [
-              "DRIFT"
+              "超額落飛",
+              "DRIFT",
+              "PLA_DIVERGE"
             ],
-            "flow_score": 36.9,
+            "flow_score": 44.3,
             "moneyflow_notes": [
               {
                 "captured_at": "2027-01-01T01:15:15+08:00",
@@ -3135,6 +3167,13 @@ window.RACEFLOW_DATA = {
                 "metric": "win_inv",
                 "value": 431000.0,
                 "text": "獨贏總431K(15m 111.3K全場最高)；位置總207K(15m 69K全場最高)"
+              },
+              {
+                "captured_at": "2027-01-01T13:25:18+08:00",
+                "source": "tipsme",
+                "metric": "win_inv",
+                "value": 431000.0,
+                "text": "獨贏總431K(15m 111.3K)；位置總372K(5m 165.5K)"
               }
             ]
           },
@@ -3142,23 +3181,22 @@ window.RACEFLOW_DATA = {
             "no": 6,
             "scratched": false,
             "first_win": 16.0,
-            "prev_win": 18.0,
-            "latest_win": 20.0,
-            "latest_place": 3.1,
+            "prev_win": 20.0,
+            "latest_win": 19.0,
+            "latest_place": 2.8,
             "market_prob_first": 0.0499,
-            "market_prob_latest": 0.0394,
-            "odds_chg_vs_first": 0.25,
-            "odds_chg_vs_prev": 0.1111,
+            "market_prob_latest": 0.0431,
+            "odds_chg_vs_first": 0.1875,
+            "odds_chg_vs_prev": -0.05,
             "min_win_seen": 16.0,
             "max_drop_pct": 0.0,
-            "delta_share_vs_first": -0.0106,
-            "delta_share_vs_prev": -0.0051,
-            "est_bet_delta_share": 0.0366,
+            "delta_share_vs_first": -0.0068,
+            "delta_share_vs_prev": 0.0037,
+            "est_bet_delta_share": 0.0547,
             "signals": [
-              "DRIFT",
               "PLA_DIVERGE"
             ],
-            "flow_score": 40.8,
+            "flow_score": 57.3,
             "moneyflow_notes": [
               {
                 "captured_at": "2027-01-01T01:15:15+08:00",
@@ -3187,6 +3225,13 @@ window.RACEFLOW_DATA = {
                 "metric": "win_inv",
                 "value": 334000.0,
                 "text": "獨贏總334K(15m 77.7K)；位置總185K(15m 48.5K)"
+              },
+              {
+                "captured_at": "2027-01-01T13:25:18+08:00",
+                "source": "tipsme",
+                "metric": "win_inv",
+                "value": 334000.0,
+                "text": "獨贏總334K(15m 77.7K)；位置總350K(5m 165.5K)"
               }
             ]
           },
@@ -3194,22 +3239,23 @@ window.RACEFLOW_DATA = {
             "no": 7,
             "scratched": false,
             "first_win": 10.0,
-            "prev_win": 12.0,
-            "latest_win": 13.0,
+            "prev_win": 13.0,
+            "latest_win": 12.0,
             "latest_place": 1.0,
             "market_prob_first": 0.0799,
-            "market_prob_latest": 0.0605,
-            "odds_chg_vs_first": 0.3,
-            "odds_chg_vs_prev": 0.0833,
+            "market_prob_latest": 0.0682,
+            "odds_chg_vs_first": 0.2,
+            "odds_chg_vs_prev": -0.0769,
             "min_win_seen": 10.0,
             "max_drop_pct": 0.0,
-            "delta_share_vs_first": -0.0193,
-            "delta_share_vs_prev": -0.0061,
-            "est_bet_delta_share": 0.0581,
+            "delta_share_vs_first": -0.0116,
+            "delta_share_vs_prev": 0.0077,
+            "est_bet_delta_share": 0.0963,
             "signals": [
+              "超額落飛",
               "DRIFT"
             ],
-            "flow_score": 37.3,
+            "flow_score": 45.3,
             "moneyflow_notes": [
               {
                 "captured_at": "2027-01-01T01:15:15+08:00",
@@ -3238,6 +3284,13 @@ window.RACEFLOW_DATA = {
                 "metric": "win_inv",
                 "value": 449000.0,
                 "text": "獨贏總449K全場次高(15m 94.5K)；位置總189K(15m 66.9K)"
+              },
+              {
+                "captured_at": "2027-01-01T13:25:18+08:00",
+                "source": "tipsme",
+                "metric": "win_inv",
+                "value": 449000.0,
+                "text": "獨贏總449K全場次高；位置總486K全場次高(5m急湧296.5K)"
               }
             ]
           }
@@ -3248,8 +3301,8 @@ window.RACEFLOW_DATA = {
         "has_odds": true,
         "race_note": "⚠️ 基於現有公開資料之推估，部分進階數據（詳細分段時間、當日即時跑道偏差及晨操試閘細節）採常態預設。\n\n沙田草地「B+2」賽道 1600 米好地，第二班 100-75 分讓賽（獎金 $3,120,000），僅 7 匹馬出賽。少馬場合彎位擠擁度大幅降低，預判**中至偏慢步速**（視 1、3、5 號前段取位而定），直路衝刺比拚段速與負磅差。重點風控：**1 號 包裝戰仕**級數最高且佔盡 2 檔與 1.32.85 最快紀錄，惟目前獨贏僅 1.2 倍（<3.5）且負頂磅 135 磅（≥132 磅），**強制觸發 Overbet 懲罰（8 折且禁獨膽）**；反觀極端低賠率下，**3 號 超輕鬆**（6仗3W1P）、**5 號 櫻花酒杯**（6仗4W 輕磅 124 磅）及 **7 號 千帆駒**（117 磅最輕磅、30 分段資金 106.7K 僅次 1 號）均具較高賠率空間。",
         "scratched_nos": [],
-        "raw_kelly_sum": 0.079084,
-        "kelly_5pct_sum": 0.050001,
+        "raw_kelly_sum": 0.074393,
+        "kelly_5pct_sum": 0.049999,
         "kelly_3pct_sum": 0.03,
         "rows": [
           {
@@ -3276,18 +3329,18 @@ window.RACEFLOW_DATA = {
               "note": "同組級數最高（4連勝後2/5）且1.32.85全場最快，排2檔配潘頓；惟1.2倍極低賠率下負頂磅135磅，強制觸發Overbet懲罰（8折禁獨膽）。"
             },
             "strength_score": 89.6,
-            "base_prob": 0.428509,
-            "prob": 0.342807,
-            "implied_prob": 0.909091,
-            "market_prob": 0.71554,
-            "edge_vs_market": -0.372733,
-            "win_odds": 1.1,
+            "base_prob": 0.418937,
+            "prob": 0.335149,
+            "implied_prob": 0.833333,
+            "market_prob": 0.682331,
+            "edge_vs_market": -0.347181,
+            "win_odds": 1.2,
             "first_win": 1.4,
             "min_win_seen": 1.1,
             "max_drop_pct": -0.2143,
-            "odds_chg_vs_first": -0.2143,
+            "odds_chg_vs_first": -0.1429,
             "flow_signals": [
-              "STEAM"
+              "PEAK_STEAM"
             ],
             "moneyflow_notes": [
               {
@@ -3317,9 +3370,16 @@ window.RACEFLOW_DATA = {
                 "metric": "win_inv",
                 "value": 574000.0,
                 "text": "獨贏總574K(15m 105K)；位置總217K(15m 60.1K)"
+              },
+              {
+                "captured_at": "2027-01-01T13:25:18+08:00",
+                "source": "tipsme",
+                "metric": "win_inv",
+                "value": 574000.0,
+                "text": "獨贏總574K(15m 105K)；位置總907K(5m急湧689.6K)"
               }
             ],
-            "ev": -0.6229,
+            "ev": -0.5978,
             "is_value": false,
             "overbet": true,
             "overbet_reasons": [
@@ -3347,23 +3407,24 @@ window.RACEFLOW_DATA = {
               "track": 74.0,
               "pace": 74.0,
               "team": 68.0,
-              "signal_agent": 44.0,
-              "flow_score": 26.8,
-              "signal_final": 35.4,
-              "note": "上仗第4見回升，減2分再獲袁幸堯減7磅（實際127磅），1.33.03全場次快；惟獨贏資金84K最低且賠率回飛。"
+              "signal_agent": 52.0,
+              "flow_score": 33.1,
+              "signal_final": 42.55,
+              "note": "上仗第4見回升，減2分再獲袁幸堯減7磅（實際127磅），1.33.03全場次快；T-5m位置5分時段見296.5K大注湧入，惟獨贏僅91K。"
             },
-            "strength_score": 65.64,
-            "base_prob": 0.063024,
-            "prob": 0.072475,
-            "implied_prob": 0.034483,
-            "market_prob": 0.027141,
-            "edge_vs_market": 0.045334,
-            "win_odds": 29.0,
+            "strength_score": 66.35,
+            "base_prob": 0.065243,
+            "prob": 0.074651,
+            "implied_prob": 0.037037,
+            "market_prob": 0.030326,
+            "edge_vs_market": 0.044325,
+            "win_odds": 27.0,
             "first_win": 11.0,
             "min_win_seen": 11.0,
             "max_drop_pct": 0.0,
-            "odds_chg_vs_first": 1.6364,
+            "odds_chg_vs_first": 1.4545,
             "flow_signals": [
+              "超額落飛",
               "DRIFT"
             ],
             "moneyflow_notes": [
@@ -3394,15 +3455,22 @@ window.RACEFLOW_DATA = {
                 "metric": "win_inv",
                 "value": 91000.0,
                 "text": "獨贏總91K(15m 7.1K)；位置總66K(15m 4.9K)"
+              },
+              {
+                "captured_at": "2027-01-01T13:25:18+08:00",
+                "source": "tipsme",
+                "metric": "win_inv",
+                "value": 91000.0,
+                "text": "獨贏總91K(15m 7.1K)；位置總363K(5m急湧296.5K)"
               }
             ],
-            "ev": 1.1018,
+            "ev": 1.0156,
             "is_value": true,
             "overbet": false,
             "overbet_reasons": [],
-            "kelly_raw": 0.009837,
-            "kelly_5pct": 0.00622,
-            "kelly_3pct": 0.003732
+            "kelly_raw": 0.009765,
+            "kelly_5pct": 0.006563,
+            "kelly_3pct": 0.003938
           },
           {
             "no": 3,
@@ -3423,22 +3491,23 @@ window.RACEFLOW_DATA = {
               "pace": 72.0,
               "team": 76.0,
               "signal_agent": 72.0,
-              "flow_score": 30.8,
-              "signal_final": 51.4,
+              "flow_score": 39.3,
+              "signal_final": 55.65,
               "note": "近6仗3W1P（上仗第2）氣勢盛，1.33.26良佳，獲周俊樂減2磅，獨贏359K全場次高。"
             },
-            "strength_score": 77.24,
-            "base_prob": 0.159415,
-            "prob": 0.183321,
-            "implied_prob": 0.083333,
-            "market_prob": 0.065591,
-            "edge_vs_market": 0.11773,
-            "win_odds": 12.0,
+            "strength_score": 77.66,
+            "base_prob": 0.161244,
+            "prob": 0.184495,
+            "implied_prob": 0.090909,
+            "market_prob": 0.074436,
+            "edge_vs_market": 0.110059,
+            "win_odds": 11.0,
             "first_win": 7.9,
             "min_win_seen": 7.9,
             "max_drop_pct": 0.0,
-            "odds_chg_vs_first": 0.519,
+            "odds_chg_vs_first": 0.3924,
             "flow_signals": [
+              "超額落飛",
               "DRIFT"
             ],
             "moneyflow_notes": [
@@ -3469,15 +3538,22 @@ window.RACEFLOW_DATA = {
                 "metric": "win_inv",
                 "value": 422000.0,
                 "text": "獨贏總422K(15m 62.3K)；位置總176K(15m 54.3K)"
+              },
+              {
+                "captured_at": "2027-01-01T13:25:18+08:00",
+                "source": "tipsme",
+                "metric": "win_inv",
+                "value": 422000.0,
+                "text": "獨贏總422K(15m 62.3K)；位置總342K(5m 165.5K)"
               }
             ],
-            "ev": 1.1999,
+            "ev": 1.0294,
             "is_value": true,
             "overbet": false,
             "overbet_reasons": [],
-            "kelly_raw": 0.027269,
-            "kelly_5pct": 0.017241,
-            "kelly_3pct": 0.010345
+            "kelly_raw": 0.025736,
+            "kelly_5pct": 0.017297,
+            "kelly_3pct": 0.010378
           },
           {
             "no": 4,
@@ -3498,21 +3574,21 @@ window.RACEFLOW_DATA = {
               "pace": 80.0,
               "team": 64.0,
               "signal_agent": 66.0,
-              "flow_score": 39.4,
-              "signal_final": 52.7,
+              "flow_score": 40.9,
+              "signal_final": 53.45,
               "note": "1檔省位，體重+24磅，位置資金149K全場次高；惟近年同程1.33.84略遜前列馬。"
             },
-            "strength_score": 66.57,
-            "base_prob": 0.067892,
-            "prob": 0.078073,
-            "implied_prob": 0.05,
-            "market_prob": 0.039355,
-            "edge_vs_market": 0.038718,
-            "win_odds": 20.0,
+            "strength_score": 66.65,
+            "base_prob": 0.066774,
+            "prob": 0.076403,
+            "implied_prob": 0.052632,
+            "market_prob": 0.043095,
+            "edge_vs_market": 0.033308,
+            "win_odds": 19.0,
             "first_win": 15.0,
             "min_win_seen": 15.0,
             "max_drop_pct": 0.0,
-            "odds_chg_vs_first": 0.3333,
+            "odds_chg_vs_first": 0.2667,
             "flow_signals": [
               "DRIFT",
               "PLA_DIVERGE"
@@ -3545,15 +3621,22 @@ window.RACEFLOW_DATA = {
                 "metric": "win_inv",
                 "value": 346000.0,
                 "text": "獨贏總346K(15m 30.6K)；位置總200K(15m 51.8K)"
+              },
+              {
+                "captured_at": "2027-01-01T13:25:18+08:00",
+                "source": "tipsme",
+                "metric": "win_inv",
+                "value": 346000.0,
+                "text": "獨贏總346K(15m 30.6K)；位置總235K(5m 34.5K)"
               }
             ],
-            "ev": 0.5615,
+            "ev": 0.4517,
             "is_value": true,
             "overbet": false,
             "overbet_reasons": [],
-            "kelly_raw": 0.007388,
-            "kelly_5pct": 0.004671,
-            "kelly_3pct": 0.002802
+            "kelly_raw": 0.006273,
+            "kelly_5pct": 0.004216,
+            "kelly_3pct": 0.00253
           },
           {
             "no": 5,
@@ -3574,23 +3657,25 @@ window.RACEFLOW_DATA = {
               "pace": 66.0,
               "team": 80.0,
               "signal_agent": 78.0,
-              "flow_score": 36.9,
-              "signal_final": 57.45,
+              "flow_score": 44.3,
+              "signal_final": 61.15,
               "note": "4歲新星近6仗4W（上仗再勝），僅負124磅配呂健威/何澤堯；T-15m 15分時段獨贏111.3K、位置69K雙料居首，資金明顯流入。"
             },
-            "strength_score": 73.15,
-            "base_prob": 0.114883,
-            "prob": 0.132111,
-            "implied_prob": 0.066667,
-            "market_prob": 0.052473,
-            "edge_vs_market": 0.079638,
-            "win_odds": 15.0,
+            "strength_score": 73.52,
+            "base_prob": 0.115691,
+            "prob": 0.132373,
+            "implied_prob": 0.071429,
+            "market_prob": 0.058485,
+            "edge_vs_market": 0.073887,
+            "win_odds": 14.0,
             "first_win": 11.0,
             "min_win_seen": 11.0,
             "max_drop_pct": 0.0,
-            "odds_chg_vs_first": 0.3636,
+            "odds_chg_vs_first": 0.2727,
             "flow_signals": [
-              "DRIFT"
+              "超額落飛",
+              "DRIFT",
+              "PLA_DIVERGE"
             ],
             "moneyflow_notes": [
               {
@@ -3620,15 +3705,22 @@ window.RACEFLOW_DATA = {
                 "metric": "win_inv",
                 "value": 431000.0,
                 "text": "獨贏總431K(15m 111.3K全場最高)；位置總207K(15m 69K全場最高)"
+              },
+              {
+                "captured_at": "2027-01-01T13:25:18+08:00",
+                "source": "tipsme",
+                "metric": "win_inv",
+                "value": 431000.0,
+                "text": "獨贏總431K(15m 111.3K)；位置總372K(5m 165.5K)"
               }
             ],
-            "ev": 0.9817,
+            "ev": 0.8532,
             "is_value": true,
             "overbet": false,
             "overbet_reasons": [],
-            "kelly_raw": 0.01753,
-            "kelly_5pct": 0.011083,
-            "kelly_3pct": 0.00665
+            "kelly_raw": 0.016408,
+            "kelly_5pct": 0.011028,
+            "kelly_3pct": 0.006617
           },
           {
             "no": 6,
@@ -3649,23 +3741,22 @@ window.RACEFLOW_DATA = {
               "pace": 72.0,
               "team": 78.0,
               "signal_agent": 62.0,
-              "flow_score": 40.8,
-              "signal_final": 51.4,
+              "flow_score": 57.3,
+              "signal_final": 59.65,
               "note": "上仗第2回勇，9天快跑並負119磅輕磅，蔡約翰配艾兆禮排4檔。"
             },
-            "strength_score": 69.14,
-            "base_prob": 0.083389,
-            "prob": 0.095894,
-            "implied_prob": 0.05,
-            "market_prob": 0.039355,
-            "edge_vs_market": 0.056539,
-            "win_odds": 20.0,
+            "strength_score": 69.97,
+            "base_prob": 0.087088,
+            "prob": 0.099646,
+            "implied_prob": 0.052632,
+            "market_prob": 0.043095,
+            "edge_vs_market": 0.056551,
+            "win_odds": 19.0,
             "first_win": 16.0,
             "min_win_seen": 16.0,
             "max_drop_pct": 0.0,
-            "odds_chg_vs_first": 0.25,
+            "odds_chg_vs_first": 0.1875,
             "flow_signals": [
-              "DRIFT",
               "PLA_DIVERGE"
             ],
             "moneyflow_notes": [
@@ -3696,15 +3787,22 @@ window.RACEFLOW_DATA = {
                 "metric": "win_inv",
                 "value": 334000.0,
                 "text": "獨贏總334K(15m 77.7K)；位置總185K(15m 48.5K)"
+              },
+              {
+                "captured_at": "2027-01-01T13:25:18+08:00",
+                "source": "tipsme",
+                "metric": "win_inv",
+                "value": 334000.0,
+                "text": "獨贏總334K(15m 77.7K)；位置總350K(5m 165.5K)"
               }
             ],
-            "ev": 0.9179,
+            "ev": 0.8933,
             "is_value": true,
             "overbet": false,
             "overbet_reasons": [],
-            "kelly_raw": 0.012077,
-            "kelly_5pct": 0.007636,
-            "kelly_3pct": 0.004581
+            "kelly_raw": 0.012407,
+            "kelly_5pct": 0.008338,
+            "kelly_3pct": 0.005003
           },
           {
             "no": 7,
@@ -3724,23 +3822,24 @@ window.RACEFLOW_DATA = {
               "track": 72.0,
               "pace": 68.0,
               "team": 68.0,
-              "signal_agent": 76.0,
-              "flow_score": 37.3,
-              "signal_final": 56.65,
-              "note": "上仗第3狀態穩，117磅全場最輕磅兼減2分；T-15m獨贏總額449K全場次高（15分時段再增94.5K）。"
+              "signal_agent": 80.0,
+              "flow_score": 45.3,
+              "signal_final": 62.65,
+              "note": "上仗第3狀態穩，117磅全場最輕磅兼減2分；T-5m獨贏總額449K與位置總額486K雙居全場次高（5分位置再湧296.5K，位置賠率壓至1.0）。"
             },
-            "strength_score": 69.06,
-            "base_prob": 0.08289,
-            "prob": 0.09532,
-            "implied_prob": 0.076923,
-            "market_prob": 0.060546,
-            "edge_vs_market": 0.034774,
-            "win_odds": 13.0,
+            "strength_score": 69.66,
+            "base_prob": 0.085023,
+            "prob": 0.097283,
+            "implied_prob": 0.083333,
+            "market_prob": 0.068233,
+            "edge_vs_market": 0.02905,
+            "win_odds": 12.0,
             "first_win": 10.0,
             "min_win_seen": 10.0,
             "max_drop_pct": 0.0,
-            "odds_chg_vs_first": 0.3,
+            "odds_chg_vs_first": 0.2,
             "flow_signals": [
+              "超額落飛",
               "DRIFT"
             ],
             "moneyflow_notes": [
@@ -3771,30 +3870,37 @@ window.RACEFLOW_DATA = {
                 "metric": "win_inv",
                 "value": 449000.0,
                 "text": "獨贏總449K全場次高(15m 94.5K)；位置總189K(15m 66.9K)"
+              },
+              {
+                "captured_at": "2027-01-01T13:25:18+08:00",
+                "source": "tipsme",
+                "metric": "win_inv",
+                "value": 449000.0,
+                "text": "獨贏總449K全場次高；位置總486K全場次高(5m急湧296.5K)"
               }
             ],
-            "ev": 0.2392,
+            "ev": 0.1674,
             "is_value": true,
             "overbet": false,
             "overbet_reasons": [],
-            "kelly_raw": 0.004983,
-            "kelly_5pct": 0.00315,
-            "kelly_3pct": 0.00189
+            "kelly_raw": 0.003804,
+            "kelly_5pct": 0.002557,
+            "kelly_3pct": 0.001534
           }
         ]
       },
       "top_pick": {
         "no": 3,
         "name": "超輕鬆",
-        "strength_score": 77.24,
-        "prob": 0.183321,
-        "win_odds": 12.0,
-        "ev": 1.1999,
-        "kelly_5pct": 0.017241,
+        "strength_score": 77.66,
+        "prob": 0.184495,
+        "win_odds": 11.0,
+        "ev": 1.0294,
+        "kelly_5pct": 0.017297,
         "is_value": true
       },
       "has_report": true,
-      "report_md": "# Horse Racing Analyst Pro — 第 3 場 — 水泉澳讓賽\n\n> **場次代碼：** `20270101_ST_R3`  \n> **賽事條件：** 2027-01-01 ｜ 沙田 ｜ 13:30 ｜ 草地 ｜ \"B+2\"賽道 ｜ 1600米 ｜ 好地 ｜ 第二班 ｜ 評分 100-75 ｜ 獎金 $3,120,000\n> **分析模式：** 量化機率 + 逆向價值模型（β=0.08，賠率快照 4 張：OK）\n\n## 1. 賽事劇本與步速預判\n\n⚠️ 基於現有公開資料之推估，部分進階數據（詳細分段時間、當日即時跑道偏差及晨操試閘細節）採常態預設。\n\n沙田草地「B+2」賽道 1600 米好地，第二班 100-75 分讓賽（獎金 $3,120,000），僅 7 匹馬出賽。少馬場合彎位擠擁度大幅降低，預判**中至偏慢步速**（視 1、3、5 號前段取位而定），直路衝刺比拚段速與負磅差。重點風控：**1 號 包裝戰仕**級數最高且佔盡 2 檔與 1.32.85 最快紀錄，惟目前獨贏僅 1.2 倍（<3.5）且負頂磅 135 磅（≥132 磅），**強制觸發 Overbet 懲罰（8 折且禁獨膽）**；反觀極端低賠率下，**3 號 超輕鬆**（6仗3W1P）、**5 號 櫻花酒杯**（6仗4W 輕磅 124 磅）及 **7 號 千帆駒**（117 磅最輕磅、30 分段資金 106.7K 僅次 1 號）均具較高賠率空間。\n\n- **熱門溢價懲罰（禁獨膽）：** 1號 包裝戰仕（賠率 1.1，觸發條件：負重磅(135磅)）→ 預估勝率已下修 20% 並重新分配。\n\n## 2. 全場量化評分與價值對比表\n\n| 馬號馬名 | 檔/磅 | 騎練 | 實力分 | 修正勝率 | 隱含勝率 | 參考賠率 | 賠率走勢 | 資金訊號 | EV | 1/4凱利(5%/3%) |\n|---|---:|---|---:|---:|---:|---:|---|---|---:|---:|\n| 3 超輕鬆 | 5/131 | 周俊樂(-2)/姚本輝 | 77.2 | 18.3% | 8.3% | 12.0 | 7.9→12.0 (+52%) | DRIFT、VALUE | +1.20 | 1.72% / 1.03% |\n| 2 太陽勇士 | 3/134 | 袁幸堯(-7)/大衛希斯 | 65.6 | 7.2% | 3.4% | 29.0 | 11.0→29.0 (+164%) | DRIFT、VALUE | +1.10 | 0.62% / 0.37% |\n| 5 櫻花酒杯 | 7/124 | 何澤堯/呂健威 | 73.2 | 13.2% | 6.7% | 15.0 | 11.0→15.0 (+36%) | DRIFT、VALUE | +0.98 | 1.11% / 0.66% |\n| 6 一起美麗 | 4/119 | 艾兆禮/蔡約翰 | 69.1 | 9.6% | 5.0% | 20.0 | 16.0→20.0 (+25%) | DRIFT、PLA_DIVERGE、VALUE | +0.92 | 0.76% / 0.46% |\n| 4 風再起時 | 1/128 | 梁家俊/巫偉傑 | 66.6 | 7.8% | 5.0% | 20.0 | 15.0→20.0 (+33%) | DRIFT、PLA_DIVERGE、VALUE | +0.56 | 0.47% / 0.28% |\n| 7 千帆駒 | 6/117 | 巴度/蘇偉賢 | 69.1 | 9.5% | 7.7% | 13.0 | 10.0→13.0 (+30%) | DRIFT、VALUE | +0.24 | 0.32% / 0.19% |\n| 1 包裝戰仕 | 2/135 | 潘頓/沈集成 | 89.6 | 34.3% | 90.9% | 1.1 | 1.4→1.1 (-21%) | STEAM、禁獨膽 | -0.62 | 0.00% / 0.00% |\n\n## 3. 核心投注與彩池配置策略\n\n- **首選重心馬（+EV Overlay）：** **3號 超輕鬆**（實力分 77.2、修正勝率 18.3%、參考賠率 12.0、EV +1.20、1/4 凱利建議 1.72%［保守版 1.03%］）\n  - 數據理據：近6仗3W1P（上仗第2）氣勢盛，1.33.26良佳，獲周俊樂減2磅，獨贏359K全場次高。\n- **冷門伏兵：**\n  - **6號 一起美麗**（輕磅 119磅、好檔 4檔、EV +0.92）\n  - **2號 太陽勇士**（好檔 3檔、EV +1.10）\n  - **5號 櫻花酒杯**（EV +0.98）\n- **多彩池投注結構：**\n  - 單場總投入上限：標準版 **5.00%**（上限 5.00%）／保守版 **3.00%**（上限 3.00%）。\n  - 連贏 / 位置 Q 膽拖參考：**3號** 拖 6號、2號、5號。\n  - 四連環防護參考：以 **3號** 為核心，加入伏兵 6號、2號、5號 與其餘未觸發懲罰的高勝率配腳。\n\n### 附錄：外部資金流向紀錄\n- 1號 包裝戰仕 [tipsme/win_inv (98700.0)] 獨贏隔夜91.8K+4h 6.9K(98.7K)；位置隔夜43.3K+4h 2.7K(46.0K)\n- 1號 包裝戰仕 [tipsme/win_inv (441000.0)] 獨贏總441K(1h 189.7K/30m 91.7K)；位置總157K(1h 97.1K)\n- 1號 包裝戰仕 [tipsme/win_inv (469000.0)] 獨贏總469K(30m 119.5K/1h 189.7K)；位置總157K\n- 1號 包裝戰仕 [data4mula/win_inv (574000.0)] 獨贏總574K(15m 105K)；位置總217K(15m 60.1K)\n- 2號 太陽勇士 [tipsme/win_inv (48800.0)] 獨贏隔夜44.3K+4h 4.5K(48.8K)；位置隔夜23.3K+4h 1.2K(24.5K)\n- 2號 太陽勇士 [tipsme/win_inv (83000.0)] 獨贏總83K(1h 14.8K/30m 4.9K)；位置總61K(1h 29K)\n- 2號 太陽勇士 [tipsme/win_inv (84000.0)] 獨贏總84K(30m 6.3K/1h 14.8K)；位置總61K\n- 2號 太陽勇士 [data4mula/win_inv (91000.0)] 獨贏總91K(15m 7.1K)；位置總66K(15m 4.9K)\n- 3號 超輕鬆 [tipsme/win_inv (78400.0)] 獨贏隔夜71.7K+4h 6.7K(78.4K)；位置隔夜42.6K+4h 2.7K(45.3K)\n- 3號 超輕鬆 [tipsme/win_inv (338000.0)] 獨贏總338K(1h 151.7K/30m 75.8K)；位置總122K(1h 62.8K)\n- 3號 超輕鬆 [tipsme/win_inv (359000.0)] 獨贏總359K(30m 97.1K/1h 151.7K)；位置總122K\n- 3號 超輕鬆 [data4mula/win_inv (422000.0)] 獨贏總422K(15m 62.3K)；位置總176K(15m 54.3K)\n- 4號 風再起時 [tipsme/win_inv (40400.0)] 獨贏隔夜34.6K+4h 5.8K(40.4K)；位置隔夜33.0K+4h 2.0K(35.0K)\n- 4號 風再起時 [tipsme/win_inv (297000.0)] 獨贏總297K(1h 161.7K/30m 69.5K)；位置總149K(1h 103.6K)\n- 4號 風再起時 [tipsme/win_inv (315000.0)] 獨贏總315K(30m 87.4K/1h 161.7K)；位置總149K\n- 4號 風再起時 [data4mula/win_inv (346000.0)] 獨贏總346K(15m 30.6K)；位置總200K(15m 51.8K)\n- 5號 櫻花酒杯 [tipsme/win_inv (75500.0)] 獨贏隔夜67.2K+4h 8.3K(75.5K)；位置隔夜31.9K+4h 2.7K(34.6K)\n- 5號 櫻花酒杯 [tipsme/win_inv (295000.0)] 獨贏總295K(1h 151.2K/30m 38.6K)；位置總138K(1h 92.6K)\n- 5號 櫻花酒杯 [tipsme/win_inv (319000.0)] 獨贏總319K(30m 63.1K/1h 151.2K)；位置總138K\n- 5號 櫻花酒杯 [data4mula/win_inv (431000.0)] 獨贏總431K(15m 111.3K全場最高)；位置總207K(15m 69K全場最高)\n- 6號 一起美麗 [tipsme/win_inv (68400.0)] 獨贏隔夜67.9K+4h 0.5K(68.4K)；位置隔夜39.8K+4h 0.9K(40.7K)\n- 6號 一起美麗 [tipsme/win_inv (232000.0)] 獨贏總232K(1h 103.8K/30m 48.4K)；位置總136K(1h 85.9K)\n- 6號 一起美麗 [tipsme/win_inv (256000.0)] 獨贏總256K(30m 72.9K/1h 103.8K)；位置總136K\n- 6號 一起美麗 [data4mula/win_inv (334000.0)] 獨贏總334K(15m 77.7K)；位置總185K(15m 48.5K)\n- 7號 千帆駒 [tipsme/win_inv (61700.0)] 獨贏隔夜59.5K+4h 2.2K(61.7K)；位置隔夜32.0K+4h 2.7K(34.7K)\n- 7號 千帆駒 [tipsme/win_inv (333000.0)] 獨贏總333K(1h 154.4K/30m 85.5K)；位置總122K(1h 73.6K)\n- 7號 千帆駒 [tipsme/win_inv (354000.0)] 獨贏總354K(30m 106.7K/1h 154.4K)；位置總122K\n- 7號 千帆駒 [data4mula/win_inv (449000.0)] 獨贏總449K全場次高(15m 94.5K)；位置總189K(15m 66.9K)\n\n## 4. 臨場風控與免責聲明\n\n- 開跑前 5 分鐘覆核最終賠率、即時體重變動（驟降逾 15–20 磅須提高警覺）、退賽與場地掛牌變化。\n- 若臨場大熱門賠率壓至 3.5 以下且負重磅 / 抽外檔 / 久休，仍須嚴格執行 Overbet 懲罰檢核。\n\n> 「⚠️ 賽馬充滿變數，數據與分析僅供專業參考，請務必理性博弈、嚴格控管資金風險。」\n",
+      "report_md": "# Horse Racing Analyst Pro — 第 3 場 — 水泉澳讓賽\n\n> **場次代碼：** `20270101_ST_R3`  \n> **賽事條件：** 2027-01-01 ｜ 沙田 ｜ 13:30 ｜ 草地 ｜ \"B+2\"賽道 ｜ 1600米 ｜ 好地 ｜ 第二班 ｜ 評分 100-75 ｜ 獎金 $3,120,000\n> **分析模式：** 量化機率 + 逆向價值模型（β=0.08，賠率快照 5 張：OK）\n\n## 1. 賽事劇本與步速預判\n\n⚠️ 基於現有公開資料之推估，部分進階數據（詳細分段時間、當日即時跑道偏差及晨操試閘細節）採常態預設。\n\n沙田草地「B+2」賽道 1600 米好地，第二班 100-75 分讓賽（獎金 $3,120,000），僅 7 匹馬出賽。少馬場合彎位擠擁度大幅降低，預判**中至偏慢步速**（視 1、3、5 號前段取位而定），直路衝刺比拚段速與負磅差。重點風控：**1 號 包裝戰仕**級數最高且佔盡 2 檔與 1.32.85 最快紀錄，惟目前獨贏僅 1.2 倍（<3.5）且負頂磅 135 磅（≥132 磅），**強制觸發 Overbet 懲罰（8 折且禁獨膽）**；反觀極端低賠率下，**3 號 超輕鬆**（6仗3W1P）、**5 號 櫻花酒杯**（6仗4W 輕磅 124 磅）及 **7 號 千帆駒**（117 磅最輕磅、30 分段資金 106.7K 僅次 1 號）均具較高賠率空間。\n\n- **熱門溢價懲罰（禁獨膽）：** 1號 包裝戰仕（賠率 1.2，觸發條件：負重磅(135磅)）→ 預估勝率已下修 20% 並重新分配。\n\n## 2. 全場量化評分與價值對比表\n\n| 馬號馬名 | 檔/磅 | 騎練 | 實力分 | 修正勝率 | 隱含勝率 | 參考賠率 | 賠率走勢 | 資金訊號 | EV | 1/4凱利(5%/3%) |\n|---|---:|---|---:|---:|---:|---:|---|---|---:|---:|\n| 3 超輕鬆 | 5/131 | 周俊樂(-2)/姚本輝 | 77.7 | 18.4% | 9.1% | 11.0 | 7.9→11.0 (+39%) | 超額落飛、DRIFT、VALUE | +1.03 | 1.73% / 1.04% |\n| 2 太陽勇士 | 3/134 | 袁幸堯(-7)/大衛希斯 | 66.3 | 7.5% | 3.7% | 27.0 | 11.0→27.0 (+145%) | 超額落飛、DRIFT、VALUE | +1.02 | 0.66% / 0.39% |\n| 6 一起美麗 | 4/119 | 艾兆禮/蔡約翰 | 70.0 | 10.0% | 5.3% | 19.0 | 16.0→19.0 (+19%) | PLA_DIVERGE、VALUE | +0.89 | 0.83% / 0.50% |\n| 5 櫻花酒杯 | 7/124 | 何澤堯/呂健威 | 73.5 | 13.2% | 7.1% | 14.0 | 11.0→14.0 (+27%) | 超額落飛、DRIFT、PLA_DIVERGE、VALUE | +0.85 | 1.10% / 0.66% |\n| 4 風再起時 | 1/128 | 梁家俊/巫偉傑 | 66.7 | 7.6% | 5.3% | 19.0 | 15.0→19.0 (+27%) | DRIFT、PLA_DIVERGE、VALUE | +0.45 | 0.42% / 0.25% |\n| 7 千帆駒 | 6/117 | 巴度/蘇偉賢 | 69.7 | 9.7% | 8.3% | 12.0 | 10.0→12.0 (+20%) | 超額落飛、DRIFT、VALUE | +0.17 | 0.26% / 0.15% |\n| 1 包裝戰仕 | 2/135 | 潘頓/沈集成 | 89.6 | 33.5% | 83.3% | 1.2 | 1.4→1.2 (-14%) | PEAK_STEAM、禁獨膽 | -0.60 | 0.00% / 0.00% |\n\n## 3. 核心投注與彩池配置策略\n\n- **首選重心馬（+EV Overlay）：** **3號 超輕鬆**（實力分 77.7、修正勝率 18.4%、參考賠率 11.0、EV +1.03、1/4 凱利建議 1.73%［保守版 1.04%］）\n  - 數據理據：近6仗3W1P（上仗第2）氣勢盛，1.33.26良佳，獲周俊樂減2磅，獨贏359K全場次高。\n- **冷門伏兵：**\n  - **6號 一起美麗**（輕磅 119磅、好檔 4檔、EV +0.89）\n  - **2號 太陽勇士**（好檔 3檔、EV +1.02）\n  - **5號 櫻花酒杯**（EV +0.85）\n- **多彩池投注結構：**\n  - 單場總投入上限：標準版 **5.00%**（上限 5.00%）／保守版 **3.00%**（上限 3.00%）。\n  - 連贏 / 位置 Q 膽拖參考：**3號** 拖 6號、2號、5號。\n  - 四連環防護參考：以 **3號** 為核心，加入伏兵 6號、2號、5號 與其餘未觸發懲罰的高勝率配腳。\n\n### 附錄：外部資金流向紀錄\n- 1號 包裝戰仕 [tipsme/win_inv (98700.0)] 獨贏隔夜91.8K+4h 6.9K(98.7K)；位置隔夜43.3K+4h 2.7K(46.0K)\n- 1號 包裝戰仕 [tipsme/win_inv (441000.0)] 獨贏總441K(1h 189.7K/30m 91.7K)；位置總157K(1h 97.1K)\n- 1號 包裝戰仕 [tipsme/win_inv (469000.0)] 獨贏總469K(30m 119.5K/1h 189.7K)；位置總157K\n- 1號 包裝戰仕 [data4mula/win_inv (574000.0)] 獨贏總574K(15m 105K)；位置總217K(15m 60.1K)\n- 1號 包裝戰仕 [tipsme/win_inv (574000.0)] 獨贏總574K(15m 105K)；位置總907K(5m急湧689.6K)\n- 2號 太陽勇士 [tipsme/win_inv (48800.0)] 獨贏隔夜44.3K+4h 4.5K(48.8K)；位置隔夜23.3K+4h 1.2K(24.5K)\n- 2號 太陽勇士 [tipsme/win_inv (83000.0)] 獨贏總83K(1h 14.8K/30m 4.9K)；位置總61K(1h 29K)\n- 2號 太陽勇士 [tipsme/win_inv (84000.0)] 獨贏總84K(30m 6.3K/1h 14.8K)；位置總61K\n- 2號 太陽勇士 [data4mula/win_inv (91000.0)] 獨贏總91K(15m 7.1K)；位置總66K(15m 4.9K)\n- 2號 太陽勇士 [tipsme/win_inv (91000.0)] 獨贏總91K(15m 7.1K)；位置總363K(5m急湧296.5K)\n- 3號 超輕鬆 [tipsme/win_inv (78400.0)] 獨贏隔夜71.7K+4h 6.7K(78.4K)；位置隔夜42.6K+4h 2.7K(45.3K)\n- 3號 超輕鬆 [tipsme/win_inv (338000.0)] 獨贏總338K(1h 151.7K/30m 75.8K)；位置總122K(1h 62.8K)\n- 3號 超輕鬆 [tipsme/win_inv (359000.0)] 獨贏總359K(30m 97.1K/1h 151.7K)；位置總122K\n- 3號 超輕鬆 [data4mula/win_inv (422000.0)] 獨贏總422K(15m 62.3K)；位置總176K(15m 54.3K)\n- 3號 超輕鬆 [tipsme/win_inv (422000.0)] 獨贏總422K(15m 62.3K)；位置總342K(5m 165.5K)\n- 4號 風再起時 [tipsme/win_inv (40400.0)] 獨贏隔夜34.6K+4h 5.8K(40.4K)；位置隔夜33.0K+4h 2.0K(35.0K)\n- 4號 風再起時 [tipsme/win_inv (297000.0)] 獨贏總297K(1h 161.7K/30m 69.5K)；位置總149K(1h 103.6K)\n- 4號 風再起時 [tipsme/win_inv (315000.0)] 獨贏總315K(30m 87.4K/1h 161.7K)；位置總149K\n- 4號 風再起時 [data4mula/win_inv (346000.0)] 獨贏總346K(15m 30.6K)；位置總200K(15m 51.8K)\n- 4號 風再起時 [tipsme/win_inv (346000.0)] 獨贏總346K(15m 30.6K)；位置總235K(5m 34.5K)\n- 5號 櫻花酒杯 [tipsme/win_inv (75500.0)] 獨贏隔夜67.2K+4h 8.3K(75.5K)；位置隔夜31.9K+4h 2.7K(34.6K)\n- 5號 櫻花酒杯 [tipsme/win_inv (295000.0)] 獨贏總295K(1h 151.2K/30m 38.6K)；位置總138K(1h 92.6K)\n- 5號 櫻花酒杯 [tipsme/win_inv (319000.0)] 獨贏總319K(30m 63.1K/1h 151.2K)；位置總138K\n- 5號 櫻花酒杯 [data4mula/win_inv (431000.0)] 獨贏總431K(15m 111.3K全場最高)；位置總207K(15m 69K全場最高)\n- 5號 櫻花酒杯 [tipsme/win_inv (431000.0)] 獨贏總431K(15m 111.3K)；位置總372K(5m 165.5K)\n- 6號 一起美麗 [tipsme/win_inv (68400.0)] 獨贏隔夜67.9K+4h 0.5K(68.4K)；位置隔夜39.8K+4h 0.9K(40.7K)\n- 6號 一起美麗 [tipsme/win_inv (232000.0)] 獨贏總232K(1h 103.8K/30m 48.4K)；位置總136K(1h 85.9K)\n- 6號 一起美麗 [tipsme/win_inv (256000.0)] 獨贏總256K(30m 72.9K/1h 103.8K)；位置總136K\n- 6號 一起美麗 [data4mula/win_inv (334000.0)] 獨贏總334K(15m 77.7K)；位置總185K(15m 48.5K)\n- 6號 一起美麗 [tipsme/win_inv (334000.0)] 獨贏總334K(15m 77.7K)；位置總350K(5m 165.5K)\n- 7號 千帆駒 [tipsme/win_inv (61700.0)] 獨贏隔夜59.5K+4h 2.2K(61.7K)；位置隔夜32.0K+4h 2.7K(34.7K)\n- 7號 千帆駒 [tipsme/win_inv (333000.0)] 獨贏總333K(1h 154.4K/30m 85.5K)；位置總122K(1h 73.6K)\n- 7號 千帆駒 [tipsme/win_inv (354000.0)] 獨贏總354K(30m 106.7K/1h 154.4K)；位置總122K\n- 7號 千帆駒 [data4mula/win_inv (449000.0)] 獨贏總449K全場次高(15m 94.5K)；位置總189K(15m 66.9K)\n- 7號 千帆駒 [tipsme/win_inv (449000.0)] 獨贏總449K全場次高；位置總486K全場次高(5m急湧296.5K)\n\n## 4. 臨場風控與免責聲明\n\n- 開跑前 5 分鐘覆核最終賠率、即時體重變動（驟降逾 15–20 磅須提高警覺）、退賽與場地掛牌變化。\n- 若臨場大熱門賠率壓至 3.5 以下且負重磅 / 抽外檔 / 久休，仍須嚴格執行 Overbet 懲罰檢核。\n\n> 「⚠️ 賽馬充滿變數，數據與分析僅供專業參考，請務必理性博弈、嚴格控管資金風險。」\n",
       "checkpoints": [
         {
           "label": "T-30m",
@@ -28716,11 +28822,11 @@ window.RACEFLOW_DATA = {
       "no": 1,
       "name": "包裝戰仕",
       "signals": [
-        "STEAM"
+        "PEAK_STEAM"
       ],
       "first_win": 1.4,
-      "latest_win": 1.1,
-      "odds_chg_vs_first": -0.2143,
+      "latest_win": 1.2,
+      "odds_chg_vs_first": -0.1429,
       "flow_score": 100.0
     },
     {
@@ -28732,12 +28838,13 @@ window.RACEFLOW_DATA = {
       "no": 2,
       "name": "太陽勇士",
       "signals": [
+        "超額落飛",
         "DRIFT"
       ],
       "first_win": 11.0,
-      "latest_win": 29.0,
-      "odds_chg_vs_first": 1.6364,
-      "flow_score": 26.8
+      "latest_win": 27.0,
+      "odds_chg_vs_first": 1.4545,
+      "flow_score": 33.1
     },
     {
       "race_key": "20270101_ST_R3",
@@ -28748,12 +28855,13 @@ window.RACEFLOW_DATA = {
       "no": 3,
       "name": "超輕鬆",
       "signals": [
+        "超額落飛",
         "DRIFT"
       ],
       "first_win": 7.9,
-      "latest_win": 12.0,
-      "odds_chg_vs_first": 0.519,
-      "flow_score": 30.8
+      "latest_win": 11.0,
+      "odds_chg_vs_first": 0.3924,
+      "flow_score": 39.3
     },
     {
       "race_key": "20270101_ST_R3",
@@ -28768,9 +28876,9 @@ window.RACEFLOW_DATA = {
         "PLA_DIVERGE"
       ],
       "first_win": 15.0,
-      "latest_win": 20.0,
-      "odds_chg_vs_first": 0.3333,
-      "flow_score": 39.4
+      "latest_win": 19.0,
+      "odds_chg_vs_first": 0.2667,
+      "flow_score": 40.9
     },
     {
       "race_key": "20270101_ST_R3",
@@ -28781,12 +28889,14 @@ window.RACEFLOW_DATA = {
       "no": 5,
       "name": "櫻花酒杯",
       "signals": [
-        "DRIFT"
+        "超額落飛",
+        "DRIFT",
+        "PLA_DIVERGE"
       ],
       "first_win": 11.0,
-      "latest_win": 15.0,
-      "odds_chg_vs_first": 0.3636,
-      "flow_score": 36.9
+      "latest_win": 14.0,
+      "odds_chg_vs_first": 0.2727,
+      "flow_score": 44.3
     },
     {
       "race_key": "20270101_ST_R3",
@@ -28797,13 +28907,12 @@ window.RACEFLOW_DATA = {
       "no": 6,
       "name": "一起美麗",
       "signals": [
-        "DRIFT",
         "PLA_DIVERGE"
       ],
       "first_win": 16.0,
-      "latest_win": 20.0,
-      "odds_chg_vs_first": 0.25,
-      "flow_score": 40.8
+      "latest_win": 19.0,
+      "odds_chg_vs_first": 0.1875,
+      "flow_score": 57.3
     },
     {
       "race_key": "20270101_ST_R3",
@@ -28814,12 +28923,13 @@ window.RACEFLOW_DATA = {
       "no": 7,
       "name": "千帆駒",
       "signals": [
+        "超額落飛",
         "DRIFT"
       ],
       "first_win": 10.0,
-      "latest_win": 13.0,
-      "odds_chg_vs_first": 0.3,
-      "flow_score": 37.3
+      "latest_win": 12.0,
+      "odds_chg_vs_first": 0.2,
+      "flow_score": 45.3
     },
     {
       "race_key": "20270101_ST_R4",
@@ -30901,6 +31011,20 @@ window.RACEFLOW_DATA = {
     }
   ],
   "timeline": [
+    {
+      "race_key": "20270101_ST_R3",
+      "race_date": "2027-01-01",
+      "race_no": 3,
+      "race_name": "水泉澳讓賽",
+      "post_time": "13:30",
+      "captured_at": "2027-01-01T13:25:18+08:00",
+      "source": "tipsme",
+      "minutes_to_post": 4.7,
+      "pool_win": 5240965.0,
+      "pool_pla": 3857602.0,
+      "odds_count": 7,
+      "moneyflow_count": 7
+    },
     {
       "race_key": "20270101_ST_R3",
       "race_date": "2027-01-01",
