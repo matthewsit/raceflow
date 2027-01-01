@@ -3,17 +3,131 @@
 
   const state = {
     view: "races",
+    selectedMeetingKey: null,
     selectedRaceKey: null,
     selectedMonth: "upcoming",
     theme: localStorage.getItem("raceflow_theme") || "dark",
     data: window.RACEFLOW_DATA || {
       generated_at: "",
+      meetings: [],
       races: [],
       signals_feed: [],
       timeline: [],
       upcoming_fixtures: [],
     },
   };
+
+  function getMeetings() {
+    if (state.data.meetings && state.data.meetings.length) {
+      return state.data.meetings;
+    }
+    const map = {};
+    (state.data.races || []).forEach((r) => {
+      const k = `${r.race_date}_${r.venue}`;
+      if (!map[k]) {
+        map[k] = { key: k, date: r.race_date, venue: r.venue, venue_zh: r.venue_zh, race_count: 0, completed_count: 0 };
+      }
+      map[k].race_count += 1;
+      if (r.status === "completed" || r.results) map[k].completed_count += 1;
+    });
+    return Object.values(map).sort((a, b) => (b.date + b.venue).localeCompare(a.date + a.venue));
+  }
+
+  function ensureMeetingSelected() {
+    const meetings = getMeetings();
+    if (!meetings.length) {
+      state.selectedMeetingKey = null;
+      return null;
+    }
+    const found = meetings.find((m) => m.key === state.selectedMeetingKey);
+    if (found) return found;
+    state.selectedMeetingKey = meetings[0].key;
+    return meetings[0];
+  }
+
+  function getMeetingRaces() {
+    const m = ensureMeetingSelected();
+    const all = state.data.races || [];
+    if (!m) return all;
+    return all.filter((r) => `${r.race_date}_${r.venue}` === m.key);
+  }
+
+  function renderMeetingSwitcher() {
+    const meetings = getMeetings();
+    if (!meetings.length) return "";
+    const cur = ensureMeetingSelected();
+    const pills = meetings
+      .map((m) => {
+        const done = m.completed_count === m.race_count && m.race_count > 0;
+        const statusTxt = done ? "・已完成" : m.completed_count > 0 ? `・${m.completed_count}/${m.race_count}完成` : "";
+        return `<button class="chip ${cur && cur.key === m.key ? "active" : ""}" data-select-meeting="${esc(m.key)}">${esc(m.date)} ${esc(m.venue_zh)}（${m.race_count}場${statusTxt}）</button>`;
+      })
+      .join("");
+    return `<div class="chip-row" style="margin-bottom:12px;">${pills}</div>`;
+  }
+
+  function renderCardResultSummary(r) {
+    const res = r.results;
+    if (!res || !res.top4 || !res.top4.length) return "";
+    const order = res.top4.join(" → ");
+    const winDiv = (res.dividends || []).find((d) => d.pool === "獨贏");
+    const qDiv = (res.dividends || []).find((d) => d.pool === "連贏");
+    const parts = [];
+    if (winDiv) parts.push(`獨贏 $${winDiv.payout}`);
+    if (qDiv) parts.push(`連贏 $${qDiv.payout}`);
+    return `<div class="race-pick-box" style="margin-top:8px;border-left:3px solid #10b981;">
+      <div class="race-pick-title" style="color:#10b981;">官方賽果（已完成）</div>
+      <div><strong>${esc(order)}</strong>${parts.length ? ` · ${esc(parts.join(" · "))}` : ""}</div>
+    </div>`;
+  }
+
+  function renderResultPanel(r) {
+    const res = r.results;
+    if (!res || !res.finishers || !res.finishers.length) return "";
+    const fRows = res.finishers
+      .map(
+        (f) => `
+        <tr>
+          <td class="num"><strong>第 ${f.pos} 名</strong></td>
+          <td><strong>${f.no}號 ${esc(f.name)}</strong></td>
+          <td>${esc(f.jockey || "-")} / ${esc(f.trainer || "-")}</td>
+          <td class="num">${esc(f.finish_time || "-")}</td>
+          <td class="num">${esc(f.win_odds || "-")}</td>
+        </tr>
+      `
+      )
+      .join("");
+    const wantPools = new Set(["獨贏", "位置", "連贏", "位置Q", "二重彩", "單T", "三重彩", "四連環", "四重彩"]);
+    const divRows = (res.dividends || [])
+      .filter((d) => wantPools.has(d.pool))
+      .map(
+        (d) => `<div style="display:flex;justify-content:space-between;gap:12px;padding:4px 0;border-bottom:1px solid rgba(148,163,184,.12);">
+          <span><strong>${esc(d.pool)}</strong> <span class="tag">${esc(d.combo)}</span></span>
+          <span class="num"><strong>$${esc(d.payout)}</strong></span>
+        </div>`
+      )
+      .join("");
+    return `
+      <div class="panel" style="border-left:3px solid #10b981;">
+        <div class="panel-title">官方賽果與派彩（已完成）</div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th class="num">名次</th>
+                <th>馬號馬名</th>
+                <th>騎練</th>
+                <th class="num">完成時間</th>
+                <th class="num">獨贏賠率</th>
+              </tr>
+            </thead>
+            <tbody>${fRows}</tbody>
+          </table>
+        </div>
+        ${divRows ? `<div style="margin-top:12px;font-size:13px;">${divRows}</div>` : ""}
+      </div>
+    `;
+  }
 
   function esc(str) {
     return String(str ?? "")
@@ -46,30 +160,16 @@
     if (btn) btn.textContent = t === "dark" ? "☀️" : "🌙";
   }
 
-  const STALE_WARN_HOURS = 168;
-
-  function formatGeneratedAtStatus(generatedAt) {
-    if (!generatedAt) return { text: "無資料", isStale: true, ageHours: Infinity };
-    const ts = Date.parse(generatedAt.replace(" ", "T") + (generatedAt.includes("+") || generatedAt.endsWith("Z") ? "" : "+08:00"));
-    if (Number.isNaN(ts)) return { text: generatedAt, isStale: true, ageHours: Infinity };
-    const ageHours = Math.max(0, (Date.now() - ts) / 3600000);
-    const ageLabel = ageHours < 1 ? `${Math.round(ageHours * 60)} 分鐘前` : `${ageHours.toFixed(1)} 小時前`;
-    const isStale = ageHours > STALE_WARN_HOURS;
-    const text = isStale ? `⚠️ 數據已過期 (${generatedAt} · ${ageLabel})` : `${generatedAt} (${ageLabel})`;
-    return { text, isStale, ageHours };
-  }
-
   function updateChrome() {
     const d = state.data;
-    const races = d.races || [];
-    const sigs = d.signals_feed || [];
+    const races = getMeetingRaces();
+    const m = ensureMeetingSelected();
+    const sigs = (d.signals_feed || []).filter((s) => !m || s.race_date === m.date);
     const analyzedCount = races.filter((r) => r.model).length;
 
     const updatedEl = document.getElementById("lastUpdatedText");
     if (updatedEl) {
-      const status = formatGeneratedAtStatus(d.generated_at);
-      updatedEl.textContent = status.text;
-      updatedEl.classList.toggle("stale-warning", status.isStale);
+      updatedEl.textContent = d.generated_at ? d.generated_at.slice(5, 16) : "無資料";
     }
     const rBadge = document.getElementById("raceCountBadge");
     if (rBadge) rBadge.textContent = String(races.length);
@@ -78,7 +178,7 @@
 
     const sideStats = document.getElementById("sidebarStats");
     if (sideStats) {
-      sideStats.textContent = `場次 ${races.length} 場 · 已出分析 ${analyzedCount} 場 · 快照 ${(d.timeline || []).length} 張`;
+      sideStats.textContent = `${m ? `${m.date} ${m.venue_zh} ` : ""}${races.length} 場 · 分析 ${analyzedCount} 場 · 已完賽 ${m ? m.completed_count : 0} 場`;
     }
 
     document.querySelectorAll(".nav-item, .mobile-nav-item").forEach((el) => {
@@ -103,34 +203,46 @@
   }
 
   function renderRacesView() {
-    const races = state.data.races || [];
+    const meeting = ensureMeetingSelected();
+    const races = getMeetingRaces();
     const analyzed = races.filter((r) => r.model).length;
+    const completed = races.filter((r) => r.status === "completed" || r.results).length;
     const withOdds = races.filter((r) => r.odds_snapshot_count > 0).length;
-    const totalSnaps = (state.data.timeline || []).length;
-    const latestDate = races[0] ? races[0].race_date : "";
-    const latestVenue = races[0] ? races[0].venue_zh : "";
+    const meetingKeys = new Set(races.map((r) => r.race_key));
+    const meetingSnaps = (state.data.timeline || []).filter((t) => meetingKeys.has(t.race_key)).length;
+    const meetingSigs = (state.data.signals_feed || []).filter((s) => meetingKeys.has(s.race_key)).length;
+    const latestDate = meeting ? meeting.date : "";
+    const latestVenue = meeting ? meeting.venue_zh : "";
 
     const cards = races
       .map((r) => {
+        const isDone = r.status === "completed" || Boolean(r.results);
         const tp = r.top_pick;
         const pickHtml = tp
           ? `<div class="race-pick-box">
-               <div class="race-pick-title">首選重心（${r.has_report ? "已出報告" : "初評"}）</div>
+               <div class="race-pick-title">賽前首選重心（${r.has_report ? "已出報告" : "初評"}）</div>
                <div><strong>${tp.no}號 ${esc(tp.name)}</strong>
                  ${tp.win_odds ? ` · 賠率 ${tp.win_odds.toFixed(1)}` : ""}
                  ${tp.ev !== null && tp.ev !== undefined ? ` · <span class="${tp.ev > 0 ? "ev-pos" : "ev-neg"}">EV ${fmtEv(tp.ev)}</span>` : ""}
                </div>
              </div>`
-          : `<div class="race-pick-box"><div class="race-pick-title">狀態</div><div>待快照與量化評分（${r.runners.length} 匹馬）</div></div>`;
+          : isDone
+            ? ""
+            : `<div class="race-pick-box"><div class="race-pick-title">狀態</div><div>待快照與量化評分（${r.runners.length} 匹馬）</div></div>`;
+
+        const statusBadge = isDone
+          ? `<span class="tag tag-steam" style="margin-left:6px;">已完成</span>`
+          : "";
 
         return `
-          <div class="race-card ${r.model ? "analyzed" : ""}" data-race-key="${esc(r.race_key)}">
+          <div class="race-card ${r.model || isDone ? "analyzed" : ""}" data-race-key="${esc(r.race_key)}">
             <div class="race-card-top">
-              <span class="race-no-pill">第 ${r.race_no} 場</span>
+              <div><span class="race-no-pill">第 ${r.race_no} 場</span>${statusBadge}</div>
               <span class="race-time">開跑 ${esc(r.post_time || "-")}</span>
             </div>
             <div class="race-name">${esc(r.name || "未命名賽事")}</div>
             <div class="race-meta">${esc(r.venue_zh)} · ${esc(r.surface || "")} ${r.course ? `"${esc(r.course)}"` : ""} · ${r.distance_m || "-"}米 · ${esc(r.going || "")} · ${esc(r.class || "")}</div>
+            ${renderCardResultSummary(r)}
             ${pickHtml}
             <div class="race-card-foot">
               <span>快照：${r.snapshot_count} 張（賠率 ${r.odds_snapshot_count}）</span>
@@ -145,29 +257,31 @@
       <div class="section-header">
         <div>
           <div class="section-title">${esc(latestDate)} ${esc(latestVenue)} 賽事總覽</div>
-          <div class="section-sub">點擊任一場次即可檢視五維評分、賠率走勢與凱利注碼建議</div>
+          <div class="section-sub">切換上方日期可分開檢視各賽馬日賽果、五維評分與資金流向</div>
         </div>
       </div>
 
+      ${renderMeetingSwitcher()}
+
       <div class="kpi-grid">
         <div class="kpi-card">
-          <div class="kpi-label">今日場次</div>
+          <div class="kpi-label">當日場次</div>
           <div class="kpi-value">${races.length} 場</div>
           <div class="kpi-sub">${esc(latestVenue)} ${esc(latestDate)}</div>
         </div>
         <div class="kpi-card">
-          <div class="kpi-label">已完成量化分析</div>
-          <div class="kpi-value">${analyzed} / ${races.length}</div>
+          <div class="kpi-label">已完賽 / 已分析</div>
+          <div class="kpi-value">${completed} / ${analyzed}</div>
           <div class="kpi-sub">含賠率快照 ${withOdds} 場</div>
         </div>
         <div class="kpi-card">
-          <div class="kpi-label">累積快照數</div>
-          <div class="kpi-value">${totalSnaps}</div>
+          <div class="kpi-label">當日快照數</div>
+          <div class="kpi-value">${meetingSnaps}</div>
           <div class="kpi-sub">Tipsme + DATA4MULA</div>
         </div>
         <div class="kpi-card">
           <div class="kpi-label">資金異動訊號</div>
-          <div class="kpi-value">${(state.data.signals_feed || []).length}</div>
+          <div class="kpi-value">${meetingSigs}</div>
           <div class="kpi-sub">STEAM / DRIFT / 超額落飛</div>
         </div>
       </div>
@@ -178,7 +292,7 @@
   }
 
   function renderDetailView() {
-    const races = state.data.races || [];
+    const races = getMeetingRaces();
     if (!races.length) {
       return `<div class="panel empty-state">尚無場次資料</div>`;
     }
@@ -187,11 +301,12 @@
       races.find((r) => r.model) ||
       races[0];
     state.selectedRaceKey = current.race_key;
+    const isDone = current.status === "completed" || Boolean(current.results);
 
     const chips = races
       .map(
         (r) =>
-          `<button class="chip ${r.race_key === current.race_key ? "active" : ""}" data-select-race="${esc(r.race_key)}">R${r.race_no} ${esc(r.post_time || "")}</button>`
+          `<button class="chip ${r.race_key === current.race_key ? "active" : ""}" data-select-race="${esc(r.race_key)}">R${r.race_no}${r.results ? " ✓" : ""} ${esc(r.post_time || "")}</button>`
       )
       .join("");
 
@@ -362,18 +477,21 @@
     return `
       <div class="section-header">
         <div>
-          <div class="section-title">第 ${current.race_no} 場 — ${esc(current.name)}</div>
+          <div class="section-title">第 ${current.race_no} 場 — ${esc(current.name)} ${isDone ? `<span class="tag tag-steam" style="vertical-align:middle;">已完成</span>` : ""}</div>
           <div class="section-sub">${esc(current.race_date)} · ${esc(current.venue_zh)} · 開跑 ${esc(current.post_time || "-")} · ${current.distance_m || "-"}米 ${esc(current.surface || "")} ${esc(current.going || "")} · ${poolLine}</div>
         </div>
       </div>
+      ${renderMeetingSwitcher()}
       <div class="chip-row">${chips}</div>
+      ${renderResultPanel(current)}
       ${bodyHtml}
       <div class="disclaimer">${DISCLAIMER}</div>
     `;
   }
 
   function renderFlowView() {
-    const sigs = state.data.signals_feed || [];
+    const meeting = ensureMeetingSelected();
+    const sigs = (state.data.signals_feed || []).filter((s) => !meeting || s.race_date === meeting.date);
     const items = sigs.length
       ? sigs
           .map(
@@ -392,15 +510,16 @@
         `
           )
           .join("")
-      : `<div class="panel empty-state">目前各場次尚未累積 ≥ 2 張賠率快照，因此暫無 <code>STEAM</code>／<code>LATE_STEAM</code>／<code>DRIFT</code>／<code>超額落飛</code> 異動訊號。等今晚 T-4h（14:40）與後續快照進來後會自動出現！</div>`;
+      : `<div class="panel empty-state">此賽日尚無足夠賠率快照產生資金異動訊號。</div>`;
 
     return `
       <div class="section-header">
         <div>
           <div class="section-title">跨場資金流向動態</div>
-          <div class="section-sub">自動彙整所有場次的 STEAM、LATE_STEAM、DRIFT、PLA_DIVERGE 與超額落飛訊號</div>
+          <div class="section-sub">${meeting ? `${esc(meeting.date)} ${esc(meeting.venue_zh)}` : ""} · 自動彙整 STEAM、LATE_STEAM、PEAK_STEAM、DRIFT、PLA_DIVERGE 與超額落飛訊號</div>
         </div>
       </div>
+      ${renderMeetingSwitcher()}
       <div class="feed-list">${items}</div>
     `;
   }
@@ -511,9 +630,20 @@
     else if (state.view === "flow") root.innerHTML = renderFlowView();
     else root.innerHTML = renderTimelineView();
 
+    root.querySelectorAll("[data-select-meeting]").forEach((el) => {
+      el.addEventListener("click", () => {
+        state.selectedMeetingKey = el.getAttribute("data-select-meeting");
+        state.selectedRaceKey = null;
+        render();
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      });
+    });
+
     root.querySelectorAll("[data-race-key]").forEach((el) => {
       el.addEventListener("click", () => {
         state.selectedRaceKey = el.getAttribute("data-race-key");
+        const target = (state.data.races || []).find((r) => r.race_key === state.selectedRaceKey);
+        if (target) state.selectedMeetingKey = `${target.race_date}_${target.venue}`;
         state.view = "detail";
         render();
         window.scrollTo({ top: 0, behavior: "smooth" });
