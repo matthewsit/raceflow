@@ -81,6 +81,88 @@
     </div>`;
   }
 
+  function renderReviewPanel(r) {
+    const rev = r.review;
+    if (!rev) return "";
+    const topPickLabel = rev.top_pick_no
+      ? rev.top_pick_pos
+        ? `第 ${rev.top_pick_pos} 名`
+        : "未入前四"
+      : "無";
+    const rowsHtml = (rev.comparison || [])
+      .map((c) => {
+        const tagHtml = (c.tags || [])
+          .map((t) => {
+            if (t === "首選重心" || t === "資金訊號") return `<span class="tag tag-steam">${esc(t)}</span>`;
+            if (t === "+EV價值") return `<span class="tag tag-value">${esc(t)}</span>`;
+            if (t === "Overbet禁獨膽" || t === "雜訊警告") return `<span class="tag tag-danger">${esc(t)}</span>`;
+            return `<span class="tag">${esc(t)}</span>`;
+          })
+          .join("");
+        return `
+          <tr>
+            <td class="num"><strong>第 ${c.pos} 名</strong></td>
+            <td><strong>${c.no}號 ${esc(c.name || "")}</strong></td>
+            <td class="num">${c.strength_score !== null && c.strength_score !== undefined ? c.strength_score.toFixed(1) : "-"}</td>
+            <td class="num">${c.prob !== null && c.prob !== undefined ? fmtPct(c.prob) : "-"}</td>
+            <td class="num">${c.pre_win_odds ? Number(c.pre_win_odds).toFixed(1) : "-"}</td>
+            <td class="num ${c.ev > 0 ? "ev-pos" : c.ev < 0 ? "ev-neg" : ""}">${fmtEv(c.ev)}</td>
+            <td>${tagHtml || `<span class="tag">-</span>`}</td>
+          </tr>
+        `;
+      })
+      .join("");
+
+    const obHtml = (rev.overbet_checks || [])
+      .map(
+        (ob) => `<div class="alert-box ${ob.avoided ? "" : "alert-danger"}" style="margin-top:8px;">
+          <strong>Overbet 檢核：</strong>${ob.no}號 ${esc(ob.name)}（賽前 ${ob.odds ? Number(ob.odds).toFixed(1) : "-"} 倍）→ <strong>${esc(ob.verdict)}</strong>
+        </div>`
+      )
+      .join("");
+
+    return `
+      <div class="panel" style="border-left:3px solid #38bdf8;">
+        <div class="panel-title">賽前分析 vs 賽果總結覆盤</div>
+        <div class="alert-box note-pre" style="margin-bottom:12px;">${esc(rev.summary || "")}</div>
+        <div class="kpi-grid" style="margin-bottom:12px;">
+          <div class="kpi-card">
+            <div class="kpi-label">首選重心表現</div>
+            <div class="kpi-value" style="font-size:18px;">${esc(topPickLabel)}</div>
+            <div class="kpi-sub">${rev.top_pick_no ? `${rev.top_pick_no}號 ${esc(rev.top_pick_name || "")}` : "未執行賽前評分"}</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-label">資金訊號命中（前四）</div>
+            <div class="kpi-value">${rev.flow_hits_top4} / 4</div>
+            <div class="kpi-sub">STEAM / PLA_DIVERGE / 超額落飛</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-label">+EV 命中（前四）</div>
+            <div class="kpi-value">${rev.has_model ? `${rev.ev_hits_top4} / 4` : "-"}</div>
+            <div class="kpi-sub">賽前正期望值馬匹</div>
+          </div>
+        </div>
+        ${obHtml}
+        <div class="table-wrap" style="margin-top:10px;">
+          <table>
+            <thead>
+              <tr>
+                <th class="num">名次</th>
+                <th>馬號馬名</th>
+                <th class="num">賽前實力</th>
+                <th class="num">修正勝率</th>
+                <th class="num">賽前賠率</th>
+                <th class="num">EV</th>
+                <th>賽前標籤</th>
+              </tr>
+            </thead>
+            <tbody>${rowsHtml}</tbody>
+          </table>
+        </div>
+      </div>
+    `;
+  }
+
   function renderResultPanel(r) {
     const res = r.results;
     if (!res || !res.finishers || !res.finishers.length) return "";
@@ -484,6 +566,7 @@
       ${renderMeetingSwitcher()}
       <div class="chip-row">${chips}</div>
       ${renderResultPanel(current)}
+      ${renderReviewPanel(current)}
       ${bodyHtml}
       <div class="disclaimer">${DISCLAIMER}</div>
     `;
